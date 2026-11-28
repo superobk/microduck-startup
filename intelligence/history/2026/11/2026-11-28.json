@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T07:55:29Z",
+  "generated_at": "2026-11-28T20:11:08Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "7fe893251dcf3d32a76fa4127e8d717ef9bcec35",
-        "url": "https://github.com/superobk/microduck-startup/commit/7fe893251dcf3d32a76fa4127e8d717ef9bcec35"
+        "sha": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
+        "url": "https://github.com/superobk/microduck-startup/commit/3bc236a6f99e5add8bc3295e3a714f6e7afd6458"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-11-27T21:22:29Z",
+      "pushed_at": "2026-11-28T07:55:47Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
+          "sha": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-28T07:55:46Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/3bc236a6f99e5add8bc3295e3a714f6e7afd6458"
+        },
         {
           "id": "7fe893251dcf3d32a76fa4127e8d717ef9bcec35",
           "sha": "7fe893251dcf3d32a76fa4127e8d717ef9bcec35",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-24T22:30:18Z",
           "url": "https://github.com/superobk/microduck-startup/commit/d1f2f034969533f4ca09a83cb7e90eebb6ac16cf"
-        },
-        {
-          "id": "a19bd372b5df451f6604782d886b920215ad7103",
-          "sha": "a19bd372b5df451f6604782d886b920215ad7103",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-24T09:59:12Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/a19bd372b5df451f6604782d886b920215ad7103"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
         "url": "https://github.com/pollen-robotics/microduck/commit/4024f6ee4373d38ac0a60a79157bcfb57642be9c"
       },
-      "updated_at": "2026-11-28T06:44:02Z",
+      "updated_at": "2026-11-28T19:26:57Z",
       "pushed_at": "2026-11-26T13:29:20Z",
       "open_issues_count": 119,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
       },
-      "updated_at": "2026-11-28T05:10:01Z",
+      "updated_at": "2026-11-28T16:59:52Z",
       "pushed_at": "2026-11-17T06:28:41Z",
       "open_issues_count": 62,
       "commits": [
@@ -421,7 +421,7 @@
         "sha": "04b45a467f20c7c62ba78a8593afe55bee235477",
         "url": "https://github.com/fanhao375/microduck-replica/commit/04b45a467f20c7c62ba78a8593afe55bee235477"
       },
-      "updated_at": "2026-11-28T07:50:44Z",
+      "updated_at": "2026-11-28T16:38:47Z",
       "pushed_at": "2026-11-28T05:59:42Z",
       "open_issues_count": 29,
       "commits": [
@@ -735,9 +735,9 @@
         "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
-      "updated_at": "2026-11-28T05:09:57Z",
-      "pushed_at": "2026-11-28T00:08:59Z",
-      "open_issues_count": 69,
+      "updated_at": "2026-11-28T10:26:37Z",
+      "pushed_at": "2026-11-28T11:18:05Z",
+      "open_issues_count": 72,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -832,6 +832,46 @@
       ],
       "pulls": [
         {
+          "id": "1289",
+          "number": 1289,
+          "title": "Read position components without constructing full poses",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-28T16:48:39Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1289"
+        },
+        {
+          "id": "1298",
+          "number": 1298,
+          "title": "command and curriculum state dict",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-28T14:05:21Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1298"
+        },
+        {
+          "id": "1382",
+          "number": 1382,
+          "title": "Preserve endpoints and small rotations in pose interpolation",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-28T11:07:14Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1382"
+        },
+        {
+          "id": "1381",
+          "number": 1381,
+          "title": "Support tuple environment IDs in observation buffers",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-28T10:39:11Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1381"
+        },
+        {
           "id": "1380",
           "number": 1380,
           "title": "Download demo assets from a GitHub release instead of GCS.",
@@ -840,46 +880,6 @@
           "updated_at": "2026-11-28T00:07:10Z",
           "merged_at": "2026-11-28T00:07:07Z",
           "url": "https://github.com/mujocolab/mjlab/pull/1380"
-        },
-        {
-          "id": "1284",
-          "number": 1284,
-          "title": "Preserve mesh hull vertex limits across variants",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-27T10:37:05Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1284"
-        },
-        {
-          "id": "1282",
-          "number": 1282,
-          "title": "Keep additive observation bias local to each environment",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-27T10:35:15Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1282"
-        },
-        {
-          "id": "1277",
-          "number": 1277,
-          "title": "Preserve input quaternions in shortest-path SLERP",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-27T10:34:30Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1277"
-        },
-        {
-          "id": "1276",
-          "number": 1276,
-          "title": "fix(csv-to-npz): handle angular velocities for two-frame clips",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-27T10:32:49Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1276"
         }
       ],
       "issues": []
@@ -892,7 +892,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-11-28T07:38:24Z",
+      "updated_at": "2026-11-28T10:20:12Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
