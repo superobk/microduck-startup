@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:34:37Z",
+  "generated_at": "2026-11-29T20:36:59Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
-        "url": "https://github.com/superobk/microduck-startup/commit/df3d2a054870b50c0e13f7136fcc1298f4fae374"
+        "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
+        "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-11-28T20:11:22Z",
+      "pushed_at": "2026-11-29T07:34:50Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "3b94dc7694016dff3e741936649a17dbf68babba",
+          "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-29T07:34:48Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
+        },
         {
           "id": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
           "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-25T21:45:25Z",
           "url": "https://github.com/superobk/microduck-startup/commit/5524622240a249ab4fdf7e571a3be25a9ebc0665"
-        },
-        {
-          "id": "6b2bc56d969b475d048181903190033aa9e197b9",
-          "sha": "6b2bc56d969b475d048181903190033aa9e197b9",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-25T08:42:41Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/6b2bc56d969b475d048181903190033aa9e197b9"
         }
       ],
       "releases": [],
@@ -91,9 +91,9 @@
         "sha": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
         "url": "https://github.com/pollen-robotics/microduck/commit/4024f6ee4373d38ac0a60a79157bcfb57642be9c"
       },
-      "updated_at": "2026-11-29T07:27:17Z",
+      "updated_at": "2026-11-29T19:26:16Z",
       "pushed_at": "2026-11-26T13:29:20Z",
-      "open_issues_count": 119,
+      "open_issues_count": 120,
       "commits": [
         {
           "id": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
@@ -238,7 +238,24 @@
           "url": "https://github.com/pollen-robotics/microduck/pull/628"
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "id": "329",
+          "number": 329,
+          "title": "Is a third-party client welcome on the rendezvous's HTTP control lane?",
+          "state": "closed",
+          "updated_at": "2026-11-29T20:27:57Z",
+          "url": "https://github.com/pollen-robotics/microduck/issues/329"
+        },
+        {
+          "id": "629",
+          "number": 629,
+          "title": "btd: route map.status and map.grid over BLE, so a phone in the room can show the duck's map",
+          "state": "open",
+          "updated_at": "2026-11-29T18:44:15Z",
+          "url": "https://github.com/pollen-robotics/microduck/issues/629"
+        }
+      ]
     },
     {
       "repo": "pollen-robotics/microduck_rl",
@@ -248,7 +265,7 @@
         "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
       },
-      "updated_at": "2026-11-29T02:33:46Z",
+      "updated_at": "2026-11-29T16:43:33Z",
       "pushed_at": "2026-11-17T06:28:41Z",
       "open_issues_count": 62,
       "commits": [
@@ -418,13 +435,37 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601"
+        "sha": "e4cf182aa8b5380285395607359769fc3bc2331d",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/e4cf182aa8b5380285395607359769fc3bc2331d"
       },
-      "updated_at": "2026-11-29T00:55:47Z",
-      "pushed_at": "2026-11-29T07:25:59Z",
+      "updated_at": "2026-11-29T15:43:25Z",
+      "pushed_at": "2026-11-29T13:55:50Z",
       "open_issues_count": 29,
       "commits": [
+        {
+          "id": "e4cf182aa8b5380285395607359769fc3bc2331d",
+          "sha": "e4cf182aa8b5380285395607359769fc3bc2331d",
+          "message": "docs: track pending Tailscale listener test adaptation",
+          "author": "fanhao375",
+          "date": "2026-11-29T13:55:48Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/e4cf182aa8b5380285395607359769fc3bc2331d"
+        },
+        {
+          "id": "86d6f32d2d398ce77dfd24e428079a09d32d743f",
+          "sha": "86d6f32d2d398ce77dfd24e428079a09d32d743f",
+          "message": "docs: track OS Tailscale MASQUERADE follow-up",
+          "author": "fanhao375",
+          "date": "2026-11-29T12:59:05Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/86d6f32d2d398ce77dfd24e428079a09d32d743f"
+        },
+        {
+          "id": "8df7d3f906e35dbeed4620fe0a7dc588849908af",
+          "sha": "8df7d3f906e35dbeed4620fe0a7dc588849908af",
+          "message": "docs: track draft OS Tailscale packaging proposal",
+          "author": "fanhao375",
+          "date": "2026-11-29T11:54:42Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/8df7d3f906e35dbeed4620fe0a7dc588849908af"
+        },
         {
           "id": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
           "sha": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
@@ -464,30 +505,6 @@
           "author": "fanhao375",
           "date": "2026-11-27T13:47:51Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/3e37966c753961e15059c7f2b5707e88fe1512f3"
-        },
-        {
-          "id": "90ab1507c9a0a3c32cc0c33262960e3858c4605d",
-          "sha": "90ab1507c9a0a3c32cc0c33262960e3858c4605d",
-          "message": "Point existing 1104 cards to the signed 2026.11.27 update",
-          "author": "fanhao375",
-          "date": "2026-11-27T12:57:48Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/90ab1507c9a0a3c32cc0c33262960e3858c4605d"
-        },
-        {
-          "id": "8009459ed65972d5cb71dc6d2fb9a2d1700f542f",
-          "sha": "8009459ed65972d5cb71dc6d2fb9a2d1700f542f",
-          "message": "docs: track upstream OS runqemu proposal and validation scope",
-          "author": "fanhao375",
-          "date": "2026-11-27T02:39:10Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/8009459ed65972d5cb71dc6d2fb9a2d1700f542f"
-        },
-        {
-          "id": "bd3ecb991b2d08e267331fd620a64eadc3c38613",
-          "sha": "bd3ecb991b2d08e267331fd620a64eadc3c38613",
-          "message": "docs: track cognition ideas PR without implying runtime features",
-          "author": "fanhao375",
-          "date": "2026-11-26T13:47:13Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/bd3ecb991b2d08e267331fd620a64eadc3c38613"
         }
       ],
       "releases": [
@@ -603,7 +620,7 @@
         "sha": "ed2fd2b327297cf909b495c3513263269e157801",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801"
       },
-      "updated_at": "2026-11-28T05:33:13Z",
+      "updated_at": "2026-11-29T14:26:01Z",
       "pushed_at": "2026-11-27T20:34:42Z",
       "open_issues_count": 0,
       "commits": [
@@ -736,8 +753,8 @@
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
       "updated_at": "2026-11-29T00:37:25Z",
-      "pushed_at": "2026-11-28T11:18:05Z",
-      "open_issues_count": 72,
+      "pushed_at": "2026-11-29T11:27:37Z",
+      "open_issues_count": 74,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -832,6 +849,26 @@
       ],
       "pulls": [
         {
+          "id": "1385",
+          "number": 1385,
+          "title": "Fix RSL-RL bootstrapping at simultaneous termination and timeout",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-29T20:34:28Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1385"
+        },
+        {
+          "id": "1384",
+          "number": 1384,
+          "title": "fix(rl): stabilize spatial softmax at low temperatures",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-29T17:50:39Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1384"
+        },
+        {
           "id": "1289",
           "number": 1289,
           "title": "Read position components without constructing full poses",
@@ -860,26 +897,6 @@
           "updated_at": "2026-11-28T11:07:14Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1382"
-        },
-        {
-          "id": "1381",
-          "number": 1381,
-          "title": "Support tuple environment IDs in observation buffers",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-28T10:39:11Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1381"
-        },
-        {
-          "id": "1380",
-          "number": 1380,
-          "title": "Download demo assets from a GitHub release instead of GCS.",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-11-28T00:07:10Z",
-          "merged_at": "2026-11-28T00:07:07Z",
-          "url": "https://github.com/mujocolab/mjlab/pull/1380"
         }
       ],
       "issues": []
@@ -892,7 +909,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-11-29T01:29:40Z",
+      "updated_at": "2026-11-29T09:41:12Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
