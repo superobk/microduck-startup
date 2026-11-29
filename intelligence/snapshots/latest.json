@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:11:08Z",
+  "generated_at": "2026-11-29T07:34:37Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
-        "url": "https://github.com/superobk/microduck-startup/commit/3bc236a6f99e5add8bc3295e3a714f6e7afd6458"
+        "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
+        "url": "https://github.com/superobk/microduck-startup/commit/df3d2a054870b50c0e13f7136fcc1298f4fae374"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-11-28T07:55:47Z",
+      "pushed_at": "2026-11-28T20:11:22Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
+          "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-28T20:11:20Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/df3d2a054870b50c0e13f7136fcc1298f4fae374"
+        },
         {
           "id": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
           "sha": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-25T08:42:41Z",
           "url": "https://github.com/superobk/microduck-startup/commit/6b2bc56d969b475d048181903190033aa9e197b9"
-        },
-        {
-          "id": "d1f2f034969533f4ca09a83cb7e90eebb6ac16cf",
-          "sha": "d1f2f034969533f4ca09a83cb7e90eebb6ac16cf",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-24T22:30:18Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/d1f2f034969533f4ca09a83cb7e90eebb6ac16cf"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
         "url": "https://github.com/pollen-robotics/microduck/commit/4024f6ee4373d38ac0a60a79157bcfb57642be9c"
       },
-      "updated_at": "2026-11-28T19:26:57Z",
+      "updated_at": "2026-11-29T07:27:17Z",
       "pushed_at": "2026-11-26T13:29:20Z",
       "open_issues_count": 119,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
       },
-      "updated_at": "2026-11-28T16:59:52Z",
+      "updated_at": "2026-11-29T02:33:46Z",
       "pushed_at": "2026-11-17T06:28:41Z",
       "open_issues_count": 62,
       "commits": [
@@ -418,13 +418,29 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "04b45a467f20c7c62ba78a8593afe55bee235477",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/04b45a467f20c7c62ba78a8593afe55bee235477"
+        "sha": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601"
       },
-      "updated_at": "2026-11-28T16:38:47Z",
-      "pushed_at": "2026-11-28T05:59:42Z",
+      "updated_at": "2026-11-29T00:55:47Z",
+      "pushed_at": "2026-11-29T07:25:59Z",
       "open_issues_count": 29,
       "commits": [
+        {
+          "id": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
+          "sha": "d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601",
+          "message": "Point existing 1104 cards to the signed 2026.11.30 update",
+          "author": "fanhao375",
+          "date": "2026-11-29T04:36:45Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d36e223e6a6e5ad5a89d4b1ec2a50f0c1f4da601"
+        },
+        {
+          "id": "317a42131e0dab66cd2679b7d638054c4fa2fdcd",
+          "sha": "317a42131e0dab66cd2679b7d638054c4fa2fdcd",
+          "message": "Point existing 1104 cards to the signed 2026.11.29 update",
+          "author": "fanhao375",
+          "date": "2026-11-29T03:23:43Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/317a42131e0dab66cd2679b7d638054c4fa2fdcd"
+        },
         {
           "id": "04b45a467f20c7c62ba78a8593afe55bee235477",
           "sha": "04b45a467f20c7c62ba78a8593afe55bee235477",
@@ -472,25 +488,25 @@
           "author": "fanhao375",
           "date": "2026-11-26T13:47:13Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/bd3ecb991b2d08e267331fd620a64eadc3c38613"
-        },
-        {
-          "id": "edf758e20c1a9fe6af8542427e2941f076c857a5",
-          "sha": "edf758e20c1a9fe6af8542427e2941f076c857a5",
-          "message": "docs: scope PR 432 frame-timestamp field report",
-          "author": "fanhao375",
-          "date": "2026-11-26T11:19:08Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/edf758e20c1a9fe6af8542427e2941f076c857a5"
-        },
-        {
-          "id": "90f78aa48ed6ec125e630083984cba0e0ff070fb",
-          "sha": "90f78aa48ed6ec125e630083984cba0e0ff070fb",
-          "message": "docs: track seated-skills merge and distinct chorale prototype",
-          "author": "fanhao375",
-          "date": "2026-11-26T08:53:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/90f78aa48ed6ec125e630083984cba0e0ff070fb"
         }
       ],
       "releases": [
+        {
+          "id": "462073400",
+          "tag": "microduck-software-v2026.11.30",
+          "name": "2026.11.30 正式软件 · 修复配对手柄时误报「padd 没在跑」",
+          "published_at": "2026-11-29T04:36:20Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.30"
+        },
+        {
+          "id": "462040989",
+          "tag": "microduck-software-v2026.11.29",
+          "name": "2026.11.29 正式软件 · 语音降噪和复读开关，摄像头 / ToF 扫到才开，动作自动装上",
+          "published_at": "2026-11-29T03:22:24Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.29"
+        },
         {
           "id": "460699003",
           "tag": "microduck-software-v2026.11.28",
@@ -498,22 +514,6 @@
           "published_at": "2026-11-27T14:25:54Z",
           "prerelease": false,
           "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.28"
-        },
-        {
-          "id": "460602465",
-          "tag": "microduck-software-v2026.11.27",
-          "name": "2026.11.27 正式软件 · 自带深蹲和抖一抖，兼容 v0.23 主程序",
-          "published_at": "2026-11-27T12:56:26Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.27"
-        },
-        {
-          "id": "457610797",
-          "tag": "microduck-software-v2026.11.25",
-          "name": "2026.11.25 正式软件 · 动作页，可选外接麦克风",
-          "published_at": "2026-11-25T03:22:17Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.25"
         }
       ],
       "pulls": [
@@ -735,7 +735,7 @@
         "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
-      "updated_at": "2026-11-28T10:26:37Z",
+      "updated_at": "2026-11-29T00:37:25Z",
       "pushed_at": "2026-11-28T11:18:05Z",
       "open_issues_count": 72,
       "commits": [
@@ -892,7 +892,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-11-28T10:20:12Z",
+      "updated_at": "2026-11-29T01:29:40Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
