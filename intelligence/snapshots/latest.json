@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:36:59Z",
+  "generated_at": "2026-11-30T08:32:08Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
-        "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
+        "sha": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
+        "url": "https://github.com/superobk/microduck-startup/commit/b0fe38d2d001a3df9be4c954879e49fc71dd0907"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-11-29T07:34:50Z",
+      "pushed_at": "2026-11-29T20:37:21Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
+          "sha": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-29T20:37:19Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/b0fe38d2d001a3df9be4c954879e49fc71dd0907"
+        },
         {
           "id": "3b94dc7694016dff3e741936649a17dbf68babba",
           "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-26T08:27:15Z",
           "url": "https://github.com/superobk/microduck-startup/commit/472b5038217eaa69d1e88d8830d3aabc542f965c"
-        },
-        {
-          "id": "5524622240a249ab4fdf7e571a3be25a9ebc0665",
-          "sha": "5524622240a249ab4fdf7e571a3be25a9ebc0665",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-25T21:45:25Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/5524622240a249ab4fdf7e571a3be25a9ebc0665"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
         "url": "https://github.com/pollen-robotics/microduck/commit/4024f6ee4373d38ac0a60a79157bcfb57642be9c"
       },
-      "updated_at": "2026-11-29T19:26:16Z",
+      "updated_at": "2026-11-30T07:36:33Z",
       "pushed_at": "2026-11-26T13:29:20Z",
       "open_issues_count": 120,
       "commits": [
@@ -265,7 +265,7 @@
         "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
       },
-      "updated_at": "2026-11-29T16:43:33Z",
+      "updated_at": "2026-11-30T07:36:32Z",
       "pushed_at": "2026-11-17T06:28:41Z",
       "open_issues_count": 62,
       "commits": [
@@ -435,13 +435,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "e4cf182aa8b5380285395607359769fc3bc2331d",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/e4cf182aa8b5380285395607359769fc3bc2331d"
+        "sha": "f7a62aba9ef5aab4d8ff8ad8013d921a3158d734",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/f7a62aba9ef5aab4d8ff8ad8013d921a3158d734"
       },
-      "updated_at": "2026-11-29T15:43:25Z",
-      "pushed_at": "2026-11-29T13:55:50Z",
+      "updated_at": "2026-11-30T07:07:58Z",
+      "pushed_at": "2026-11-30T02:26:44Z",
       "open_issues_count": 29,
       "commits": [
+        {
+          "id": "f7a62aba9ef5aab4d8ff8ad8013d921a3158d734",
+          "sha": "f7a62aba9ef5aab4d8ff8ad8013d921a3158d734",
+          "message": "docs: track dev-only Tailscale scope and log policy",
+          "author": "fanhao375",
+          "date": "2026-11-30T02:26:43Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/f7a62aba9ef5aab4d8ff8ad8013d921a3158d734"
+        },
         {
           "id": "e4cf182aa8b5380285395607359769fc3bc2331d",
           "sha": "e4cf182aa8b5380285395607359769fc3bc2331d",
@@ -497,14 +505,6 @@
           "author": "fanhao375",
           "date": "2026-11-27T14:26:12Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/bc9fe7f88737ce11c2286acc455ad4c04588a44f"
-        },
-        {
-          "id": "3e37966c753961e15059c7f2b5707e88fe1512f3",
-          "sha": "3e37966c753961e15059c7f2b5707e88fe1512f3",
-          "message": "docs: track community cyclic ground-pick proposal and model scope",
-          "author": "fanhao375",
-          "date": "2026-11-27T13:47:51Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/3e37966c753961e15059c7f2b5707e88fe1512f3"
         }
       ],
       "releases": [
@@ -754,7 +754,7 @@
       },
       "updated_at": "2026-11-29T00:37:25Z",
       "pushed_at": "2026-11-29T11:27:37Z",
-      "open_issues_count": 74,
+      "open_issues_count": 73,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -909,7 +909,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-11-29T09:41:12Z",
+      "updated_at": "2026-11-30T06:50:04Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
@@ -1006,6 +1006,16 @@
       ],
       "pulls": [
         {
+          "id": "271",
+          "number": 271,
+          "title": "Add ExecuTorch export for policies",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-30T06:32:08Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/271"
+        },
+        {
           "id": "314",
           "number": 314,
           "title": "Exclude zero-padded steps from the RND loss for recurrent models",
@@ -1044,16 +1054,6 @@
           "updated_at": "2026-11-26T07:29:31Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/302"
-        },
-        {
-          "id": "300",
-          "number": 300,
-          "title": "Add optional pooled advantage normalization for distributed PPO",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-26T07:29:28Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/300"
         }
       ],
       "issues": []
