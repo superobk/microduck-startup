@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:18:41Z",
+  "generated_at": "2026-12-02T02:45:29Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
-        "url": "https://github.com/superobk/microduck-startup/commit/bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01"
+        "sha": "166a394076da3853367bd7b9b72ba3ad9bc73bdd",
+        "url": "https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-11-30T08:32:29Z",
+      "pushed_at": "2026-12-01T02:18:55Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "166a394076da3853367bd7b9b72ba3ad9bc73bdd",
+          "sha": "166a394076da3853367bd7b9b72ba3ad9bc73bdd",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-01T02:18:54Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd"
+        },
         {
           "id": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
           "sha": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-27T08:42:18Z",
           "url": "https://github.com/superobk/microduck-startup/commit/62d24d926bda46b76dc26ccda72085ef90e1e6e0"
-        },
-        {
-          "id": "a04b42667c70dee87ad9b9a8a2300190edbe33e9",
-          "sha": "a04b42667c70dee87ad9b9a8a2300190edbe33e9",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-26T21:38:32Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/a04b42667c70dee87ad9b9a8a2300190edbe33e9"
         }
       ],
       "releases": [],
@@ -88,179 +88,218 @@
       "role": "official runtime and hardware software",
       "branch": "main",
       "head": {
-        "sha": "1f24c194a72783e678b92df03f457db601e51544",
-        "url": "https://github.com/pollen-robotics/microduck/commit/1f24c194a72783e678b92df03f457db601e51544"
+        "sha": "dca975178652cc39360307c3887f864b52636187",
+        "url": "https://github.com/pollen-robotics/microduck/commit/dca975178652cc39360307c3887f864b52636187"
       },
-      "updated_at": "2026-12-01T01:22:14Z",
-      "pushed_at": "2026-11-30T17:49:22Z",
-      "open_issues_count": 120,
+      "updated_at": "2026-12-01T23:14:04Z",
+      "pushed_at": "2026-12-01T17:54:52Z",
+      "open_issues_count": 123,
       "commits": [
         {
-          "id": "1f24c194a72783e678b92df03f457db601e51544",
-          "sha": "1f24c194a72783e678b92df03f457db601e51544",
-          "message": "Merge pull request #432 from Quchaosheng/frame-dating",
+          "id": "dca975178652cc39360307c3887f864b52636187",
+          "sha": "dca975178652cc39360307c3887f864b52636187",
+          "message": "Merge pull request #640 from pollen-robotics/duckctl-record",
           "author": "pierre-rouanet",
-          "date": "2026-11-30T17:43:55Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/1f24c194a72783e678b92df03f457db601e51544"
+          "date": "2026-12-01T17:42:05Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/dca975178652cc39360307c3887f864b52636187"
         },
         {
-          "id": "d28284a2a2671ae520c3ac6d379d5f39588e848b",
-          "sha": "d28284a2a2671ae520c3ac6d379d5f39588e848b",
-          "message": "Merge pull request #626 from pollen-robotics/chorale-reliable",
-          "author": "apirrone",
-          "date": "2026-11-30T17:04:27Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/d28284a2a2671ae520c3ac6d379d5f39588e848b"
-        },
-        {
-          "id": "a835c455f1f8486b1252eb54bc4e9d0cb8af5abe",
-          "sha": "a835c455f1f8486b1252eb54bc4e9d0cb8af5abe",
-          "message": "Merge main into chorale-reliable",
-          "author": "apirrone",
-          "date": "2026-11-30T16:40:58Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/a835c455f1f8486b1252eb54bc4e9d0cb8af5abe"
-        },
-        {
-          "id": "30ac929b68aa467cb112458c628522b73f2ead5d",
-          "sha": "30ac929b68aa467cb112458c628522b73f2ead5d",
-          "message": "docs: the §11 numbers from a face-board",
-          "author": "Quchaosheng",
-          "date": "2026-11-28T05:21:38Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/30ac929b68aa467cb112458c628522b73f2ead5d"
-        },
-        {
-          "id": "0c777d68dfeb95cfb90db9d18f27be47c8e79917",
-          "sha": "0c777d68dfeb95cfb90db9d18f27be47c8e79917",
-          "message": "scripts: link the first pad decodebin emits",
-          "author": "Quchaosheng",
-          "date": "2026-11-28T05:21:38Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/0c777d68dfeb95cfb90db9d18f27be47c8e79917"
-        },
-        {
-          "id": "26387762b202431d2a60d9cea74c894993e4294f",
-          "sha": "26387762b202431d2a60d9cea74c894993e4294f",
-          "message": "Chorale: every singer advertises its performance, judged on a simulated bad radio",
-          "author": "apirrone",
-          "date": "2026-11-25T16:24:06Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/26387762b202431d2a60d9cea74c894993e4294f"
-        },
-        {
-          "id": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
-          "sha": "4024f6ee4373d38ac0a60a79157bcfb57642be9c",
-          "message": "Merge pull request #621 from pollen-robotics/seated-skills",
+          "id": "5276dbf4d4ac799a58cf0ed398ffd69c3e64d557",
+          "sha": "5276dbf4d4ac799a58cf0ed398ffd69c3e64d557",
+          "message": "docs: record's ssh login is microduck, like every robot's",
           "author": "pierre-rouanet",
-          "date": "2026-11-25T14:41:30Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/4024f6ee4373d38ac0a60a79157bcfb57642be9c"
+          "date": "2026-12-01T17:32:04Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/5276dbf4d4ac799a58cf0ed398ffd69c3e64d557"
         },
         {
-          "id": "630dadf255a89322ef8f9618c8fd29fabac3c280",
-          "sha": "630dadf255a89322ef8f9618c8fd29fabac3c280",
-          "message": "Merge branch 'main' into seated-skills",
+          "id": "f64826222b95f6526de50f9e5dcd508b1862207a",
+          "sha": "f64826222b95f6526de50f9e5dcd508b1862207a",
+          "message": "duckctl: record the robot's camera and microphone into a file",
           "author": "pierre-rouanet",
-          "date": "2026-11-25T14:26:43Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/630dadf255a89322ef8f9618c8fd29fabac3c280"
+          "date": "2026-12-01T17:17:22Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/f64826222b95f6526de50f9e5dcd508b1862207a"
+        },
+        {
+          "id": "5790772cf4500c1372e3b3e0d5b1cff72046ca34",
+          "sha": "5790772cf4500c1372e3b3e0d5b1cff72046ca34",
+          "message": "Merge pull request #635 from pollen-robotics/laser-core-halo",
+          "author": "apirrone",
+          "date": "2026-12-01T15:48:39Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/5790772cf4500c1372e3b3e0d5b1cff72046ca34"
+        },
+        {
+          "id": "e70c8a7d3b766b8dc861b9240143988a9a26fd71",
+          "sha": "e70c8a7d3b766b8dc861b9240143988a9a26fd71",
+          "message": "Merge main into laser-core-halo",
+          "author": "apirrone",
+          "date": "2026-12-01T15:39:19Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/e70c8a7d3b766b8dc861b9240143988a9a26fd71"
+        },
+        {
+          "id": "8dab1c46722310566914579e98076a622c751681",
+          "sha": "8dab1c46722310566914579e98076a622c751681",
+          "message": "Merge pull request #632 from pollen-robotics/detectors-and-follow",
+          "author": "apirrone",
+          "date": "2026-12-01T15:37:55Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/8dab1c46722310566914579e98076a622c751681"
+        },
+        {
+          "id": "09d30c9bc818c64b5bf2551f6139a27a6d20aa06",
+          "sha": "09d30c9bc818c64b5bf2551f6139a27a6d20aa06",
+          "message": "Merge main into detectors-and-follow",
+          "author": "apirrone",
+          "date": "2026-12-01T15:23:27Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/09d30c9bc818c64b5bf2551f6139a27a6d20aa06"
+        },
+        {
+          "id": "1e7c5cf037e5d0088c668afeebe9d9a2a08887f9",
+          "sha": "1e7c5cf037e5d0088c668afeebe9d9a2a08887f9",
+          "message": "Merge pull request #631 from pollen-robotics/duck-detect-fractional-boxes",
+          "author": "pierre-rouanet",
+          "date": "2026-12-01T13:40:10Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/1e7c5cf037e5d0088c668afeebe9d9a2a08887f9"
         }
       ],
       "releases": [
         {
-          "id": "463246806",
-          "tag": "daemon-dev-os-auto-updates",
-          "name": "daemon 0.23.1-dev.1884.2925f2a (os-auto-updates)",
-          "published_at": "2026-11-30T11:01:13Z",
+          "id": "464882852",
+          "tag": "daemon-dev-rk809-volume-ceiling",
+          "name": "daemon 0.23.1-dev.1899.2d5c585 (rk809-volume-ceiling)",
+          "published_at": "2026-12-01T14:16:57Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-os-auto-updates"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-rk809-volume-ceiling"
         },
         {
-          "id": "463733549",
+          "id": "465152998",
           "tag": "daemon-dev-main",
-          "name": "daemon 0.23.1-dev.1891.1f24c19 (main)",
-          "published_at": "2026-11-30T17:49:22Z",
+          "name": "daemon 0.23.1-dev.1908.dca9751 (main)",
+          "published_at": "2026-12-01T17:46:41Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
         },
         {
-          "id": "463303402",
-          "tag": "daemon-dev-duck-detect-fractional-boxes",
-          "name": "daemon 0.23.1-dev.1886.88f74d5 (duck-detect-fractional-boxes)",
-          "published_at": "2026-11-30T11:52:55Z",
+          "id": "464954130",
+          "tag": "daemon-dev-duckctl-report",
+          "name": "daemon 0.23.1-dev.1901.c271586 (duckctl-report)",
+          "published_at": "2026-12-01T15:09:49Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-duck-detect-fractional-boxes"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-duckctl-report"
         }
       ],
       "pulls": [
         {
-          "id": "508",
-          "number": 508,
-          "title": "relay: answers go ahead of a stream that outruns the service",
+          "id": "641",
+          "number": 641,
+          "title": "Advertise the first name in the extended twin, and let duckctl follow it",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-11-30T21:54:42Z",
+          "updated_at": "2026-12-01T17:52:45Z",
           "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/508"
+          "url": "https://github.com/pollen-robotics/microduck/pull/641"
         },
         {
-          "id": "595",
-          "number": 595,
-          "title": "duck-sim: run mapd and autod, and point laser and soccer at the duck's mediad",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-30T21:54:40Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/595"
-        },
-        {
-          "id": "596",
-          "number": 596,
-          "title": "autod: a dot ends a survey, and a brace ends a chase",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-30T21:54:38Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/596"
-        },
-        {
-          "id": "600",
-          "number": 600,
-          "title": "tof: a return from below the floor is a drop, and the duck stops for it",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-30T18:31:43Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/600"
-        },
-        {
-          "id": "432",
-          "number": 432,
-          "title": "mediad: date frames on the robot clock",
+          "id": "640",
+          "number": 640,
+          "title": "duckctl record: the robot's camera and microphone into a file",
           "state": "closed",
           "draft": false,
-          "updated_at": "2026-11-30T17:43:56Z",
-          "merged_at": "2026-11-30T17:43:56Z",
-          "url": "https://github.com/pollen-robotics/microduck/pull/432"
+          "updated_at": "2026-12-01T17:42:07Z",
+          "merged_at": "2026-12-01T17:42:05Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/640"
+        },
+        {
+          "id": "635",
+          "number": 635,
+          "title": "Laser: a dot is a white core with a red halo, not the reddest pixel",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T15:48:42Z",
+          "merged_at": "2026-12-01T15:48:39Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/635"
+        },
+        {
+          "id": "632",
+          "number": 632,
+          "title": "Detectors by name, a person detector, and following a duck or a person",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T15:37:57Z",
+          "merged_at": "2026-12-01T15:37:55Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/632"
+        },
+        {
+          "id": "639",
+          "number": 639,
+          "title": "duckctl report, and /diagnose-report to read one",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-01T15:10:13Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/639"
         }
       ],
-      "issues": [
-        {
-          "id": "220",
-          "number": 220,
-          "title": "Everything WebRTC carries should be timestamped at source",
-          "state": "closed",
-          "updated_at": "2026-11-30T17:43:57Z",
-          "url": "https://github.com/pollen-robotics/microduck/issues/220"
-        }
-      ]
+      "issues": []
     },
     {
       "repo": "pollen-robotics/microduck_rl",
       "role": "official PPO and MuJoCo training",
       "branch": "develop",
       "head": {
-        "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
-        "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
+        "sha": "96a6d9b4b4947d7d96ab5957dfef2029bbb77a73",
+        "url": "https://github.com/pollen-robotics/microduck_rl/commit/96a6d9b4b4947d7d96ab5957dfef2029bbb77a73"
       },
-      "updated_at": "2026-12-01T01:50:56Z",
-      "pushed_at": "2026-11-17T06:28:41Z",
+      "updated_at": "2026-12-01T23:14:38Z",
+      "pushed_at": "2026-12-01T16:30:20Z",
       "open_issues_count": 64,
       "commits": [
+        {
+          "id": "96a6d9b4b4947d7d96ab5957dfef2029bbb77a73",
+          "sha": "96a6d9b4b4947d7d96ab5957dfef2029bbb77a73",
+          "message": "Merge pull request #95 from pollen-robotics/xl330-metal-gears",
+          "author": "apirrone",
+          "date": "2026-12-01T13:08:23Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/96a6d9b4b4947d7d96ab5957dfef2029bbb77a73"
+        },
+        {
+          "id": "0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04",
+          "sha": "0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04",
+          "message": "Metal gears by default, MICRODUCK_PLASTIC_GEARS=1 to train all-plastic",
+          "author": "apirrone",
+          "date": "2026-12-01T12:59:20Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04"
+        },
+        {
+          "id": "11eb0601505939ebe574588b6f0cdd534a4b8659",
+          "sha": "11eb0601505939ebe574588b6f0cdd534a4b8659",
+          "message": "Docs: metal-gear servo model, rehearsal command delay, velstand metal-gear stage",
+          "author": "apirrone",
+          "date": "2026-11-10T18:31:17Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/11eb0601505939ebe574588b6f0cdd534a4b8659"
+        },
+        {
+          "id": "154fd6a02308374f49422274d954053409a1d47e",
+          "sha": "154fd6a02308374f49422274d954053409a1d47e",
+          "message": "infer_policy: apply training's BAM command delay (3-6 physics steps)",
+          "author": "apirrone",
+          "date": "2026-11-10T16:17:53Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/154fd6a02308374f49422274d954053409a1d47e"
+        },
+        {
+          "id": "0cbe40ae7ae5875bb019aeacfa45c07b2c802a28",
+          "sha": "0cbe40ae7ae5875bb019aeacfa45c07b2c802a28",
+          "message": "Bump BAM (xl330m288t-mg-rl): fix friction_base modified in place with per-joint arrays",
+          "author": "apirrone",
+          "date": "2026-11-10T16:12:01Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/0cbe40ae7ae5875bb019aeacfa45c07b2c802a28"
+        },
+        {
+          "id": "632c3a4658bf6d6b2824b825599ec84d52394dd1",
+          "sha": "632c3a4658bf6d6b2824b825599ec84d52394dd1",
+          "message": "Model metal-gear XL330 (with 1 A current limit) on knees, hip pitches, neck pitch",
+          "author": "apirrone",
+          "date": "2026-11-10T15:59:54Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/632c3a4658bf6d6b2824b825599ec84d52394dd1"
+        },
         {
           "id": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
           "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
@@ -276,58 +315,20 @@
           "author": "apirrone",
           "date": "2026-11-10T14:57:57Z",
           "url": "https://github.com/pollen-robotics/microduck_rl/commit/c4cf4dad94021b539f68d27dd0c521874a0a880e"
-        },
-        {
-          "id": "06fb48c4f17adf2a88d62ac580eae126637152aa",
-          "sha": "06fb48c4f17adf2a88d62ac580eae126637152aa",
-          "message": "velstand: v7 + anchor yaw remap only (turn-in-place fix experiment)",
-          "author": "apirrone",
-          "date": "2026-11-09T13:23:58Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/06fb48c4f17adf2a88d62ac580eae126637152aa"
-        },
-        {
-          "id": "1a5391ab2bb0f2a2bc79d494e6bac00c91b1a4e9",
-          "sha": "1a5391ab2bb0f2a2bc79d494e6bac00c91b1a4e9",
-          "message": "velstand: back to the v7 recipe (Hub v9 = v7 j4i6yoq2@1250)",
-          "author": "apirrone",
-          "date": "2026-11-09T11:06:22Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/1a5391ab2bb0f2a2bc79d494e6bac00c91b1a4e9"
-        },
-        {
-          "id": "bae39f5900b318f7e87fc485c30a31213cfa14eb",
-          "sha": "bae39f5900b318f7e87fc485c30a31213cfa14eb",
-          "message": "Merge branch 'share_training' into develop",
-          "author": "apirrone",
-          "date": "2026-10-27T15:00:04Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/bae39f5900b318f7e87fc485c30a31213cfa14eb"
-        },
-        {
-          "id": "91066b84672b4d4ad12d3df7044427d4141fe890",
-          "sha": "91066b84672b4d4ad12d3df7044427d4141fe890",
-          "message": "find_onnx_source: skip checkpoints that fail to download",
-          "author": "apirrone",
-          "date": "2026-10-27T14:58:52Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/91066b84672b4d4ad12d3df7044427d4141fe890"
-        },
-        {
-          "id": "31c9aaa02f1a69f2352fab656fc50fb14145a84b",
-          "sha": "31c9aaa02f1a69f2352fab656fc50fb14145a84b",
-          "message": "Merge branch 'share_training' into develop",
-          "author": "apirrone",
-          "date": "2026-10-27T14:47:41Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/31c9aaa02f1a69f2352fab656fc50fb14145a84b"
-        },
-        {
-          "id": "e2866e0ade2b38b4a912d462f76f7b74458d1c74",
-          "sha": "e2866e0ade2b38b4a912d462f76f7b74458d1c74",
-          "message": "distill: teachers default to their Hub training bundles (wandb stays the fallback)",
-          "author": "apirrone",
-          "date": "2026-10-27T14:43:45Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/commit/e2866e0ade2b38b4a912d462f76f7b74458d1c74"
         }
       ],
       "releases": [],
       "pulls": [
+        {
+          "id": "95",
+          "number": 95,
+          "title": "Model metal-gear XL330 (1 A current limit) on hip pitches, knees, neck pitch — default, with plastic-gear opt-out",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T13:08:24Z",
+          "merged_at": "2026-12-01T13:08:24Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/95"
+        },
         {
           "id": "94",
           "number": 94,
@@ -367,16 +368,6 @@
           "updated_at": "2026-11-21T17:54:12Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/82"
-        },
-        {
-          "id": "90",
-          "number": 90,
-          "title": "docs: add training and simulation troubleshooting",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-21T17:54:04Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/90"
         }
       ],
       "issues": []
@@ -427,79 +418,95 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "477ee39c384521932650392605defae8039220e5",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/477ee39c384521932650392605defae8039220e5"
+        "sha": "3029c9ee93f96d7d92dad06ec6c72d7f490fcafe",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/3029c9ee93f96d7d92dad06ec6c72d7f490fcafe"
       },
-      "updated_at": "2026-12-01T02:10:56Z",
-      "pushed_at": "2026-11-30T15:41:40Z",
-      "open_issues_count": 29,
+      "updated_at": "2026-12-01T18:26:07Z",
+      "pushed_at": "2026-12-01T16:18:25Z",
+      "open_issues_count": 28,
       "commits": [
         {
-          "id": "477ee39c384521932650392605defae8039220e5",
-          "sha": "477ee39c384521932650392605defae8039220e5",
-          "message": "docs: track merged WQ9201S fixes and OS development channels",
+          "id": "3029c9ee93f96d7d92dad06ec6c72d7f490fcafe",
+          "sha": "3029c9ee93f96d7d92dad06ec6c72d7f490fcafe",
+          "message": "Merge pull request #70 from Liangjin5437/codex/a7z-studio-preview6",
           "author": "fanhao375",
-          "date": "2026-11-30T15:41:38Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/477ee39c384521932650392605defae8039220e5"
+          "date": "2026-12-01T16:18:25Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/3029c9ee93f96d7d92dad06ec6c72d7f490fcafe"
         },
         {
-          "id": "b92879222b0f57c4cde4fb141a1d4c5a4469beaa",
-          "sha": "b92879222b0f57c4cde4fb141a1d4c5a4469beaa",
-          "message": "docs: track named detectors follow prototype and OS test stack",
+          "id": "e88af159320139e78882cf4cc880a0ac40ac424f",
+          "sha": "e88af159320139e78882cf4cc880a0ac40ac424f",
+          "message": "docs: verify matching main 1905 artifact and upstream CI provenance",
           "author": "fanhao375",
-          "date": "2026-11-30T14:38:07Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/b92879222b0f57c4cde4fb141a1d4c5a4469beaa"
+          "date": "2026-12-01T16:06:24Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/e88af159320139e78882cf4cc880a0ac40ac424f"
         },
         {
-          "id": "a4cec779737f49f6eb52ebc22cd0674b63e29d2b",
-          "sha": "a4cec779737f49f6eb52ebc22cd0674b63e29d2b",
-          "message": "docs: track QEMU dev media and final-head camera review",
+          "id": "433a9fad1d6853b93aa9ab6f6c78f95c0668a4f9",
+          "sha": "433a9fad1d6853b93aa9ab6f6c78f95c0668a4f9",
+          "message": "docs: track detector and laser merges, diagnostic report, and replica 12.3",
           "author": "fanhao375",
-          "date": "2026-11-30T13:34:31Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/a4cec779737f49f6eb52ebc22cd0674b63e29d2b"
+          "date": "2026-12-01T15:57:35Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/433a9fad1d6853b93aa9ab6f6c78f95c0668a4f9"
         },
         {
-          "id": "dfd9be1d8700f4daa1162a87981dab7604c02ce5",
-          "sha": "dfd9be1d8700f4daa1162a87981dab7604c02ce5",
-          "message": "docs: track detector v3 and pending fractional-box decoder",
+          "id": "dc95973d93afb2d9be6417282e184b454b4053a3",
+          "sha": "dc95973d93afb2d9be6417282e184b454b4053a3",
+          "message": "Point existing 1104 cards to the signed 2026.12.3 update",
           "author": "fanhao375",
-          "date": "2026-11-30T12:34:40Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/dfd9be1d8700f4daa1162a87981dab7604c02ce5"
+          "date": "2026-12-01T15:15:55Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/dc95973d93afb2d9be6417282e184b454b4053a3"
         },
         {
-          "id": "36ac4fbcd884cdc3fe41500c752b9ef2c607585c",
-          "sha": "36ac4fbcd884cdc3fe41500c752b9ef2c607585c",
-          "message": "docs: track paired automatic OS update proposals",
+          "id": "ac1b5d3fa9631e3c30b1cbe91b1d7dbbc778d9ed",
+          "sha": "ac1b5d3fa9631e3c30b1cbe91b1d7dbbc778d9ed",
+          "message": "Merge the published 2026.12.3 software into master",
           "author": "fanhao375",
-          "date": "2026-11-30T11:35:50Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/36ac4fbcd884cdc3fe41500c752b9ef2c607585c"
+          "date": "2026-12-01T15:15:55Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ac1b5d3fa9631e3c30b1cbe91b1d7dbbc778d9ed"
         },
         {
-          "id": "569def9b8670fd5bbd7924a9da232ccead4796e4",
-          "sha": "569def9b8670fd5bbd7924a9da232ccead4796e4",
-          "message": "Point existing 1104 cards to the signed 2026.12.1 update",
+          "id": "9b4accc967e1d7b90bee81684221356a2c105801",
+          "sha": "9b4accc967e1d7b90bee81684221356a2c105801",
+          "message": "Studio: 设置页说明新配套驱动是可选的，追激光才需要",
           "author": "fanhao375",
-          "date": "2026-11-30T09:45:17Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/569def9b8670fd5bbd7924a9da232ccead4796e4"
+          "date": "2026-12-01T14:58:18Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/9b4accc967e1d7b90bee81684221356a2c105801"
         },
         {
-          "id": "f7a62aba9ef5aab4d8ff8ad8013d921a3158d734",
-          "sha": "f7a62aba9ef5aab4d8ff8ad8013d921a3158d734",
-          "message": "docs: track dev-only Tailscale scope and log policy",
+          "id": "0e26ebfee33d515a0d55025dc0d3844ab4cb4e48",
+          "sha": "0e26ebfee33d515a0d55025dc0d3844ab4cb4e48",
+          "message": "docs: track detector merge and RK809 volume proposal",
           "author": "fanhao375",
-          "date": "2026-11-30T02:26:43Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/f7a62aba9ef5aab4d8ff8ad8013d921a3158d734"
+          "date": "2026-12-01T14:24:03Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/0e26ebfee33d515a0d55025dc0d3844ab4cb4e48"
         },
         {
-          "id": "e4cf182aa8b5380285395607359769fc3bc2331d",
-          "sha": "e4cf182aa8b5380285395607359769fc3bc2331d",
-          "message": "docs: track pending Tailscale listener test adaptation",
+          "id": "ab0acb04943797b23b42742ae1e944898da18c56",
+          "sha": "ab0acb04943797b23b42742ae1e944898da18c56",
+          "message": "docs: track RL gear defaults, combined bench and OS media pin",
           "author": "fanhao375",
-          "date": "2026-11-29T13:55:48Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e4cf182aa8b5380285395607359769fc3bc2331d"
+          "date": "2026-12-01T13:23:33Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ab0acb04943797b23b42742ae1e944898da18c56"
         }
       ],
       "releases": [
+        {
+          "id": "464961583",
+          "tag": "microduck-software-v2026.12.3",
+          "name": "2026.12.3 正式软件 · 追激光，可选的新版配套驱动",
+          "published_at": "2026-12-01T15:15:19Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3"
+        },
+        {
+          "id": "464419267",
+          "tag": "microduck-software-v2026.12.2",
+          "name": "2026.12.2 正式软件 · 修复 2026.11.27 起网页上的更新装不上",
+          "published_at": "2026-12-01T07:34:21Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.2"
+        },
         {
           "id": "463161412",
           "tag": "microduck-software-v2026.12.1",
@@ -507,25 +514,19 @@
           "published_at": "2026-11-30T09:43:47Z",
           "prerelease": false,
           "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.1"
-        },
-        {
-          "id": "462073400",
-          "tag": "microduck-software-v2026.11.30",
-          "name": "2026.11.30 正式软件 · 修复配对手柄时误报「padd 没在跑」",
-          "published_at": "2026-11-29T04:36:20Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.30"
-        },
-        {
-          "id": "462040989",
-          "tag": "microduck-software-v2026.11.29",
-          "name": "2026.11.29 正式软件 · 语音降噪和复读开关，摄像头 / ToF 扫到才开，动作自动装上",
-          "published_at": "2026-11-29T03:22:24Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.29"
         }
       ],
       "pulls": [
+        {
+          "id": "70",
+          "number": 70,
+          "title": "Cubie A7Z：交付 Studio 调试、网页遥控及双行走模型整机镜像",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T16:18:25Z",
+          "merged_at": "2026-12-01T16:18:25Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/70"
+        },
         {
           "id": "68",
           "number": 68,
@@ -535,16 +536,6 @@
           "updated_at": "2026-11-27T10:01:19Z",
           "merged_at": "2026-11-27T10:01:18Z",
           "url": "https://github.com/fanhao375/microduck-replica/pull/68"
-        },
-        {
-          "id": "70",
-          "number": 70,
-          "title": "Cubie A7Z：交付 Studio 调试、网页遥控及双行走模型整机镜像",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-27T07:43:52Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/70"
         },
         {
           "id": "65",
@@ -612,7 +603,7 @@
         "sha": "ed2fd2b327297cf909b495c3513263269e157801",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801"
       },
-      "updated_at": "2026-11-30T21:16:34Z",
+      "updated_at": "2026-12-01T23:15:36Z",
       "pushed_at": "2026-11-27T20:34:42Z",
       "open_issues_count": 0,
       "commits": [
@@ -744,9 +735,9 @@
         "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
-      "updated_at": "2026-11-30T13:11:14Z",
+      "updated_at": "2026-12-01T16:27:24Z",
       "pushed_at": "2026-11-29T11:27:37Z",
-      "open_issues_count": 73,
+      "open_issues_count": 74,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -841,6 +832,16 @@
       ],
       "pulls": [
         {
+          "id": "1386",
+          "number": 1386,
+          "title": "Add scale-invariant adaptive_uniform_mixing option to MotionCommand",
+          "state": "open",
+          "draft": true,
+          "updated_at": "2026-12-02T02:18:12Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1386"
+        },
+        {
           "id": "1385",
           "number": 1385,
           "title": "Fix RSL-RL bootstrapping at simultaneous termination and timeout",
@@ -879,16 +880,6 @@
           "updated_at": "2026-11-28T14:05:21Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1298"
-        },
-        {
-          "id": "1382",
-          "number": 1382,
-          "title": "Preserve endpoints and small rotations in pose interpolation",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-28T11:07:14Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1382"
         }
       ],
       "issues": []
@@ -901,7 +892,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-11-30T13:34:19Z",
+      "updated_at": "2026-12-01T17:37:39Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
