@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-02T02:45:29Z`
+Generated: `2026-12-03T07:33:59Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,61 +8,45 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `166a394076da` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd)
+- Commit `22b450a9c10a` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/22b450a9c10a8574204805f358585d49f4b146ca)
 
 ### pollen-robotics/microduck
 
-- Release [daemon 0.23.1-dev.1899.2d5c585 (rk809-volume-ceiling)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-rk809-volume-ceiling) (prerelease)
-- Release [daemon 0.23.1-dev.1908.dca9751 (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
-- Release [daemon 0.23.1-dev.1901.c271586 (duckctl-report)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-duckctl-report) (prerelease)
-- Commit `dca975178652` [Merge pull request #640 from pollen-robotics/duckctl-record](https://github.com/pollen-robotics/microduck/commit/dca975178652cc39360307c3887f864b52636187)
-- Commit `5276dbf4d4ac` [docs: record's ssh login is microduck, like every robot's](https://github.com/pollen-robotics/microduck/commit/5276dbf4d4ac799a58cf0ed398ffd69c3e64d557)
-- Commit `f64826222b95` [duckctl: record the robot's camera and microphone into a file](https://github.com/pollen-robotics/microduck/commit/f64826222b95f6526de50f9e5dcd508b1862207a)
-- Commit `5790772cf450` [Merge pull request #635 from pollen-robotics/laser-core-halo](https://github.com/pollen-robotics/microduck/commit/5790772cf4500c1372e3b3e0d5b1cff72046ca34)
-- Commit `e70c8a7d3b76` [Merge main into laser-core-halo](https://github.com/pollen-robotics/microduck/commit/e70c8a7d3b766b8dc861b9240143988a9a26fd71)
-- Commit `8dab1c467223` [Merge pull request #632 from pollen-robotics/detectors-and-follow](https://github.com/pollen-robotics/microduck/commit/8dab1c46722310566914579e98076a622c751681)
-- Commit `09d30c9bc818` [Merge main into detectors-and-follow](https://github.com/pollen-robotics/microduck/commit/09d30c9bc818c64b5bf2551f6139a27a6d20aa06)
-- Commit `1e7c5cf037e5` [Merge pull request #631 from pollen-robotics/duck-detect-fractional-boxes](https://github.com/pollen-robotics/microduck/commit/1e7c5cf037e5d0088c668afeebe9d9a2a08887f9)
-- PR #641 [Advertise the first name in the extended twin, and let duckctl follow it](https://github.com/pollen-robotics/microduck/pull/641) — open
-- PR #640 [duckctl record: the robot's camera and microphone into a file](https://github.com/pollen-robotics/microduck/pull/640) — closed
-- PR #635 [Laser: a dot is a white core with a red halo, not the reddest pixel](https://github.com/pollen-robotics/microduck/pull/635) — closed
-- PR #632 [Detectors by name, a person detector, and following a duck or a person](https://github.com/pollen-robotics/microduck/pull/632) — closed
-- PR #639 [duckctl report, and /diagnose-report to read one](https://github.com/pollen-robotics/microduck/pull/639) — open
+- Release [daemon 0.23.1-dev.1911.6363541 (policy-mouth-dof)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-policy-mouth-dof) (prerelease)
+- Release [daemon 0.23.1-dev.1914.7b56044 (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
+- Commit `7b560444a385` [Merge pull request #638 from pollen-robotics/rk809-volume-ceiling](https://github.com/pollen-robotics/microduck/commit/7b560444a3858e8df07c9909e3384cd98a259031)
+- Commit `b7d34885daa2` [Merge pull request #644 from pollen-robotics/record-locale-independent](https://github.com/pollen-robotics/microduck/commit/b7d34885daa20119870e2bf8829be1f9382ae699)
+- Commit `ce58977b7838` [duckctl: record serves its tunnel while waiting for PLAYING](https://github.com/pollen-robotics/microduck/commit/ce58977b783807e33556a7302e08f89d2cf39fcb)
+- PR #638 [robotd-params: the RK809's full volume is 252, the highest its driver accepts](https://github.com/pollen-robotics/microduck/pull/638) — closed
+- PR #643 [Run policies that drive the mouth (65-D obs -> 15 actions), told apart by shape](https://github.com/pollen-robotics/microduck/pull/643) — open
+- PR #644 [duckctl: record serves its tunnel while waiting for PLAYING](https://github.com/pollen-robotics/microduck/pull/644) — closed
 
 ### pollen-robotics/microduck_rl
 
-- Commit `96a6d9b4b494` [Merge pull request #95 from pollen-robotics/xl330-metal-gears](https://github.com/pollen-robotics/microduck_rl/commit/96a6d9b4b4947d7d96ab5957dfef2029bbb77a73)
-- Commit `0dfa96b0d45c` [Metal gears by default, MICRODUCK_PLASTIC_GEARS=1 to train all-plastic](https://github.com/pollen-robotics/microduck_rl/commit/0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04)
-- Commit `11eb06015059` [Docs: metal-gear servo model, rehearsal command delay, velstand metal-gear stage](https://github.com/pollen-robotics/microduck_rl/commit/11eb0601505939ebe574588b6f0cdd534a4b8659)
-- Commit `154fd6a02308` [infer_policy: apply training's BAM command delay (3-6 physics steps)](https://github.com/pollen-robotics/microduck_rl/commit/154fd6a02308374f49422274d954053409a1d47e)
-- Commit `0cbe40ae7ae5` [Bump BAM (xl330m288t-mg-rl): fix friction_base modified in place with per-joint arrays](https://github.com/pollen-robotics/microduck_rl/commit/0cbe40ae7ae5875bb019aeacfa45c07b2c802a28)
-- Commit `632c3a4658bf` [Model metal-gear XL330 (with 1 A current limit) on knees, hip pitches, neck pitch](https://github.com/pollen-robotics/microduck_rl/commit/632c3a4658bf6d6b2824b825599ec84d52394dd1)
-- PR #95 [Model metal-gear XL330 (1 A current limit) on hip pitches, knees, neck pitch — default, with plastic-gear opt-out](https://github.com/pollen-robotics/microduck_rl/pull/95) — closed
+- Commit `e3b30dda7017` [Merge pull request #91 from pollen-robotics/fix/roller-height-band](https://github.com/pollen-robotics/microduck_rl/commit/e3b30dda70177647781a87e5b37ee48e658cc756)
+- PR #91 [rollers: fix com_height_target band (paid the policy to crouch)](https://github.com/pollen-robotics/microduck_rl/pull/91) — closed
+- PR #96 [Crazy duck](https://github.com/pollen-robotics/microduck_rl/pull/96) — closed
 
 ### fanhao375/microduck-replica
 
-- Release [2026.12.3 正式软件 · 追激光，可选的新版配套驱动](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3)
-- Release [2026.12.2 正式软件 · 修复 2026.11.27 起网页上的更新装不上](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.2)
-- Commit `3029c9ee93f9` [Merge pull request #70 from Liangjin5437/codex/a7z-studio-preview6](https://github.com/fanhao375/microduck-replica/commit/3029c9ee93f96d7d92dad06ec6c72d7f490fcafe)
-- Commit `e88af1593201` [docs: verify matching main 1905 artifact and upstream CI provenance](https://github.com/fanhao375/microduck-replica/commit/e88af159320139e78882cf4cc880a0ac40ac424f)
-- Commit `433a9fad1d68` [docs: track detector and laser merges, diagnostic report, and replica 12.3](https://github.com/fanhao375/microduck-replica/commit/433a9fad1d6853b93aa9ab6f6c78f95c0668a4f9)
-- Commit `dc95973d93af` [Point existing 1104 cards to the signed 2026.12.3 update](https://github.com/fanhao375/microduck-replica/commit/dc95973d93afb2d9be6417282e184b454b4053a3)
-- Commit `ac1b5d3fa963` [Merge the published 2026.12.3 software into master](https://github.com/fanhao375/microduck-replica/commit/ac1b5d3fa9631e3c30b1cbe91b1d7dbbc778d9ed)
-- Commit `9b4accc967e1` [Studio: 设置页说明新配套驱动是可选的，追激光才需要](https://github.com/fanhao375/microduck-replica/commit/9b4accc967e1d7b90bee81684221356a2c105801)
-- Commit `0e26ebfee33d` [docs: track detector merge and RK809 volume proposal](https://github.com/fanhao375/microduck-replica/commit/0e26ebfee33d515a0d55025dc0d3844ab4cb4e48)
-- Commit `ab0acb049437` [docs: track RL gear defaults, combined bench and OS media pin](https://github.com/fanhao375/microduck-replica/commit/ab0acb04943797b23b42742ae1e944898da18c56)
+- Commit `e56ddbd4b527` [docs: track RK809 merge and mouth model contract review](https://github.com/fanhao375/microduck-replica/commit/e56ddbd4b5277e73f2411849f1a581f8f55afd7d)
+- Commit `c5214de05f90` [docs: track merged recorder locale and roller reward fixes](https://github.com/fanhao375/microduck-replica/commit/c5214de05f902a65b4e0e6fd78806304961041b3)
+- Commit `ce0bfd8427d4` [docs: track pending recording startup and locale fix](https://github.com/fanhao375/microduck-replica/commit/ce0bfd8427d4f0a021822193899b48cd53ce9fa0)
+- Commit `9f8649191359` [docs: track draft mouth policy contract and closed community training proposal](https://github.com/fanhao375/microduck-replica/commit/9f86491913597ca18caf8a213d779e388f216c3b)
+- Commit `f39d5c73a9c3` [docs: record DVT review evidence for pending RK809 volume fix](https://github.com/fanhao375/microduck-replica/commit/f39d5c73a9c3d95868ae912e152cb56a32fa4978)
+- Commit `c3c21e262392` [docs: track host recording and first-name advertising prototype](https://github.com/fanhao375/microduck-replica/commit/c3c21e26239251c52b770043ce2c51b85762ccfa)
 
 ### mujocolab/mjlab
 
-- PR #1386 [Add scale-invariant adaptive_uniform_mixing option to MotionCommand](https://github.com/mujocolab/mjlab/pull/1386) — open
+- PR #1387 [Upgrade MuJoCo and MuJoCo Warp to 4.1.0](https://github.com/mujocolab/mjlab/pull/1387) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [166a394076da](https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd); pushed `2026-12-01T02:18:55Z`
-- **pollen-robotics/microduck** `main` → [dca975178652](https://github.com/pollen-robotics/microduck/commit/dca975178652cc39360307c3887f864b52636187); pushed `2026-12-01T17:54:52Z`
-- **pollen-robotics/microduck_rl** `develop` → [96a6d9b4b494](https://github.com/pollen-robotics/microduck_rl/commit/96a6d9b4b4947d7d96ab5957dfef2029bbb77a73); pushed `2026-12-01T16:30:20Z`
+- **superobk/microduck-startup** `main` → [22b450a9c10a](https://github.com/superobk/microduck-startup/commit/22b450a9c10a8574204805f358585d49f4b146ca); pushed `2026-12-02T02:45:48Z`
+- **pollen-robotics/microduck** `main` → [7b560444a385](https://github.com/pollen-robotics/microduck/commit/7b560444a3858e8df07c9909e3384cd98a259031); pushed `2026-12-02T15:55:20Z`
+- **pollen-robotics/microduck_rl** `develop` → [e3b30dda7017](https://github.com/pollen-robotics/microduck_rl/commit/e3b30dda70177647781a87e5b37ee48e658cc756); pushed `2026-12-02T15:54:52Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
-- **fanhao375/microduck-replica** `master` → [3029c9ee93f9](https://github.com/fanhao375/microduck-replica/commit/3029c9ee93f96d7d92dad06ec6c72d7f490fcafe); pushed `2026-12-01T16:18:25Z`
+- **fanhao375/microduck-replica** `master` → [e56ddbd4b527](https://github.com/fanhao375/microduck-replica/commit/e56ddbd4b5277e73f2411849f1a581f8f55afd7d); pushed `2026-12-02T16:22:06Z`
 - **joeynyc/awesome-microduck** `main` → [ed2fd2b32729](https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801); pushed `2026-11-27T20:34:42Z`
 - **mujocolab/mjlab** `main` → [a982b2105607](https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de); pushed `2026-11-29T11:27:37Z`
 - **leggedrobotics/rsl_rl** `main` → [4c9900fe2428](https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833); pushed `2026-11-25T09:25:21Z`
