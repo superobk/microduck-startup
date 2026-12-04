@@ -1,0 +1,1048 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T07:58:36Z",
+  "github": [
+    {
+      "repo": "superobk/microduck-startup",
+      "role": "workspace orchestrator",
+      "branch": "main",
+      "head": {
+        "sha": "de7565de7f320956027c7389be9950a0779ffb18",
+        "url": "https://github.com/superobk/microduck-startup/commit/de7565de7f320956027c7389be9950a0779ffb18"
+      },
+      "updated_at": "2026-11-12T08:18:01Z",
+      "pushed_at": "2026-12-03T07:34:14Z",
+      "open_issues_count": 0,
+      "commits": [
+        {
+          "id": "de7565de7f320956027c7389be9950a0779ffb18",
+          "sha": "de7565de7f320956027c7389be9950a0779ffb18",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-03T07:34:13Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/de7565de7f320956027c7389be9950a0779ffb18"
+        },
+        {
+          "id": "22b450a9c10a8574204805f358585d49f4b146ca",
+          "sha": "22b450a9c10a8574204805f358585d49f4b146ca",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-02T02:45:46Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/22b450a9c10a8574204805f358585d49f4b146ca"
+        },
+        {
+          "id": "166a394076da3853367bd7b9b72ba3ad9bc73bdd",
+          "sha": "166a394076da3853367bd7b9b72ba3ad9bc73bdd",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-01T02:18:54Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd"
+        },
+        {
+          "id": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
+          "sha": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-30T08:32:28Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01"
+        },
+        {
+          "id": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
+          "sha": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-29T20:37:19Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/b0fe38d2d001a3df9be4c954879e49fc71dd0907"
+        },
+        {
+          "id": "3b94dc7694016dff3e741936649a17dbf68babba",
+          "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-29T07:34:48Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
+        },
+        {
+          "id": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
+          "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-28T20:11:20Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/df3d2a054870b50c0e13f7136fcc1298f4fae374"
+        },
+        {
+          "id": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
+          "sha": "3bc236a6f99e5add8bc3295e3a714f6e7afd6458",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-11-28T07:55:46Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/3bc236a6f99e5add8bc3295e3a714f6e7afd6458"
+        }
+      ],
+      "releases": [],
+      "pulls": [],
+      "issues": []
+    },
+    {
+      "repo": "pollen-robotics/microduck",
+      "role": "official runtime and hardware software",
+      "branch": "main",
+      "head": {
+        "sha": "8174c33b24f7a9a1c71cb2e19fe8a0db850557fb",
+        "url": "https://github.com/pollen-robotics/microduck/commit/8174c33b24f7a9a1c71cb2e19fe8a0db850557fb"
+      },
+      "updated_at": "2026-12-04T07:21:35Z",
+      "pushed_at": "2026-12-03T18:13:34Z",
+      "open_issues_count": 123,
+      "commits": [
+        {
+          "id": "8174c33b24f7a9a1c71cb2e19fe8a0db850557fb",
+          "sha": "8174c33b24f7a9a1c71cb2e19fe8a0db850557fb",
+          "message": "Merge pull request #639 from pollen-robotics/duckctl-report",
+          "author": "pierre-rouanet",
+          "date": "2026-12-03T16:07:58Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/8174c33b24f7a9a1c71cb2e19fe8a0db850557fb"
+        },
+        {
+          "id": "bf56607de0a8a94896dda71b60f09258a4d4d6ad",
+          "sha": "bf56607de0a8a94896dda71b60f09258a4d4d6ad",
+          "message": "Merge main into duckctl-report",
+          "author": "pierre-rouanet",
+          "date": "2026-12-03T15:49:40Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/bf56607de0a8a94896dda71b60f09258a4d4d6ad"
+        },
+        {
+          "id": "4dcbcdaba3bb03ef57d81555d67cf2dadbe94dbc",
+          "sha": "4dcbcdaba3bb03ef57d81555d67cf2dadbe94dbc",
+          "message": "Merge pull request #641 from pollen-robotics/advertise-first-name",
+          "author": "pierre-rouanet",
+          "date": "2026-12-03T15:37:51Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/4dcbcdaba3bb03ef57d81555d67cf2dadbe94dbc"
+        },
+        {
+          "id": "9e69a85c12218a249387d8807a9f9dbd5580490c",
+          "sha": "9e69a85c12218a249387d8807a9f9dbd5580490c",
+          "message": "duckctl: one candidate for a twin seen twice on one address",
+          "author": "pierre-rouanet",
+          "date": "2026-12-03T14:48:20Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/9e69a85c12218a249387d8807a9f9dbd5580490c"
+        },
+        {
+          "id": "0e39e1df925ef39b0d63e35c777c4619cd74d8de",
+          "sha": "0e39e1df925ef39b0d63e35c777c4619cd74d8de",
+          "message": "duckctl: read the Mac's merged twin, and wait for a late first name",
+          "author": "pierre-rouanet",
+          "date": "2026-12-03T14:43:44Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/0e39e1df925ef39b0d63e35c777c4619cd74d8de"
+        },
+        {
+          "id": "65d691407d802aa4b2725310d7a79003706d5ccd",
+          "sha": "65d691407d802aa4b2725310d7a79003706d5ccd",
+          "message": "Merge pull request #646 from pollen-robotics/release-0.23.2",
+          "author": "apirrone",
+          "date": "2026-12-03T14:13:25Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/65d691407d802aa4b2725310d7a79003706d5ccd"
+        },
+        {
+          "id": "d1e83c99770b5d4a554feb7979173c0e8e31bac5",
+          "sha": "d1e83c99770b5d4a554feb7979173c0e8e31bac5",
+          "message": "Prepare release 0.23.2",
+          "author": "apirrone",
+          "date": "2026-12-03T14:00:44Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/d1e83c99770b5d4a554feb7979173c0e8e31bac5"
+        },
+        {
+          "id": "8b1da22096c6b64b2aacded79f084deef0ece5e8",
+          "sha": "8b1da22096c6b64b2aacded79f084deef0ece5e8",
+          "message": "Merge pull request #643 from pollen-robotics/policy-mouth-dof",
+          "author": "apirrone",
+          "date": "2026-12-03T11:15:41Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/8b1da22096c6b64b2aacded79f084deef0ece5e8"
+        }
+      ],
+      "releases": [
+        {
+          "id": "467855129",
+          "tag": "daemon-v0.23.2",
+          "name": "daemon 0.23.2",
+          "published_at": "2026-12-03T14:21:43Z",
+          "prerelease": false,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-v0.23.2"
+        },
+        {
+          "id": "467490694",
+          "tag": "daemon-dev-stress-test",
+          "name": "daemon 0.23.1-dev.1915.ea30c74 (stress-test)",
+          "published_at": "2026-12-03T09:13:07Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-stress-test"
+        },
+        {
+          "id": "468154149",
+          "tag": "daemon-dev-navette",
+          "name": "daemon 0.23.2-dev.1962.dc75e1c (navette)",
+          "published_at": "2026-12-03T18:13:34Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette"
+        }
+      ],
+      "pulls": [
+        {
+          "id": "659",
+          "number": 659,
+          "title": "robotctl monitor: rate the pad from gaps as measured, not cut to whole ms",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-03T23:27:45Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/659"
+        },
+        {
+          "id": "370",
+          "number": 370,
+          "title": "fix(robotd): complete twist stops with a zero command",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-03T22:32:54Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/370"
+        },
+        {
+          "id": "658",
+          "number": 658,
+          "title": "[autod v2] robotctl motion-watch, and the console draws motion",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-03T17:47:58Z",
+          "merged_at": "2026-12-03T17:47:56Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/658"
+        },
+        {
+          "id": "657",
+          "number": 657,
+          "title": "[autod v2] autod: a steady gaze — tracks by direction, two looks make a thing",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-03T16:48:23Z",
+          "merged_at": "2026-12-03T16:48:20Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/657"
+        },
+        {
+          "id": "656",
+          "number": 656,
+          "title": "[autod v2] mediad, autod: the duck notices what moved",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-03T16:15:30Z",
+          "merged_at": "2026-12-03T16:15:27Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/656"
+        }
+      ],
+      "issues": [
+        {
+          "id": "660",
+          "number": 660,
+          "title": "macOS build broken on `main` (`configd::wifi_ssh` and `nfc::spi`)",
+          "state": "open",
+          "updated_at": "2026-12-04T05:00:19Z",
+          "url": "https://github.com/pollen-robotics/microduck/issues/660"
+        }
+      ]
+    },
+    {
+      "repo": "pollen-robotics/microduck_rl",
+      "role": "official PPO and MuJoCo training",
+      "branch": "develop",
+      "head": {
+        "sha": "e3b30dda70177647781a87e5b37ee48e658cc756",
+        "url": "https://github.com/pollen-robotics/microduck_rl/commit/e3b30dda70177647781a87e5b37ee48e658cc756"
+      },
+      "updated_at": "2026-12-04T03:34:33Z",
+      "pushed_at": "2026-12-03T14:53:10Z",
+      "open_issues_count": 64,
+      "commits": [
+        {
+          "id": "e3b30dda70177647781a87e5b37ee48e658cc756",
+          "sha": "e3b30dda70177647781a87e5b37ee48e658cc756",
+          "message": "Merge pull request #91 from pollen-robotics/fix/roller-height-band",
+          "author": "Drenayaz",
+          "date": "2026-12-02T13:45:32Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/e3b30dda70177647781a87e5b37ee48e658cc756"
+        },
+        {
+          "id": "96a6d9b4b4947d7d96ab5957dfef2029bbb77a73",
+          "sha": "96a6d9b4b4947d7d96ab5957dfef2029bbb77a73",
+          "message": "Merge pull request #95 from pollen-robotics/xl330-metal-gears",
+          "author": "apirrone",
+          "date": "2026-12-01T13:08:23Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/96a6d9b4b4947d7d96ab5957dfef2029bbb77a73"
+        },
+        {
+          "id": "0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04",
+          "sha": "0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04",
+          "message": "Metal gears by default, MICRODUCK_PLASTIC_GEARS=1 to train all-plastic",
+          "author": "apirrone",
+          "date": "2026-12-01T12:59:20Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/0dfa96b0d45cb7f5f44b4b5376580446cc9f0c04"
+        },
+        {
+          "id": "11eb0601505939ebe574588b6f0cdd534a4b8659",
+          "sha": "11eb0601505939ebe574588b6f0cdd534a4b8659",
+          "message": "Docs: metal-gear servo model, rehearsal command delay, velstand metal-gear stage",
+          "author": "apirrone",
+          "date": "2026-11-10T18:31:17Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/11eb0601505939ebe574588b6f0cdd534a4b8659"
+        },
+        {
+          "id": "154fd6a02308374f49422274d954053409a1d47e",
+          "sha": "154fd6a02308374f49422274d954053409a1d47e",
+          "message": "infer_policy: apply training's BAM command delay (3-6 physics steps)",
+          "author": "apirrone",
+          "date": "2026-11-10T16:17:53Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/154fd6a02308374f49422274d954053409a1d47e"
+        },
+        {
+          "id": "0cbe40ae7ae5875bb019aeacfa45c07b2c802a28",
+          "sha": "0cbe40ae7ae5875bb019aeacfa45c07b2c802a28",
+          "message": "Bump BAM (xl330m288t-mg-rl): fix friction_base modified in place with per-joint arrays",
+          "author": "apirrone",
+          "date": "2026-11-10T16:12:01Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/0cbe40ae7ae5875bb019aeacfa45c07b2c802a28"
+        },
+        {
+          "id": "632c3a4658bf6d6b2824b825599ec84d52394dd1",
+          "sha": "632c3a4658bf6d6b2824b825599ec84d52394dd1",
+          "message": "Model metal-gear XL330 (with 1 A current limit) on knees, hip pitches, neck pitch",
+          "author": "apirrone",
+          "date": "2026-11-10T15:59:54Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/632c3a4658bf6d6b2824b825599ec84d52394dd1"
+        },
+        {
+          "id": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
+          "sha": "0daab160d3fb1c2cbaba16a4a19052f36709dd9e",
+          "message": "Merge branch 'velstand_v9_is_v7' into develop",
+          "author": "apirrone",
+          "date": "2026-11-10T14:58:01Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/commit/0daab160d3fb1c2cbaba16a4a19052f36709dd9e"
+        }
+      ],
+      "releases": [],
+      "pulls": [
+        {
+          "id": "97",
+          "number": 97,
+          "title": "Final-CAD model, mouth in the policies, production velstand / kicks / sitstand",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-03T14:58:48Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/97"
+        },
+        {
+          "id": "91",
+          "number": 91,
+          "title": "rollers: fix com_height_target band (paid the policy to crouch)",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-02T13:47:09Z",
+          "merged_at": "2026-12-02T13:45:33Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/91"
+        },
+        {
+          "id": "96",
+          "number": 96,
+          "title": "Crazy duck",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-02T10:27:02Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/96"
+        },
+        {
+          "id": "95",
+          "number": 95,
+          "title": "Model metal-gear XL330 (1 A current limit) on hip pitches, knees, neck pitch — default, with plastic-gear opt-out",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T13:08:24Z",
+          "merged_at": "2026-12-01T13:08:24Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/95"
+        },
+        {
+          "id": "94",
+          "number": 94,
+          "title": "mdp: remove shadowed duplicate pose_target_match",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-01T00:22:39Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/94"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "repo": "IronSpiderMan/MicroDuckModels",
+      "role": "browser MuJoCo and ONNX simulator",
+      "branch": "main",
+      "head": {
+        "sha": "f336dc0a984e8c7bf46e350cb541de54fe1bf9f8",
+        "url": "https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8"
+      },
+      "updated_at": "2026-11-19T03:34:09Z",
+      "pushed_at": "2026-08-30T08:07:55Z",
+      "open_issues_count": 0,
+      "commits": [
+        {
+          "id": "f336dc0a984e8c7bf46e350cb541de54fe1bf9f8",
+          "sha": "f336dc0a984e8c7bf46e350cb541de54fe1bf9f8",
+          "message": "升级为完整 MicroDuck AI 模拟器",
+          "author": "ZackFair-bit",
+          "date": "2026-08-30T08:05:38Z",
+          "url": "https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8"
+        },
+        {
+          "id": "2e4fb0cb7b81f9f0c04fccbaf63a89a97b7aa63c",
+          "sha": "2e4fb0cb7b81f9f0c04fccbaf63a89a97b7aa63c",
+          "message": "添加项目效果图并更新 README",
+          "author": "ZackFair-bit",
+          "date": "2026-08-30T07:16:56Z",
+          "url": "https://github.com/IronSpiderMan/MicroDuckModels/commit/2e4fb0cb7b81f9f0c04fccbaf63a89a97b7aa63c"
+        },
+        {
+          "id": "74f934a11417ee358620af36b99c223751164913",
+          "sha": "74f934a11417ee358620af36b99c223751164913",
+          "message": "初始化提交",
+          "author": "ZackFair-bit",
+          "date": "2026-08-30T07:10:12Z",
+          "url": "https://github.com/IronSpiderMan/MicroDuckModels/commit/74f934a11417ee358620af36b99c223751164913"
+        }
+      ],
+      "releases": [],
+      "pulls": [],
+      "issues": []
+    },
+    {
+      "repo": "fanhao375/microduck-replica",
+      "role": "mechanical reconstruction",
+      "branch": "master",
+      "head": {
+        "sha": "a84491a084e8c6b35c363f12b1c0bb646e49c892",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/a84491a084e8c6b35c363f12b1c0bb646e49c892"
+      },
+      "updated_at": "2026-12-04T07:47:49Z",
+      "pushed_at": "2026-12-04T06:47:39Z",
+      "open_issues_count": 28,
+      "commits": [
+        {
+          "id": "a84491a084e8c6b35c363f12b1c0bb646e49c892",
+          "sha": "a84491a084e8c6b35c363f12b1c0bb646e49c892",
+          "message": "docs: track autonomous gaze, navette prototype and pending control proposals",
+          "author": "fanhao375",
+          "date": "2026-12-04T02:07:46Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/a84491a084e8c6b35c363f12b1c0bb646e49c892"
+        },
+        {
+          "id": "26efbd0186d8044722d23ad0288a7c1a128f8fec",
+          "sha": "26efbd0186d8044722d23ad0288a7c1a128f8fec",
+          "message": "docs: track report merge and separate autonomy development evidence",
+          "author": "fanhao375",
+          "date": "2026-12-03T16:31:11Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/26efbd0186d8044722d23ad0288a7c1a128f8fec"
+        },
+        {
+          "id": "fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542",
+          "sha": "fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542",
+          "message": "docs: track formal 0.23.2 and separate main and autonomy proposals",
+          "author": "fanhao375",
+          "date": "2026-12-03T15:42:04Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542"
+        },
+        {
+          "id": "15946f156a05a4ecd3c5ecdd9f61052c99a8121a",
+          "sha": "15946f156a05a4ecd3c5ecdd9f61052c99a8121a",
+          "message": "docs: track pending 0.23.2 preparation and development artifact",
+          "author": "fanhao375",
+          "date": "2026-12-03T14:13:28Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/15946f156a05a4ecd3c5ecdd9f61052c99a8121a"
+        },
+        {
+          "id": "61be36d535146bca5ad3b8c3f82337644875731f",
+          "sha": "61be36d535146bca5ad3b8c3f82337644875731f",
+          "message": "docs: track merged mouth model API and pending OS detector v3",
+          "author": "fanhao375",
+          "date": "2026-12-03T12:13:57Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/61be36d535146bca5ad3b8c3f82337644875731f"
+        },
+        {
+          "id": "0973540f24105d9854aeed634433e8a2e0e76fea",
+          "sha": "0973540f24105d9854aeed634433e8a2e0e76fea",
+          "message": "docs: track mouth model API 3 and refreshed stress prototype",
+          "author": "fanhao375",
+          "date": "2026-12-03T10:11:34Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/0973540f24105d9854aeed634433e8a2e0e76fea"
+        },
+        {
+          "id": "ff7d4744739879db62354ea39330cbda529dfd46",
+          "sha": "ff7d4744739879db62354ea39330cbda529dfd46",
+          "message": "docs: refresh group 18 QR code valid before December 10",
+          "author": "fanhao375",
+          "date": "2026-12-03T09:29:52Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ff7d4744739879db62354ea39330cbda529dfd46"
+        },
+        {
+          "id": "e56ddbd4b5277e73f2411849f1a581f8f55afd7d",
+          "sha": "e56ddbd4b5277e73f2411849f1a581f8f55afd7d",
+          "message": "docs: track RK809 merge and mouth model contract review",
+          "author": "fanhao375",
+          "date": "2026-12-02T16:21:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/e56ddbd4b5277e73f2411849f1a581f8f55afd7d"
+        }
+      ],
+      "releases": [
+        {
+          "id": "464961583",
+          "tag": "microduck-software-v2026.12.3",
+          "name": "2026.12.3 正式软件 · 追激光，可选的新版配套驱动",
+          "published_at": "2026-12-01T15:15:19Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3"
+        },
+        {
+          "id": "464419267",
+          "tag": "microduck-software-v2026.12.2",
+          "name": "2026.12.2 正式软件 · 修复 2026.11.27 起网页上的更新装不上",
+          "published_at": "2026-12-01T07:34:21Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.2"
+        },
+        {
+          "id": "463161412",
+          "tag": "microduck-software-v2026.12.1",
+          "name": "2026.12.1 正式软件 · 蓝牙耳机当麦克风，新的「麦克风」页",
+          "published_at": "2026-11-30T09:43:47Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.1"
+        }
+      ],
+      "pulls": [
+        {
+          "id": "71",
+          "number": 71,
+          "title": "语音蓝牙：耳机麦克风连接稳定化（只等耳机自己连、开声道前等链路安静、芯片卡死时提供重启）",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-04T06:47:40Z",
+          "merged_at": "2026-12-04T06:47:40Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/71"
+        },
+        {
+          "id": "70",
+          "number": 70,
+          "title": "Cubie A7Z：交付 Studio 调试、网页遥控及双行走模型整机镜像",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-01T16:18:25Z",
+          "merged_at": "2026-12-01T16:18:25Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/70"
+        },
+        {
+          "id": "68",
+          "number": 68,
+          "title": "feat(studio): v0.23 robotd/autod dual-mode compatibility + autonomous UI",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-27T10:01:19Z",
+          "merged_at": "2026-11-27T10:01:18Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/68"
+        },
+        {
+          "id": "65",
+          "number": 65,
+          "title": "feat(mediad): 提供可选夜间曝光源码补丁",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-20T06:34:29Z",
+          "merged_at": "2026-11-20T06:34:29Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/65"
+        },
+        {
+          "id": "64",
+          "number": 64,
+          "title": "feat(studio): 备份恢复、安全关机与证书下载入口",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-20T06:34:29Z",
+          "merged_at": "2026-11-20T06:34:29Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/64"
+        }
+      ],
+      "issues": [
+        {
+          "id": "69",
+          "number": 69,
+          "title": "WeChat",
+          "state": "open",
+          "updated_at": "2026-11-26T19:59:16Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/69"
+        },
+        {
+          "id": "49",
+          "number": 49,
+          "title": "拼团咨询：HAT 板 + imu_to_dxl 板（越南） / Group buy inquiry: HAT + IMU board (Vietnam)",
+          "state": "open",
+          "updated_at": "2026-11-21T22:16:14Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/49"
+        }
+      ]
+    },
+    {
+      "repo": "joeynyc/awesome-microduck",
+      "role": "community index",
+      "branch": "main",
+      "head": {
+        "sha": "ed2fd2b327297cf909b495c3513263269e157801",
+        "url": "https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801"
+      },
+      "updated_at": "2026-12-01T23:15:36Z",
+      "pushed_at": "2026-11-27T20:34:42Z",
+      "open_issues_count": 0,
+      "commits": [
+        {
+          "id": "ed2fd2b327297cf909b495c3513263269e157801",
+          "sha": "ed2fd2b327297cf909b495c3513263269e157801",
+          "message": "Add two native iOS remotes, a VR game, an agent RL workbench and a body-sway script (#56)",
+          "author": "joeynyc",
+          "date": "2026-11-27T20:34:39Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801"
+        },
+        {
+          "id": "0065d6f9780f5314d53be5039f37bee5e294885a",
+          "sha": "0065d6f9780f5314d53be5039f37bee5e294885a",
+          "message": "Add Microduck reward sweep (#55)",
+          "author": "bsh12341",
+          "date": "2026-11-27T20:34:07Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/0065d6f9780f5314d53be5039f37bee5e294885a"
+        },
+        {
+          "id": "4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8",
+          "sha": "4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8",
+          "message": "Add camera-based football, a Mac C++ walk trainer, a JEPA world-model demo and three community entries (#54)",
+          "author": "joeynyc",
+          "date": "2026-11-24T13:37:31Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8"
+        },
+        {
+          "id": "418ff4590b3df5d536fda40e75db93fda4d4474e",
+          "sha": "418ff4590b3df5d536fda40e75db93fda4d4474e",
+          "message": "Add a hardware-tested docking policy, a trick pack, DuckFightClub sumo and three community entries (#53)",
+          "author": "joeynyc",
+          "date": "2026-11-22T21:28:33Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/418ff4590b3df5d536fda40e75db93fda4d4474e"
+        },
+        {
+          "id": "944ad8fad819756d3d7f98b8458b812dafb466ec",
+          "sha": "944ad8fad819756d3d7f98b8458b812dafb466ec",
+          "message": "Add a Gazebo port, a Windows training setup and an iOS Studio shell (#52)",
+          "author": "joeynyc",
+          "date": "2026-11-18T20:51:38Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/944ad8fad819756d3d7f98b8458b812dafb466ec"
+        },
+        {
+          "id": "d05989b9bde32f299dffab4a8541a8092e02a960",
+          "sha": "d05989b9bde32f299dffab4a8541a8092e02a960",
+          "message": "Add MicroDuck Dialogue (#51)",
+          "author": "joeynyc",
+          "date": "2026-11-17T08:49:15Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/d05989b9bde32f299dffab4a8541a8092e02a960"
+        },
+        {
+          "id": "d84c77fdc572612b824f1ec767a28143a82b71fb",
+          "sha": "d84c77fdc572612b824f1ec767a28143a82b71fb",
+          "message": "Add AMD-trained soccer skills and a ball-balance experiment (#49)",
+          "author": "joeynyc",
+          "date": "2026-11-16T11:43:32Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/d84c77fdc572612b824f1ec767a28143a82b71fb"
+        },
+        {
+          "id": "09bebf9ed359f68797a15b4ed1b7166faa73d37a",
+          "sha": "09bebf9ed359f68797a15b4ed1b7166faa73d37a",
+          "message": "Add per-robot HD-1910 policies (#48)",
+          "author": "joeynyc",
+          "date": "2026-11-13T21:19:28Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/09bebf9ed359f68797a15b4ed1b7166faa73d37a"
+        }
+      ],
+      "releases": [],
+      "pulls": [
+        {
+          "id": "56",
+          "number": 56,
+          "title": "Add two native iOS remotes, a VR game, an agent RL workbench and a body-sway script",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-27T20:34:43Z",
+          "merged_at": "2026-11-27T20:34:40Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/56"
+        },
+        {
+          "id": "55",
+          "number": 55,
+          "title": "Add Microduck reward sweep",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-27T20:34:08Z",
+          "merged_at": "2026-11-27T20:34:07Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/55"
+        },
+        {
+          "id": "54",
+          "number": 54,
+          "title": "Add camera-based football, a Mac C++ walk trainer, a JEPA world-model demo and three community entries",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-24T13:37:34Z",
+          "merged_at": "2026-11-24T13:37:31Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/54"
+        },
+        {
+          "id": "50",
+          "number": 50,
+          "title": "Update DuckSpace entry",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-22T21:52:51Z",
+          "merged_at": null,
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/50"
+        },
+        {
+          "id": "53",
+          "number": 53,
+          "title": "Add a hardware-tested docking policy, a trick pack, DuckFightClub sumo and three community entries",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-11-22T21:28:35Z",
+          "merged_at": "2026-11-22T21:28:33Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/53"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "repo": "mujocolab/mjlab",
+      "role": "MuJoCo Warp RL framework",
+      "branch": "main",
+      "head": {
+        "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
+        "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
+      },
+      "updated_at": "2026-12-04T03:45:42Z",
+      "pushed_at": "2026-11-29T11:27:37Z",
+      "open_issues_count": 75,
+      "commits": [
+        {
+          "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
+          "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
+          "message": "Download demo assets from a GitHub release instead of GCS. (#1380)",
+          "author": "kevinzakka",
+          "date": "2026-11-28T00:07:06Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
+        },
+        {
+          "id": "d872bfd2b048da657345c07669172fa284b38abf",
+          "sha": "d872bfd2b048da657345c07669172fa284b38abf",
+          "message": "Add SimulationCfg.nccdmax (#1374)",
+          "author": "bd-pmorais",
+          "date": "2026-11-25T04:09:35Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/d872bfd2b048da657345c07669172fa284b38abf"
+        },
+        {
+          "id": "1f48001802bd89257537c2dc16979d41b9686e86",
+          "sha": "1f48001802bd89257537c2dc16979d41b9686e86",
+          "message": "Preserve camera projection batch dimensions (#1372)",
+          "author": "Ramcharan49",
+          "date": "2026-11-22T18:43:23Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/1f48001802bd89257537c2dc16979d41b9686e86"
+        },
+        {
+          "id": "55182f0903b8359033fca90560aab871c417465d",
+          "sha": "55182f0903b8359033fca90560aab871c417465d",
+          "message": "Score tracking body velocities relative to the anchor heading. (#1274)",
+          "author": "qiayuanl",
+          "date": "2026-11-20T05:39:33Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/55182f0903b8359033fca90560aab871c417465d"
+        },
+        {
+          "id": "5e3b2e6cf1f00b37515a6658d1972e47e6059da0",
+          "sha": "5e3b2e6cf1f00b37515a6658d1972e47e6059da0",
+          "message": "Add G1 ankle coupled limits via fixed tendons (#1367)",
+          "author": "qiayuanl",
+          "date": "2026-11-17T23:59:34Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/5e3b2e6cf1f00b37515a6658d1972e47e6059da0"
+        },
+        {
+          "id": "6ab9846ea068714678fd0e9f791f898c6b697b20",
+          "sha": "6ab9846ea068714678fd0e9f791f898c6b697b20",
+          "message": "Read joint limits from the model so they follow DR. (#1365)",
+          "author": "kevinzakka",
+          "date": "2026-11-14T19:29:51Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/6ab9846ea068714678fd0e9f791f898c6b697b20"
+        },
+        {
+          "id": "f548b666eb49cf726afae8c5e0daf68af89291c9",
+          "sha": "f548b666eb49cf726afae8c5e0daf68af89291c9",
+          "message": "Reset recurrent policies on truncation when the viewer drives a raw env. (#1359)",
+          "author": "kevinzakka",
+          "date": "2026-11-14T18:45:37Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/f548b666eb49cf726afae8c5e0daf68af89291c9"
+        },
+        {
+          "id": "1b5c91c923ee4bc4159f3dce9cc85b52f88b6bd5",
+          "sha": "1b5c91c923ee4bc4159f3dce9cc85b52f88b6bd5",
+          "message": "Give RGB and depth YAM tasks distinct experiment names (#1326)",
+          "author": "Kaweees",
+          "date": "2026-11-13T04:16:36Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/1b5c91c923ee4bc4159f3dce9cc85b52f88b6bd5"
+        }
+      ],
+      "releases": [
+        {
+          "id": "461166475",
+          "tag": "demo-assets",
+          "name": "Demo assets",
+          "published_at": "2026-11-27T23:53:05Z",
+          "prerelease": true,
+          "url": "https://github.com/mujocolab/mjlab/releases/tag/demo-assets"
+        },
+        {
+          "id": "445735432",
+          "tag": "v1.6.1",
+          "name": "mjlab v1.6.1",
+          "published_at": "2026-11-15T01:34:00Z",
+          "prerelease": false,
+          "url": "https://github.com/mujocolab/mjlab/releases/tag/v1.6.1"
+        },
+        {
+          "id": "367338270",
+          "tag": "v1.6.0",
+          "name": "mjlab v1.6.0",
+          "published_at": "2026-08-09T00:26:35Z",
+          "prerelease": false,
+          "url": "https://github.com/mujocolab/mjlab/releases/tag/v1.6.0"
+        }
+      ],
+      "pulls": [
+        {
+          "id": "1387",
+          "number": 1387,
+          "title": "Upgrade MuJoCo and MuJoCo Warp to 4.1.0",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-03T02:17:14Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1387"
+        },
+        {
+          "id": "1386",
+          "number": 1386,
+          "title": "Add scale-invariant adaptive_uniform_mixing option to MotionCommand",
+          "state": "open",
+          "draft": true,
+          "updated_at": "2026-12-02T02:18:12Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1386"
+        },
+        {
+          "id": "1385",
+          "number": 1385,
+          "title": "Fix RSL-RL bootstrapping at simultaneous termination and timeout",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-29T20:34:28Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1385"
+        },
+        {
+          "id": "1384",
+          "number": 1384,
+          "title": "fix(rl): stabilize spatial softmax at low temperatures",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-29T17:50:39Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1384"
+        },
+        {
+          "id": "1289",
+          "number": 1289,
+          "title": "Read position components without constructing full poses",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-28T16:48:39Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1289"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "repo": "leggedrobotics/rsl_rl",
+      "role": "PPO runner and algorithms",
+      "branch": "main",
+      "head": {
+        "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
+        "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
+      },
+      "updated_at": "2026-12-03T22:39:14Z",
+      "pushed_at": "2026-11-25T09:25:21Z",
+      "open_issues_count": 50,
+      "commits": [
+        {
+          "id": "4c9900fe242805266b30a91cd75302a6ad376833",
+          "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
+          "message": "Bump version to 6.0.0",
+          "author": "ClemensSchwarke",
+          "date": "2026-11-20T16:33:00Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
+        },
+        {
+          "id": "6bf0c871d1af7b584eb6a9acc4abda9c414b9bae",
+          "sha": "6bf0c871d1af7b584eb6a9acc4abda9c414b9bae",
+          "message": "Raise the default SAC learning rates to 3e-4 (#304)",
+          "author": "lgulich",
+          "date": "2026-11-20T08:07:21Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/6bf0c871d1af7b584eb6a9acc4abda9c414b9bae"
+        },
+        {
+          "id": "c88d9737c1f03eb08c89a5b6acbc3e87889d7748",
+          "sha": "c88d9737c1f03eb08c89a5b6acbc3e87889d7748",
+          "message": "Distributed training and CNN support for SAC (#274)",
+          "author": "lgulich",
+          "date": "2026-11-17T17:14:42Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/c88d9737c1f03eb08c89a5b6acbc3e87889d7748"
+        },
+        {
+          "id": "ea39cc2ae4a615c3d70d4ed9055d8b6e3b4c8acd",
+          "sha": "ea39cc2ae4a615c3d70d4ed9055d8b6e3b4c8acd",
+          "message": "Capture SAC updates and environment interaction in CUDA graphs (#273)",
+          "author": "lgulich",
+          "date": "2026-11-16T11:12:55Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/ea39cc2ae4a615c3d70d4ed9055d8b6e3b4c8acd"
+        },
+        {
+          "id": "8945bdcbc364f388e14caebf547dbf302d89e491",
+          "sha": "8945bdcbc364f388e14caebf547dbf302d89e491",
+          "message": "Remove unused init_weights functions (#262)",
+          "author": "ClemensSchwarke",
+          "date": "2026-11-10T18:32:06Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/8945bdcbc364f388e14caebf547dbf302d89e491"
+        },
+        {
+          "id": "a2176aef999dfe61ea43463c5dcbe6f27ac32949",
+          "sha": "a2176aef999dfe61ea43463c5dcbe6f27ac32949",
+          "message": "Clean up algorithm statistics for the logger (#265)",
+          "author": "ClemensSchwarke",
+          "date": "2026-11-10T18:20:57Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/a2176aef999dfe61ea43463c5dcbe6f27ac32949"
+        },
+        {
+          "id": "feb2267bc4e5d357bb2d101eeded0e6b7b6871a1",
+          "sha": "feb2267bc4e5d357bb2d101eeded0e6b7b6871a1",
+          "message": "Add PPO configuration checks (#260)",
+          "author": "ClemensSchwarke",
+          "date": "2026-11-10T15:04:33Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/feb2267bc4e5d357bb2d101eeded0e6b7b6871a1"
+        },
+        {
+          "id": "b61a24b064e63379ed6dba1ecba0485ecbb68da9",
+          "sha": "b61a24b064e63379ed6dba1ecba0485ecbb68da9",
+          "message": "Add SAC with optional FlashSAC components (#254)",
+          "author": "rafaelcathomen",
+          "date": "2026-11-10T15:01:11Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/commit/b61a24b064e63379ed6dba1ecba0485ecbb68da9"
+        }
+      ],
+      "releases": [
+        {
+          "id": "452934682",
+          "tag": "v6.0.0",
+          "name": "v6.0.0",
+          "published_at": "2026-11-20T16:57:27Z",
+          "prerelease": false,
+          "url": "https://github.com/leggedrobotics/rsl_rl/releases/tag/v6.0.0"
+        },
+        {
+          "id": "426874067",
+          "tag": "v5.5.2",
+          "name": "v5.5.2",
+          "published_at": "2026-10-28T16:03:34Z",
+          "prerelease": false,
+          "url": "https://github.com/leggedrobotics/rsl_rl/releases/tag/v5.5.2"
+        },
+        {
+          "id": "385457519",
+          "tag": "v5.5.1",
+          "name": "v5.5.1",
+          "published_at": "2026-09-09T11:38:40Z",
+          "prerelease": false,
+          "url": "https://github.com/leggedrobotics/rsl_rl/releases/tag/v5.5.1"
+        }
+      ],
+      "pulls": [
+        {
+          "id": "271",
+          "number": 271,
+          "title": "Add ExecuTorch export for policies",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-30T13:55:07Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/271"
+        },
+        {
+          "id": "314",
+          "number": 314,
+          "title": "Exclude zero-padded steps from the RND loss for recurrent models",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-26T20:21:23Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/314"
+        },
+        {
+          "id": "313",
+          "number": 313,
+          "title": "Continue after the last completed iteration when resuming instead of re-running it",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-26T20:21:20Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/313"
+        },
+        {
+          "id": "312",
+          "number": 312,
+          "title": "Scale RND weight schedule final_value by step_dt",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-26T16:57:19Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/312"
+        },
+        {
+          "id": "302",
+          "number": 302,
+          "title": "Add optional dynamic batch size to ONNX policy export",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-11-26T07:29:31Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/302"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "social": [],
+  "errors": []
+}
