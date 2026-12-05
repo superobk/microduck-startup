@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:55:04Z",
+  "generated_at": "2026-12-05T20:35:05Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
-        "url": "https://github.com/superobk/microduck-startup/commit/50e455a8602f3a4716efed494d4c2b4f9dc4ba66"
+        "sha": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
+        "url": "https://github.com/superobk/microduck-startup/commit/60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-04T20:55:41Z",
+      "pushed_at": "2026-12-05T07:55:17Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
+          "sha": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-05T07:55:16Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254"
+        },
         {
           "id": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
           "sha": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-29T20:37:19Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b0fe38d2d001a3df9be4c954879e49fc71dd0907"
-        },
-        {
-          "id": "3b94dc7694016dff3e741936649a17dbf68babba",
-          "sha": "3b94dc7694016dff3e741936649a17dbf68babba",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-29T07:34:48Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "600d1236da80cde78352cdf07cb6efb3da3f2020",
         "url": "https://github.com/pollen-robotics/microduck/commit/600d1236da80cde78352cdf07cb6efb3da3f2020"
       },
-      "updated_at": "2026-12-05T05:32:54Z",
-      "pushed_at": "2026-12-04T11:05:16Z",
+      "updated_at": "2026-12-05T20:02:05Z",
+      "pushed_at": "2026-12-05T20:17:59Z",
       "open_issues_count": 124,
       "commits": [
         {
@@ -162,31 +162,41 @@
       ],
       "releases": [
         {
-          "id": "468942499",
-          "tag": "daemon-dev-robotd-subscribe-rate",
-          "name": "daemon 0.23.2-dev.1971.fd785c1 (robotd-subscribe-rate)",
-          "published_at": "2026-12-04T09:35:01Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-robotd-subscribe-rate"
-        },
-        {
-          "id": "468970041",
+          "id": "470628597",
           "tag": "daemon-dev-navette",
-          "name": "daemon 0.23.2-dev.1973.a360ac1 (navette)",
-          "published_at": "2026-12-04T10:00:18Z",
+          "name": "daemon 0.23.2-dev.1981.1bb19d4 (navette)",
+          "published_at": "2026-12-05T20:18:00Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette"
         },
         {
-          "id": "468935425",
-          "tag": "daemon-dev-main",
-          "name": "daemon 0.23.2-dev.1967.600d123 (main)",
-          "published_at": "2026-12-04T09:28:16Z",
+          "id": "470621115",
+          "tag": "daemon-dev-av2/emergent-research",
+          "name": "daemon 0.23.2-dev.1979.e53ad99 (av2/emergent-research)",
+          "published_at": "2026-12-05T20:05:33Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/emergent-research"
+        },
+        {
+          "id": "470621665",
+          "tag": "daemon-dev-autod-v2",
+          "name": "daemon 0.23.2-dev.1980.af5678f (autod-v2)",
+          "published_at": "2026-12-05T20:06:23Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2"
         }
       ],
       "pulls": [
+        {
+          "id": "667",
+          "number": 667,
+          "title": "[autod v2] docs: research on emergent, learned behaviour",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-05T20:01:23Z",
+          "merged_at": "2026-12-05T20:01:20Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/667"
+        },
         {
           "id": "370",
           "number": 370,
@@ -226,16 +236,6 @@
           "updated_at": "2026-12-04T09:32:39Z",
           "merged_at": "2026-12-04T09:32:36Z",
           "url": "https://github.com/pollen-robotics/microduck/pull/663"
-        },
-        {
-          "id": "664",
-          "number": 664,
-          "title": "robotd: a subscription's rate on a schedule, so 50 Hz is 50 Hz",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-04T09:34:45Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/664"
         }
       ],
       "issues": []
@@ -248,8 +248,8 @@
         "sha": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21"
       },
-      "updated_at": "2026-12-05T01:50:22Z",
-      "pushed_at": "2026-12-04T16:35:37Z",
+      "updated_at": "2026-12-05T08:03:37Z",
+      "pushed_at": "2026-12-05T19:55:04Z",
       "open_issues_count": 63,
       "commits": [
         {
@@ -421,7 +421,7 @@
         "sha": "5fad9b9a387827497c85518ae37a18e460d70c1b",
         "url": "https://github.com/fanhao375/microduck-replica/commit/5fad9b9a387827497c85518ae37a18e460d70c1b"
       },
-      "updated_at": "2026-12-05T02:23:29Z",
+      "updated_at": "2026-12-05T12:22:43Z",
       "pushed_at": "2026-12-05T04:56:03Z",
       "open_issues_count": 28,
       "commits": [
@@ -727,7 +727,7 @@
         "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
-      "updated_at": "2026-12-04T21:06:30Z",
+      "updated_at": "2026-12-05T13:18:21Z",
       "pushed_at": "2026-11-29T11:27:37Z",
       "open_issues_count": 75,
       "commits": [
