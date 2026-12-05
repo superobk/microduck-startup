@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:55:23Z",
+  "generated_at": "2026-12-05T07:55:04Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "6dde25bb0e3b52979448517f0ea473e62a5c81c9",
-        "url": "https://github.com/superobk/microduck-startup/commit/6dde25bb0e3b52979448517f0ea473e62a5c81c9"
+        "sha": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
+        "url": "https://github.com/superobk/microduck-startup/commit/50e455a8602f3a4716efed494d4c2b4f9dc4ba66"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-04T07:58:54Z",
+      "pushed_at": "2026-12-04T20:55:41Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
+          "sha": "50e455a8602f3a4716efed494d4c2b4f9dc4ba66",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-04T20:55:39Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/50e455a8602f3a4716efed494d4c2b4f9dc4ba66"
+        },
         {
           "id": "6dde25bb0e3b52979448517f0ea473e62a5c81c9",
           "sha": "6dde25bb0e3b52979448517f0ea473e62a5c81c9",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-29T07:34:48Z",
           "url": "https://github.com/superobk/microduck-startup/commit/3b94dc7694016dff3e741936649a17dbf68babba"
-        },
-        {
-          "id": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
-          "sha": "df3d2a054870b50c0e13f7136fcc1298f4fae374",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-28T20:11:20Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/df3d2a054870b50c0e13f7136fcc1298f4fae374"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "600d1236da80cde78352cdf07cb6efb3da3f2020",
         "url": "https://github.com/pollen-robotics/microduck/commit/600d1236da80cde78352cdf07cb6efb3da3f2020"
       },
-      "updated_at": "2026-12-04T19:33:50Z",
+      "updated_at": "2026-12-05T05:32:54Z",
       "pushed_at": "2026-12-04T11:05:16Z",
       "open_issues_count": 124,
       "commits": [
@@ -188,6 +188,16 @@
       ],
       "pulls": [
         {
+          "id": "370",
+          "number": 370,
+          "title": "fix(robotd): complete twist stops with a zero command",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-05T04:13:42Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/370"
+        },
+        {
           "id": "666",
           "number": 666,
           "title": "[autod v2] autod: company, and going over to somebody",
@@ -226,16 +236,6 @@
           "updated_at": "2026-12-04T09:34:45Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/664"
-        },
-        {
-          "id": "662",
-          "number": 662,
-          "title": "kinematics: the DVT model, mouth hinge included",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-04T09:21:39Z",
-          "merged_at": "2026-12-04T09:21:37Z",
-          "url": "https://github.com/pollen-robotics/microduck/pull/662"
         }
       ],
       "issues": []
@@ -248,7 +248,7 @@
         "sha": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21"
       },
-      "updated_at": "2026-12-04T17:41:08Z",
+      "updated_at": "2026-12-05T01:50:22Z",
       "pushed_at": "2026-12-04T16:35:37Z",
       "open_issues_count": 63,
       "commits": [
@@ -418,13 +418,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "c41d112665814a6f109bed525dc52260859a6c8d",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/c41d112665814a6f109bed525dc52260859a6c8d"
+        "sha": "5fad9b9a387827497c85518ae37a18e460d70c1b",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/5fad9b9a387827497c85518ae37a18e460d70c1b"
       },
-      "updated_at": "2026-12-04T19:45:07Z",
-      "pushed_at": "2026-12-04T16:13:44Z",
+      "updated_at": "2026-12-05T02:23:29Z",
+      "pushed_at": "2026-12-05T04:56:03Z",
       "open_issues_count": 28,
       "commits": [
+        {
+          "id": "5fad9b9a387827497c85518ae37a18e460d70c1b",
+          "sha": "5fad9b9a387827497c85518ae37a18e460d70c1b",
+          "message": "docs: track stop PR 370 DVT sync with source-scoped checks",
+          "author": "fanhao375",
+          "date": "2026-12-05T04:55:59Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/5fad9b9a387827497c85518ae37a18e460d70c1b"
+        },
         {
           "id": "c41d112665814a6f109bed525dc52260859a6c8d",
           "sha": "c41d112665814a6f109bed525dc52260859a6c8d",
@@ -480,14 +488,6 @@
           "author": "fanhao375",
           "date": "2026-12-03T16:31:11Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/26efbd0186d8044722d23ad0288a7c1a128f8fec"
-        },
-        {
-          "id": "fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542",
-          "sha": "fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542",
-          "message": "docs: track formal 0.23.2 and separate main and autonomy proposals",
-          "author": "fanhao375",
-          "date": "2026-12-03T15:42:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/fa71c7e12f55d27cc1d4bef8f04fc9def8b8b542"
         }
       ],
       "releases": [
@@ -727,7 +727,7 @@
         "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
         "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
       },
-      "updated_at": "2026-12-04T16:13:15Z",
+      "updated_at": "2026-12-04T21:06:30Z",
       "pushed_at": "2026-11-29T11:27:37Z",
       "open_issues_count": 75,
       "commits": [
