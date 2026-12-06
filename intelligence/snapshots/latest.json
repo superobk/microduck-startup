@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:35:05Z",
+  "generated_at": "2026-12-06T07:41:04Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
-        "url": "https://github.com/superobk/microduck-startup/commit/60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254"
+        "sha": "fa8d59da432fea8f2d809cf87df2165015999502",
+        "url": "https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-05T07:55:17Z",
+      "pushed_at": "2026-12-05T20:35:25Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "fa8d59da432fea8f2d809cf87df2165015999502",
+          "sha": "fa8d59da432fea8f2d809cf87df2165015999502",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-05T20:35:23Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502"
+        },
         {
           "id": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
           "sha": "60ba2efd3c952f67f9fa2fe0ac51ce23a99e9254",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-11-30T08:32:28Z",
           "url": "https://github.com/superobk/microduck-startup/commit/bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01"
-        },
-        {
-          "id": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
-          "sha": "b0fe38d2d001a3df9be4c954879e49fc71dd0907",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-29T20:37:19Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b0fe38d2d001a3df9be4c954879e49fc71dd0907"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "600d1236da80cde78352cdf07cb6efb3da3f2020",
         "url": "https://github.com/pollen-robotics/microduck/commit/600d1236da80cde78352cdf07cb6efb3da3f2020"
       },
-      "updated_at": "2026-12-05T20:02:05Z",
+      "updated_at": "2026-12-06T06:45:47Z",
       "pushed_at": "2026-12-05T20:17:59Z",
       "open_issues_count": 124,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21"
       },
-      "updated_at": "2026-12-05T08:03:37Z",
+      "updated_at": "2026-12-06T04:12:26Z",
       "pushed_at": "2026-12-05T19:55:04Z",
       "open_issues_count": 63,
       "commits": [
@@ -418,13 +418,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "5fad9b9a387827497c85518ae37a18e460d70c1b",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/5fad9b9a387827497c85518ae37a18e460d70c1b"
+        "sha": "6b28fcdde5243436157c2ccf32f361a35dba616d",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/6b28fcdde5243436157c2ccf32f361a35dba616d"
       },
       "updated_at": "2026-12-05T12:22:43Z",
-      "pushed_at": "2026-12-05T04:56:03Z",
+      "pushed_at": "2026-12-06T03:45:46Z",
       "open_issues_count": 28,
       "commits": [
+        {
+          "id": "6b28fcdde5243436157c2ccf32f361a35dba616d",
+          "sha": "6b28fcdde5243436157c2ccf32f361a35dba616d",
+          "message": "docs: track Navette runtime migration and OS detector fix",
+          "author": "fanhao375",
+          "date": "2026-12-06T03:45:42Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/6b28fcdde5243436157c2ccf32f361a35dba616d"
+        },
         {
           "id": "5fad9b9a387827497c85518ae37a18e460d70c1b",
           "sha": "5fad9b9a387827497c85518ae37a18e460d70c1b",
@@ -480,14 +488,6 @@
           "author": "fanhao375",
           "date": "2026-12-04T02:07:46Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/a84491a084e8c6b35c363f12b1c0bb646e49c892"
-        },
-        {
-          "id": "26efbd0186d8044722d23ad0288a7c1a128f8fec",
-          "sha": "26efbd0186d8044722d23ad0288a7c1a128f8fec",
-          "message": "docs: track report merge and separate autonomy development evidence",
-          "author": "fanhao375",
-          "date": "2026-12-03T16:31:11Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/26efbd0186d8044722d23ad0288a7c1a128f8fec"
         }
       ],
       "releases": [
@@ -729,7 +729,7 @@
       },
       "updated_at": "2026-12-05T13:18:21Z",
       "pushed_at": "2026-11-29T11:27:37Z",
-      "open_issues_count": 75,
+      "open_issues_count": 76,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -824,6 +824,16 @@
       ],
       "pulls": [
         {
+          "id": "1389",
+          "number": 1389,
+          "title": "[docs] Update Cloud Training README doc link",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-06T00:51:50Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1389"
+        },
+        {
           "id": "1387",
           "number": 1387,
           "title": "Upgrade MuJoCo and MuJoCo Warp to 4.1.0",
@@ -862,16 +872,6 @@
           "updated_at": "2026-11-29T17:50:39Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1384"
-        },
-        {
-          "id": "1289",
-          "number": 1289,
-          "title": "Read position components without constructing full poses",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-11-28T16:48:39Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1289"
         }
       ],
       "issues": []
