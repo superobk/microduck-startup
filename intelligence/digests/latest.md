@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-06T07:41:04Z`
+Generated: `2026-12-06T20:36:42Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,19 +8,15 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `fa8d59da432f` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502)
+- Commit `cea155e09c38` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b)
 
-### fanhao375/microduck-replica
+### pollen-robotics/microduck_rl
 
-- Commit `6b28fcdde524` [docs: track Navette runtime migration and OS detector fix](https://github.com/fanhao375/microduck-replica/commit/6b28fcdde5243436157c2ccf32f361a35dba616d)
-
-### mujocolab/mjlab
-
-- PR #1389 [\[docs\] Update Cloud Training README doc link](https://github.com/mujocolab/mjlab/pull/1389) — open
+- PR #99 [mdp Patch 7: drop per-env origin sites (O(num_envs²) site kinematics) + float32-robust mouth test](https://github.com/pollen-robotics/microduck_rl/pull/99) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [fa8d59da432f](https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502); pushed `2026-12-05T20:35:25Z`
+- **superobk/microduck-startup** `main` → [cea155e09c38](https://github.com/superobk/microduck-startup/commit/cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b); pushed `2026-12-06T07:41:18Z`
 - **pollen-robotics/microduck** `main` → [600d1236da80](https://github.com/pollen-robotics/microduck/commit/600d1236da80cde78352cdf07cb6efb3da3f2020); pushed `2026-12-05T20:17:59Z`
 - **pollen-robotics/microduck_rl** `develop` → [29fe1f1a50ba](https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21); pushed `2026-12-05T19:55:04Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`

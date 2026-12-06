@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:41:04Z",
+  "generated_at": "2026-12-06T20:36:42Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "fa8d59da432fea8f2d809cf87df2165015999502",
-        "url": "https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502"
+        "sha": "cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b",
+        "url": "https://github.com/superobk/microduck-startup/commit/cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-05T20:35:25Z",
+      "pushed_at": "2026-12-06T07:41:18Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b",
+          "sha": "cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-06T07:41:17Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b"
+        },
         {
           "id": "fa8d59da432fea8f2d809cf87df2165015999502",
           "sha": "fa8d59da432fea8f2d809cf87df2165015999502",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-01T02:18:54Z",
           "url": "https://github.com/superobk/microduck-startup/commit/166a394076da3853367bd7b9b72ba3ad9bc73bdd"
-        },
-        {
-          "id": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
-          "sha": "bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-11-30T08:32:28Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/bf02d5dc1546ab60d2c3e78a9d5684b7dc9ccd01"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "600d1236da80cde78352cdf07cb6efb3da3f2020",
         "url": "https://github.com/pollen-robotics/microduck/commit/600d1236da80cde78352cdf07cb6efb3da3f2020"
       },
-      "updated_at": "2026-12-06T06:45:47Z",
+      "updated_at": "2026-12-06T20:07:03Z",
       "pushed_at": "2026-12-05T20:17:59Z",
       "open_issues_count": 124,
       "commits": [
@@ -188,6 +188,16 @@
       ],
       "pulls": [
         {
+          "id": "370",
+          "number": 370,
+          "title": "fix(robotd): complete twist stops with a zero command",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-06T15:44:13Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/370"
+        },
+        {
           "id": "667",
           "number": 667,
           "title": "[autod v2] docs: research on emergent, learned behaviour",
@@ -196,16 +206,6 @@
           "updated_at": "2026-12-05T20:01:23Z",
           "merged_at": "2026-12-05T20:01:20Z",
           "url": "https://github.com/pollen-robotics/microduck/pull/667"
-        },
-        {
-          "id": "370",
-          "number": 370,
-          "title": "fix(robotd): complete twist stops with a zero command",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-05T04:13:42Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/370"
         },
         {
           "id": "666",
@@ -248,9 +248,9 @@
         "sha": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21"
       },
-      "updated_at": "2026-12-06T04:12:26Z",
+      "updated_at": "2026-12-06T09:56:29Z",
       "pushed_at": "2026-12-05T19:55:04Z",
-      "open_issues_count": 63,
+      "open_issues_count": 64,
       "commits": [
         {
           "id": "29fe1f1a50ba2f05f196c3979da8b42622413d21",
@@ -320,6 +320,16 @@
       "releases": [],
       "pulls": [
         {
+          "id": "99",
+          "number": 99,
+          "title": "mdp Patch 7: drop per-env origin sites (O(num_envs²) site kinematics) + float32-robust mouth test",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-06T13:39:13Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/99"
+        },
+        {
           "id": "98",
           "number": 98,
           "title": "MJCF: ToF site parallel to the camera",
@@ -358,16 +368,6 @@
           "updated_at": "2026-12-02T10:27:02Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/96"
-        },
-        {
-          "id": "95",
-          "number": 95,
-          "title": "Model metal-gear XL330 (1 A current limit) on hip pitches, knees, neck pitch — default, with plastic-gear opt-out",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-01T13:08:24Z",
-          "merged_at": "2026-12-01T13:08:24Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/95"
         }
       ],
       "issues": []
@@ -421,7 +421,7 @@
         "sha": "6b28fcdde5243436157c2ccf32f361a35dba616d",
         "url": "https://github.com/fanhao375/microduck-replica/commit/6b28fcdde5243436157c2ccf32f361a35dba616d"
       },
-      "updated_at": "2026-12-05T12:22:43Z",
+      "updated_at": "2026-12-06T16:47:13Z",
       "pushed_at": "2026-12-06T03:45:46Z",
       "open_issues_count": 28,
       "commits": [
@@ -595,7 +595,7 @@
         "sha": "8dee45eb0ff432c5a8db9fce2345b04338f8d418",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/8dee45eb0ff432c5a8db9fce2345b04338f8d418"
       },
-      "updated_at": "2026-12-04T15:43:59Z",
+      "updated_at": "2026-12-06T20:29:25Z",
       "pushed_at": "2026-12-04T12:58:58Z",
       "open_issues_count": 0,
       "commits": [
@@ -729,7 +729,7 @@
       },
       "updated_at": "2026-12-05T13:18:21Z",
       "pushed_at": "2026-11-29T11:27:37Z",
-      "open_issues_count": 76,
+      "open_issues_count": 78,
       "commits": [
         {
           "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
@@ -884,7 +884,7 @@
         "sha": "4c9900fe242805266b30a91cd75302a6ad376833",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/4c9900fe242805266b30a91cd75302a6ad376833"
       },
-      "updated_at": "2026-12-04T14:01:57Z",
+      "updated_at": "2026-12-06T12:35:22Z",
       "pushed_at": "2026-11-25T09:25:21Z",
       "open_issues_count": 50,
       "commits": [
