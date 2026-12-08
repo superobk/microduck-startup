@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-08T02:09:02Z`
+Generated: `2026-12-08T18:37:20Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,60 +8,56 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `4796678af899` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/4796678af899a1b38f4bc0b404653f4f19ace45f)
+- Commit `3e0f595b58ee` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5)
 
 ### pollen-robotics/microduck
 
-- Release [daemon 0.23.2-dev.1983.fbbf076 (rga-detect)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-rga-detect) (prerelease)
-- Release [daemon 0.23.2-dev.1989.7e967da (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
-- Commit `7e967daa14c9` [Merge pull request #670 from pollen-robotics/readme-telemetry](https://github.com/pollen-robotics/microduck/commit/7e967daa14c9047863789364c41c684237f9e910)
-- Commit `79921e5e51e3` [README: say what telemetry sends and how to turn it off](https://github.com/pollen-robotics/microduck/commit/79921e5e51e39dc886bd4b9c8a3a0479f18f0e64)
-- Commit `6c254d0f282b` [Merge pull request #659 from nmnhut0208/agent/tb150f5ca](https://github.com/pollen-robotics/microduck/commit/6c254d0f282b14462edf2ccc29b1935174251e03)
-- Commit `7ea73231ded6` [robotctl monitor: keep the pad gaps as Durations](https://github.com/pollen-robotics/microduck/commit/7ea73231ded66baf5bbdde41259f223468e85f41)
-- Commit `2566b5ca9a0b` [Merge pull request #661 from pollen-robotics/bumblebee/docs-1577686336628850811](https://github.com/pollen-robotics/microduck/commit/2566b5ca9a0b9f836e18e4e7d2457399a46dd958)
-- Commit `9792b10110f5` [Merge pull request #669 from pollen-robotics/macos-host-build](https://github.com/pollen-robotics/microduck/commit/9792b10110f5e19cb8f6afed79a944da163c36bd)
-- Commit `ae38a431c01d` [Build the workspace on macOS again, and check it in CI](https://github.com/pollen-robotics/microduck/commit/ae38a431c01d6ef0f1bdc04171b45f7b99fb3c28)
-- PR #670 [README: say what telemetry sends and how to turn it off](https://github.com/pollen-robotics/microduck/pull/670) — closed
-- PR #659 [robotctl monitor: rate the pad from gaps as measured, not cut to whole ms](https://github.com/pollen-robotics/microduck/pull/659) — closed
-- PR #661 [Docs: the duck picks things up with its beak, said in plain words](https://github.com/pollen-robotics/microduck/pull/661) — closed
-- PR #669 [Build the workspace on macOS again, and check it in CI](https://github.com/pollen-robotics/microduck/pull/669) — closed
+- Release [daemon 0.24.1](https://github.com/pollen-robotics/microduck/releases/tag/daemon-v0.24.1)
+- Release [daemon 0.24.0](https://github.com/pollen-robotics/microduck/releases/tag/daemon-v0.24.0)
+- Release [daemon 0.23.2-dev.2006.dc0d170 (navette)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette) (prerelease)
+- Commit `446663130b50` [Merge pull request #676 from pollen-robotics/release-0.24.1](https://github.com/pollen-robotics/microduck/commit/446663130b50546f39ee62727afca09386724c36)
+- Commit `36bf97720ab5` [Prepare release 0.24.1](https://github.com/pollen-robotics/microduck/commit/36bf97720ab54ce01e6b9d9855528274bb062803)
+- Commit `53135596c21a` [Merge pull request #630 from pollen-robotics/os-auto-updates](https://github.com/pollen-robotics/microduck/commit/53135596c21ac2c90a463059179a5e3c20be553e)
+- Commit `4024bc5d1f2b` [Merge main into os-auto-updates](https://github.com/pollen-robotics/microduck/commit/4024bc5d1f2b86c1dd7cb25c88f1bb9b671ad4e4)
+- Commit `11f1e813cf7f` [updater: a poll waiting to retry does not block turning updates off](https://github.com/pollen-robotics/microduck/commit/11f1e813cf7fe7dfecb446a532cc396cedddfbb6)
+- Commit `0c5557577a61` [Merge pull request #674 from pollen-robotics/release-0.24.0](https://github.com/pollen-robotics/microduck/commit/0c5557577a610b6d5df92aba4b29869ae786929e)
+- Commit `0a5875af66f2` [Prepare release 0.24.0](https://github.com/pollen-robotics/microduck/commit/0a5875af66f250e5f172963c4b37efa0dd16ccea)
+- Commit `e4f693f8c098` [Merge pull request #673 from pollen-robotics/detectors-follow-the-hub](https://github.com/pollen-robotics/microduck/commit/e4f693f8c09853c823a73bc6cd4fbcf0a4cc054d)
+- PR #678 [chorale: download pieces from a Hugging Face dataset](https://github.com/pollen-robotics/microduck/pull/678) — open
+- PR #677 [\[autod v2\] autod: follow who walks past, go and see a duck, less stray motion](https://github.com/pollen-robotics/microduck/pull/677) — closed
+- PR #676 [Prepare release 0.24.1](https://github.com/pollen-robotics/microduck/pull/676) — closed
+- PR #675 [\[autod v2\] merge main](https://github.com/pollen-robotics/microduck/pull/675) — closed
+
+### pollen-robotics/microduck_rl
+
+- Commit `5cb94acc14fd` [Merge pull request #103 from pollen-robotics/export-mouth-owner](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf)
+- Commit `291e7b8d6ccd` [infer_policy: rehearse the daemon's mouth owner](https://github.com/pollen-robotics/microduck_rl/commit/291e7b8d6ccd9a4ee120d0782e07787d93069642)
+- Commit `987f4af512a6` [export: declare who writes the mouth servo (ONNX metadata `mouth`)](https://github.com/pollen-robotics/microduck_rl/commit/987f4af512a6f35e0afd403d6bd1f2830112a9fb)
+- PR #103 [export: declare who writes the mouth servo (ONNX metadata `mouth`)](https://github.com/pollen-robotics/microduck_rl/pull/103) — closed
 
 ### fanhao375/microduck-replica
 
-- Commit `38884429e66c` [docs: track pending stop PR source sync](https://github.com/fanhao375/microduck-replica/commit/38884429e66cfc350d4ff5722b51a2b4ae741b50)
-- Commit `aacb35442095` [docs: track upstream telemetry disclosure](https://github.com/fanhao375/microduck-replica/commit/aacb3544209563dd48088408cf6f6bbc1237e528)
-- Commit `7158f1e6f857` [docs: track main fixes and experimental NPU detector](https://github.com/fanhao375/microduck-replica/commit/7158f1e6f857df88f5aa9a98f7043a2c45903ad5)
-- Commit `7e058c668590` [docs: track accepted OS changes and aligned development channels](https://github.com/fanhao375/microduck-replica/commit/7e058c668590eb4062c108aa7bf888bda58c7a2f)
-- Commit `7f222ccb7ad6` [docs: track OS media dependency proposal and review approval](https://github.com/fanhao375/microduck-replica/commit/7f222ccb7ad64edfe4c26912e52cf0d3cebf0de2)
+- Release [2026.12.8 正式软件 · 新版配套驱动（官方 0.23.2）：自主、跟随、合唱，玩法页，倒立和跳跃](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.8)
+- Commit `b0b8cff27d1f` [docs: track OS image gates and chorale library revisions](https://github.com/fanhao375/microduck-replica/commit/b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5)
+- Commit `da136dd33242` [docs: track OS integration and autonomous development updates](https://github.com/fanhao375/microduck-replica/commit/da136dd332428af0e2e671fb5d6122012d3779db)
+- Commit `cfd614632f41` [docs: track 0.24.1 and autonomous prototype updates](https://github.com/fanhao375/microduck-replica/commit/cfd614632f41e20b6decbb97abbcb51e9800f663)
+- Commit `e7a494cb73be` [docs: track upstream OS update controls and API73](https://github.com/fanhao375/microduck-replica/commit/e7a494cb73be7289834d77aa3ded70fb8447f476)
+- Commit `53536b60f722` [docs: confirm official 0.24.0 package publication](https://github.com/fanhao375/microduck-replica/commit/53536b60f7226733f448697ec4759bb836e8ee04)
+- Commit `3afe5f0b2aa3` [docs: track official 0.24.0 and current replica differences](https://github.com/fanhao375/microduck-replica/commit/3afe5f0b2aa3d0969bafdf0f656d9deb5edaede6)
+- Commit `bd87e854c226` [docs: track private Hub policy fetch prototype](https://github.com/fanhao375/microduck-replica/commit/bd87e854c2266e318c0f00fa425ecb87a290328e)
+- Commit `456964aeb986` [docs: refresh group 18 QR code valid before December 15](https://github.com/fanhao375/microduck-replica/commit/456964aeb986ab01074838fd3ad0f993e2755d39)
 
 ### mujocolab/mjlab
 
-- PR #1393 [Give each task variant its own experiment directory](https://github.com/mujocolab/mjlab/pull/1393) — open
-- PR #1392 [Fall back to CPU in train when no CUDA GPU is found](https://github.com/mujocolab/mjlab/pull/1392) — open
-
-### leggedrobotics/rsl_rl
-
-- Release [v6.1.0](https://github.com/leggedrobotics/rsl_rl/releases/tag/v6.1.0)
-- Commit `ed2364882dca` [Bump version to 6.1.0](https://github.com/leggedrobotics/rsl_rl/commit/ed2364882dca70728ac678d431f50b57460b2569)
-- Commit `f4b3db335edf` [Return only the ONNX outputs from the GRU ONNX model (#270)](https://github.com/leggedrobotics/rsl_rl/commit/f4b3db335edfe22d03a88b1d8e26c4e4da9a62a3)
-- Commit `c8f786db43c6` [Preserve recurrent state dtype in TorchScript exports (#261)](https://github.com/leggedrobotics/rsl_rl/commit/c8f786db43c6fa93ce1414c2a129e3d49cf67dba)
-- Commit `b02d8e690d4b` [Add iteration callbacks to the on-policy runner (#306)](https://github.com/leggedrobotics/rsl_rl/commit/b02d8e690d4b37c8ee503a8cbc17ded2c9c6e539)
-- Commit `ca9fa4eb3b1f` [Exclude zero-padded steps from the RND loss for recurrent models (#314)](https://github.com/leggedrobotics/rsl_rl/commit/ca9fa4eb3b1f92e474c4d05d447e84a86295e119)
-- Commit `d84872f7d2a0` [Continue after the last completed iteration when resuming instead of re-running it (#313)](https://github.com/leggedrobotics/rsl_rl/commit/d84872f7d2a01f7c21ea52c7f8cd5fd5d3b7c400)
-- Commit `84087ee92b4b` [Scale RND weight schedule final_value by step_dt (#312)](https://github.com/leggedrobotics/rsl_rl/commit/84087ee92b4b77e75493973bb15ff48e83d4051c)
-- Commit `b720866c05a2` [Log environment images to the logging writers (#278)](https://github.com/leggedrobotics/rsl_rl/commit/b720866c05a23cd2a1d3227dffc5ddeff8a230d6)
-- PR #315 [Record observations before stepping the environment](https://github.com/leggedrobotics/rsl_rl/pull/315) — open
-- PR #270 [Return only the ONNX outputs from the GRU ONNX model](https://github.com/leggedrobotics/rsl_rl/pull/270) — closed
-- PR #261 [fix: preserve recurrent state dtype in TorchScript exports](https://github.com/leggedrobotics/rsl_rl/pull/261) — closed
-- PR #275 [Add a TensorRT backend to the ExecuTorch export](https://github.com/leggedrobotics/rsl_rl/pull/275) — open
+- PR #1394 [Fix nconmax overflow when an entity starts inside the terrain](https://github.com/mujocolab/mjlab/pull/1394) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [4796678af899](https://github.com/superobk/microduck-startup/commit/4796678af899a1b38f4bc0b404653f4f19ace45f); pushed `2026-12-07T08:23:09Z`
-- **pollen-robotics/microduck** `main` → [7e967daa14c9](https://github.com/pollen-robotics/microduck/commit/7e967daa14c9047863789364c41c684237f9e910); pushed `2026-12-07T15:39:42Z`
-- **pollen-robotics/microduck_rl** `develop` → [29fe1f1a50ba](https://github.com/pollen-robotics/microduck_rl/commit/29fe1f1a50ba2f05f196c3979da8b42622413d21); pushed `2026-12-07T11:32:23Z`
+- **superobk/microduck-startup** `main` → [3e0f595b58ee](https://github.com/superobk/microduck-startup/commit/3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5); pushed `2026-12-08T02:09:20Z`
+- **pollen-robotics/microduck** `main` → [446663130b50](https://github.com/pollen-robotics/microduck/commit/446663130b50546f39ee62727afca09386724c36); pushed `2026-12-08T16:41:49Z`
+- **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-08T11:14:38Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
-- **fanhao375/microduck-replica** `master` → [38884429e66c](https://github.com/fanhao375/microduck-replica/commit/38884429e66cfc350d4ff5722b51a2b4ae741b50); pushed `2026-12-07T17:14:23Z`
+- **fanhao375/microduck-replica** `master` → [b0b8cff27d1f](https://github.com/fanhao375/microduck-replica/commit/b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5); pushed `2026-12-08T16:56:28Z`
 - **joeynyc/awesome-microduck** `main` → [8dee45eb0ff4](https://github.com/joeynyc/awesome-microduck/commit/8dee45eb0ff432c5a8db9fce2345b04338f8d418); pushed `2026-12-04T12:58:58Z`
 - **mujocolab/mjlab** `main` → [447b0edb9384](https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730); pushed `2026-12-06T22:58:04Z`
 - **leggedrobotics/rsl_rl** `main` → [ed2364882dca](https://github.com/leggedrobotics/rsl_rl/commit/ed2364882dca70728ac678d431f50b57460b2569); pushed `2026-12-07T18:43:26Z`
