@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:37:20Z",
+  "generated_at": "2026-12-09T11:33:02Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5",
-        "url": "https://github.com/superobk/microduck-startup/commit/3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5"
+        "sha": "26eb769504805ed2136746c89c40cb66a214f4c6",
+        "url": "https://github.com/superobk/microduck-startup/commit/26eb769504805ed2136746c89c40cb66a214f4c6"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-08T02:09:20Z",
+      "pushed_at": "2026-12-08T18:37:43Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "26eb769504805ed2136746c89c40cb66a214f4c6",
+          "sha": "26eb769504805ed2136746c89c40cb66a214f4c6",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-08T18:37:41Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/26eb769504805ed2136746c89c40cb66a214f4c6"
+        },
         {
           "id": "3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5",
           "sha": "3e0f595b58eebbeb5376dadbe8eb70ed7df6a2b5",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-04T20:55:39Z",
           "url": "https://github.com/superobk/microduck-startup/commit/50e455a8602f3a4716efed494d4c2b4f9dc4ba66"
-        },
-        {
-          "id": "6dde25bb0e3b52979448517f0ea473e62a5c81c9",
-          "sha": "6dde25bb0e3b52979448517f0ea473e62a5c81c9",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-04T07:58:52Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/6dde25bb0e3b52979448517f0ea473e62a5c81c9"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "446663130b50546f39ee62727afca09386724c36",
         "url": "https://github.com/pollen-robotics/microduck/commit/446663130b50546f39ee62727afca09386724c36"
       },
-      "updated_at": "2026-12-08T17:26:06Z",
+      "updated_at": "2026-12-09T10:59:19Z",
       "pushed_at": "2026-12-08T16:41:49Z",
       "open_issues_count": 121,
       "commits": [
@@ -238,7 +238,16 @@
           "url": "https://github.com/pollen-robotics/microduck/pull/675"
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "id": "597",
+          "number": 597,
+          "title": "duck-sim: with the pinned set (v9/v10, v7's velstand) the default `drive` doesn't walk and in-place turns barely turn; simulation.md §11 numbers are v8's",
+          "state": "open",
+          "updated_at": "2026-12-09T05:58:39Z",
+          "url": "https://github.com/pollen-robotics/microduck/issues/597"
+        }
+      ]
     },
     {
       "repo": "pollen-robotics/microduck_rl",
@@ -248,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-08T15:28:30Z",
+      "updated_at": "2026-12-09T07:54:46Z",
       "pushed_at": "2026-12-08T11:14:38Z",
       "open_issues_count": 67,
       "commits": [
@@ -427,13 +436,69 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5"
+        "sha": "bd4770436d2a3ea945ab74fbfe8a65f30cc1174c",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/bd4770436d2a3ea945ab74fbfe8a65f30cc1174c"
       },
-      "updated_at": "2026-12-08T16:31:40Z",
-      "pushed_at": "2026-12-08T16:56:28Z",
-      "open_issues_count": 29,
+      "updated_at": "2026-12-09T10:08:17Z",
+      "pushed_at": "2026-12-09T10:01:26Z",
+      "open_issues_count": 32,
       "commits": [
+        {
+          "id": "bd4770436d2a3ea945ab74fbfe8a65f30cc1174c",
+          "sha": "bd4770436d2a3ea945ab74fbfe8a65f30cc1174c",
+          "message": "docs: track pending NPU board-test path correction and evidence scope",
+          "author": "fanhao375",
+          "date": "2026-12-09T10:01:13Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/bd4770436d2a3ea945ab74fbfe8a65f30cc1174c"
+        },
+        {
+          "id": "9ad88d12eb4489e39fe29547d1d0fcb1cfb18afa",
+          "sha": "9ad88d12eb4489e39fe29547d1d0fcb1cfb18afa",
+          "message": "docs: 动作广场加「官方情绪」一段——Pollen Robotics 的 13 个情绪（下一版软件起能用）",
+          "author": "fanhao375",
+          "date": "2026-12-09T02:50:05Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/9ad88d12eb4489e39fe29547d1d0fcb1cfb18afa"
+        },
+        {
+          "id": "fd92d45b7e4ca5beeb6b10d9b50878b93e3c9a1f",
+          "sha": "fd92d45b7e4ca5beeb6b10d9b50878b93e3c9a1f",
+          "message": "docs: 动作广场——倒立可以下载（跟软件更新里带的是同一个文件）",
+          "author": "fanhao375",
+          "date": "2026-12-09T02:39:14Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/fd92d45b7e4ca5beeb6b10d9b50878b93e3c9a1f"
+        },
+        {
+          "id": "8ef1e29341538a7c3e28ed08ef16868073fb77ed",
+          "sha": "8ef1e29341538a7c3e28ed08ef16868073fb77ed",
+          "message": "docs: 动作广场——抖一抖可以下载（跟软件更新里带的是同一个文件）",
+          "author": "fanhao375",
+          "date": "2026-12-09T02:09:52Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/8ef1e29341538a7c3e28ed08ef16868073fb77ed"
+        },
+        {
+          "id": "441143d992d501ebb3a7a7fa0718100da6490be8",
+          "sha": "441143d992d501ebb3a7a7fa0718100da6490be8",
+          "message": "docs: 动作广场「还在路上的」加官方表情动作（待定，可单独撤掉）",
+          "author": "fanhao375",
+          "date": "2026-12-08T16:32:04Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/441143d992d501ebb3a7a7fa0718100da6490be8"
+        },
+        {
+          "id": "54d758367e80d6a62ecbc394d5d0ac5eb0797ed6",
+          "sha": "54d758367e80d6a62ecbc394d5d0ac5eb0797ed6",
+          "message": "docs: 动作广场跟上公开软件 2026.12.8——加倒立、跳跃，深蹲 / 抖一抖改成软件自带",
+          "author": "fanhao375",
+          "date": "2026-12-08T16:31:46Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/54d758367e80d6a62ecbc394d5d0ac5eb0797ed6"
+        },
+        {
+          "id": "89f83daefe7e5e83b6df3742b4050748a15bf884",
+          "sha": "89f83daefe7e5e83b6df3742b4050748a15bf884",
+          "message": "docs: record person-seeded OS image completion and stop proposal sync",
+          "author": "fanhao375",
+          "date": "2026-12-09T01:53:34Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/89f83daefe7e5e83b6df3742b4050748a15bf884"
+        },
         {
           "id": "b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5",
           "sha": "b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5",
@@ -441,62 +506,6 @@
           "author": "fanhao375",
           "date": "2026-12-08T16:56:22Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/b0b8cff27d1f5f68da55b3eb033bf79533cc8bc5"
-        },
-        {
-          "id": "da136dd332428af0e2e671fb5d6122012d3779db",
-          "sha": "da136dd332428af0e2e671fb5d6122012d3779db",
-          "message": "docs: track OS integration and autonomous development updates",
-          "author": "fanhao375",
-          "date": "2026-12-08T15:56:20Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/da136dd332428af0e2e671fb5d6122012d3779db"
-        },
-        {
-          "id": "cfd614632f41e20b6decbb97abbcb51e9800f663",
-          "sha": "cfd614632f41e20b6decbb97abbcb51e9800f663",
-          "message": "docs: track 0.24.1 and autonomous prototype updates",
-          "author": "fanhao375",
-          "date": "2026-12-08T15:02:49Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/cfd614632f41e20b6decbb97abbcb51e9800f663"
-        },
-        {
-          "id": "e7a494cb73be7289834d77aa3ded70fb8447f476",
-          "sha": "e7a494cb73be7289834d77aa3ded70fb8447f476",
-          "message": "docs: track upstream OS update controls and API73",
-          "author": "fanhao375",
-          "date": "2026-12-08T13:46:25Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e7a494cb73be7289834d77aa3ded70fb8447f476"
-        },
-        {
-          "id": "53536b60f7226733f448697ec4759bb836e8ee04",
-          "sha": "53536b60f7226733f448697ec4759bb836e8ee04",
-          "message": "docs: confirm official 0.24.0 package publication",
-          "author": "fanhao375",
-          "date": "2026-12-08T12:38:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/53536b60f7226733f448697ec4759bb836e8ee04"
-        },
-        {
-          "id": "3afe5f0b2aa3d0969bafdf0f656d9deb5edaede6",
-          "sha": "3afe5f0b2aa3d0969bafdf0f656d9deb5edaede6",
-          "message": "docs: track official 0.24.0 and current replica differences",
-          "author": "fanhao375",
-          "date": "2026-12-08T11:53:26Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/3afe5f0b2aa3d0969bafdf0f656d9deb5edaede6"
-        },
-        {
-          "id": "bd87e854c2266e318c0f00fa425ecb87a290328e",
-          "sha": "bd87e854c2266e318c0f00fa425ecb87a290328e",
-          "message": "docs: track private Hub policy fetch prototype",
-          "author": "fanhao375",
-          "date": "2026-12-08T10:41:56Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/bd87e854c2266e318c0f00fa425ecb87a290328e"
-        },
-        {
-          "id": "456964aeb986ab01074838fd3ad0f993e2755d39",
-          "sha": "456964aeb986ab01074838fd3ad0f993e2755d39",
-          "message": "docs: refresh group 18 QR code valid before December 15",
-          "author": "fanhao375",
-          "date": "2026-12-08T09:18:28Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/456964aeb986ab01074838fd3ad0f993e2755d39"
         }
       ],
       "releases": [
@@ -526,6 +535,16 @@
         }
       ],
       "pulls": [
+        {
+          "id": "75",
+          "number": 75,
+          "title": "feat(image): tune RK3566 schedutil CPU governor, idle NPU, panfrost blacklist, and unused Armbian services",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-09T06:14:16Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/75"
+        },
         {
           "id": "71",
           "number": 71,
@@ -565,34 +584,32 @@
           "updated_at": "2026-11-20T06:34:29Z",
           "merged_at": "2026-11-20T06:34:29Z",
           "url": "https://github.com/fanhao375/microduck-replica/pull/65"
-        },
-        {
-          "id": "64",
-          "number": 64,
-          "title": "feat(studio): 备份恢复、安全关机与证书下载入口",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-11-20T06:34:29Z",
-          "merged_at": "2026-11-20T06:34:29Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/64"
         }
       ],
       "issues": [
+        {
+          "id": "74",
+          "number": 74,
+          "title": "`software/updater/health.py` loops `wait_healthy(80)` on `update.status` after reboot, causing `control.py` (5 s timeout) to report `installed_unknown`",
+          "state": "open",
+          "updated_at": "2026-12-09T06:13:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/74"
+        },
+        {
+          "id": "73",
+          "number": 73,
+          "title": "`padd` (`control.66`, `78b8e4ae`) burns ~9% CPU @ 1.8 GHz when gamepad is idle due to 100 Hz JSON serialization hot loop in `mapping::Runtime::publish()`",
+          "state": "open",
+          "updated_at": "2026-12-09T06:13:56Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/73"
+        },
         {
           "id": "72",
           "number": 72,
           "title": "拼团咨询：越南学生想买 HD-1910M 舵机 + URT2，希望进群 / Group buy: student in Vietnam (HD-1910M + URT2), hoping to join the group",
           "state": "open",
-          "updated_at": "2026-12-08T16:14:55Z",
+          "updated_at": "2026-12-08T20:12:25Z",
           "url": "https://github.com/fanhao375/microduck-replica/issues/72"
-        },
-        {
-          "id": "69",
-          "number": 69,
-          "title": "WeChat",
-          "state": "open",
-          "updated_at": "2026-11-26T19:59:16Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/69"
         }
       ]
     },
@@ -601,13 +618,21 @@
       "role": "community index",
       "branch": "main",
       "head": {
-        "sha": "8dee45eb0ff432c5a8db9fce2345b04338f8d418",
-        "url": "https://github.com/joeynyc/awesome-microduck/commit/8dee45eb0ff432c5a8db9fce2345b04338f8d418"
+        "sha": "826af6295cf4407c5d6aea2486595465113b37a3",
+        "url": "https://github.com/joeynyc/awesome-microduck/commit/826af6295cf4407c5d6aea2486595465113b37a3"
       },
-      "updated_at": "2026-12-08T11:53:45Z",
-      "pushed_at": "2026-12-04T12:58:58Z",
+      "updated_at": "2026-12-09T07:54:59Z",
+      "pushed_at": "2026-12-08T21:02:59Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "826af6295cf4407c5d6aea2486595465113b37a3",
+          "sha": "826af6295cf4407c5d6aea2486595465113b37a3",
+          "message": "Add Pollen's menu-bar companion, the Playground website and five community entries (#58)",
+          "author": "joeynyc",
+          "date": "2026-12-08T21:02:57Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/826af6295cf4407c5d6aea2486595465113b37a3"
+        },
         {
           "id": "8dee45eb0ff432c5a8db9fce2345b04338f8d418",
           "sha": "8dee45eb0ff432c5a8db9fce2345b04338f8d418",
@@ -663,18 +688,20 @@
           "author": "joeynyc",
           "date": "2026-11-17T08:49:15Z",
           "url": "https://github.com/joeynyc/awesome-microduck/commit/d05989b9bde32f299dffab4a8541a8092e02a960"
-        },
-        {
-          "id": "d84c77fdc572612b824f1ec767a28143a82b71fb",
-          "sha": "d84c77fdc572612b824f1ec767a28143a82b71fb",
-          "message": "Add AMD-trained soccer skills and a ball-balance experiment (#49)",
-          "author": "joeynyc",
-          "date": "2026-11-16T11:43:32Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/d84c77fdc572612b824f1ec767a28143a82b71fb"
         }
       ],
       "releases": [],
       "pulls": [
+        {
+          "id": "58",
+          "number": 58,
+          "title": "Add Pollen's menu-bar companion, the Playground website and five community entries",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-08T21:03:00Z",
+          "merged_at": "2026-12-08T21:02:57Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/58"
+        },
         {
           "id": "57",
           "number": 57,
@@ -714,16 +741,6 @@
           "updated_at": "2026-11-24T13:37:34Z",
           "merged_at": "2026-11-24T13:37:31Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/54"
-        },
-        {
-          "id": "50",
-          "number": 50,
-          "title": "Update DuckSpace entry",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-11-22T21:52:51Z",
-          "merged_at": null,
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/50"
         }
       ],
       "issues": []
@@ -736,7 +753,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-08T18:04:23Z",
+      "updated_at": "2026-12-09T11:29:23Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 80,
       "commits": [
@@ -893,9 +910,9 @@
         "sha": "ed2364882dca70728ac678d431f50b57460b2569",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/ed2364882dca70728ac678d431f50b57460b2569"
       },
-      "updated_at": "2026-12-08T07:15:44Z",
+      "updated_at": "2026-12-09T08:59:23Z",
       "pushed_at": "2026-12-07T18:43:26Z",
-      "open_issues_count": 36,
+      "open_issues_count": 37,
       "commits": [
         {
           "id": "ed2364882dca70728ac678d431f50b57460b2569",
@@ -990,6 +1007,16 @@
       ],
       "pulls": [
         {
+          "id": "316",
+          "number": 316,
+          "title": "Normalize PPO advantages across learner ranks",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-09T06:16:05Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/316"
+        },
+        {
           "id": "315",
           "number": 315,
           "title": "Record observations before stepping the environment",
@@ -1028,16 +1055,6 @@
           "updated_at": "2026-12-07T11:34:27Z",
           "merged_at": "2026-12-07T11:34:27Z",
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/261"
-        },
-        {
-          "id": "275",
-          "number": 275,
-          "title": "Add a TensorRT backend to the ExecuTorch export",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-07T11:16:30Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/275"
         }
       ],
       "issues": []
