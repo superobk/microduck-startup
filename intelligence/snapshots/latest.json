@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:54:27Z",
+  "generated_at": "2026-12-11T15:14:40Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "2fafc6e7f124c0a9f8fabd9fdfdea9116a584e38",
-        "url": "https://github.com/superobk/microduck-startup/commit/2fafc6e7f124c0a9f8fabd9fdfdea9116a584e38"
+        "sha": "79d2c88269bea3b09ff2224ada637b488e630469",
+        "url": "https://github.com/superobk/microduck-startup/commit/79d2c88269bea3b09ff2224ada637b488e630469"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-10T03:12:05Z",
+      "pushed_at": "2026-12-10T22:54:47Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "79d2c88269bea3b09ff2224ada637b488e630469",
+          "sha": "79d2c88269bea3b09ff2224ada637b488e630469",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-10T22:54:46Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/79d2c88269bea3b09ff2224ada637b488e630469"
+        },
         {
           "id": "2fafc6e7f124c0a9f8fabd9fdfdea9116a584e38",
           "sha": "2fafc6e7f124c0a9f8fabd9fdfdea9116a584e38",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-06T07:41:17Z",
           "url": "https://github.com/superobk/microduck-startup/commit/cea155e09c38f8fe0cd2e11bb16ab011d94fdc9b"
-        },
-        {
-          "id": "fa8d59da432fea8f2d809cf87df2165015999502",
-          "sha": "fa8d59da432fea8f2d809cf87df2165015999502",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-05T20:35:23Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/fa8d59da432fea8f2d809cf87df2165015999502"
         }
       ],
       "releases": [],
@@ -88,13 +88,45 @@
       "role": "official runtime and hardware software",
       "branch": "main",
       "head": {
-        "sha": "f18bcba8f70e480a5971aafc93d86e711b28b051",
-        "url": "https://github.com/pollen-robotics/microduck/commit/f18bcba8f70e480a5971aafc93d86e711b28b051"
+        "sha": "0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa",
+        "url": "https://github.com/pollen-robotics/microduck/commit/0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa"
       },
-      "updated_at": "2026-12-10T21:00:52Z",
-      "pushed_at": "2026-12-10T16:21:57Z",
-      "open_issues_count": 124,
+      "updated_at": "2026-12-11T14:42:32Z",
+      "pushed_at": "2026-12-11T15:11:45Z",
+      "open_issues_count": 128,
       "commits": [
+        {
+          "id": "0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa",
+          "sha": "0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa",
+          "message": "Merge pull request #683 from pollen-robotics/claude/object-grasp-trigger-command-718137",
+          "author": "apirrone",
+          "date": "2026-12-11T13:05:21Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa"
+        },
+        {
+          "id": "89319dd9bccdff331f6cbf4bf138089a98f61462",
+          "sha": "89319dd9bccdff331f6cbf4bf138089a98f61462",
+          "message": "robot.do: a command needs a declared range, and runs as given or not at all",
+          "author": "apirrone",
+          "date": "2026-12-11T09:45:56Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/89319dd9bccdff331f6cbf4bf138089a98f61462"
+        },
+        {
+          "id": "8695a65309c3a3af1e56b9a5177d3a827a5ca13b",
+          "sha": "8695a65309c3a3af1e56b9a5177d3a827a5ca13b",
+          "message": "Merge main into the trigger-time skill command branch",
+          "author": "apirrone",
+          "date": "2026-12-10T16:09:57Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/8695a65309c3a3af1e56b9a5177d3a827a5ca13b"
+        },
+        {
+          "id": "aea0314cc56d38cef76fe0cdcef154ac820903f4",
+          "sha": "aea0314cc56d38cef76fe0cdcef154ac820903f4",
+          "message": "robot.do: a skill may bound the command it is asked to run on",
+          "author": "apirrone",
+          "date": "2026-12-10T15:58:26Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/aea0314cc56d38cef76fe0cdcef154ac820903f4"
+        },
         {
           "id": "f18bcba8f70e480a5971aafc93d86e711b28b051",
           "sha": "f18bcba8f70e480a5971aafc93d86e711b28b051",
@@ -102,6 +134,14 @@
           "author": "apirrone",
           "date": "2026-12-10T13:32:25Z",
           "url": "https://github.com/pollen-robotics/microduck/commit/f18bcba8f70e480a5971aafc93d86e711b28b051"
+        },
+        {
+          "id": "dc2842e84f3dc81083cda2f221f91e779068615a",
+          "sha": "dc2842e84f3dc81083cda2f221f91e779068615a",
+          "message": "robot.do: a skill's twist can be given when it is asked for",
+          "author": "apirrone",
+          "date": "2026-12-10T11:10:51Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/dc2842e84f3dc81083cda2f221f91e779068615a"
         },
         {
           "id": "29ff2d323b429e5d756fc2b555fceb8222ddfd94",
@@ -118,114 +158,64 @@
           "author": "pierre-rouanet",
           "date": "2026-12-09T15:05:24Z",
           "url": "https://github.com/pollen-robotics/microduck/commit/db5f4b2ce7f9e383420119d63979983b07b3eb2b"
-        },
-        {
-          "id": "9677e7319928ce920ae0d71ee63271a26dc05469",
-          "sha": "9677e7319928ce920ae0d71ee63271a26dc05469",
-          "message": "Prepare release 0.24.2",
-          "author": "pierre-rouanet",
-          "date": "2026-12-09T14:54:15Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/9677e7319928ce920ae0d71ee63271a26dc05469"
-        },
-        {
-          "id": "c0a8be17fd5ddb4ff89d854525bba2ee428938ed",
-          "sha": "c0a8be17fd5ddb4ff89d854525bba2ee428938ed",
-          "message": "Merge pull request #679 from pollen-robotics/app-fixes",
-          "author": "Drenayaz",
-          "date": "2026-12-09T14:40:41Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/c0a8be17fd5ddb4ff89d854525bba2ee428938ed"
-        },
-        {
-          "id": "9c09bbf8834501aef5e83e85f2db58dc72d16a99",
-          "sha": "9c09bbf8834501aef5e83e85f2db58dc72d16a99",
-          "message": "robotd: a mode switch turns the games off first",
-          "author": "Drenayaz",
-          "date": "2026-12-09T14:16:36Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/9c09bbf8834501aef5e83e85f2db58dc72d16a99"
-        },
-        {
-          "id": "f7ae0922fbc2efeb1ea40d36faa857ec56dad6c4",
-          "sha": "f7ae0922fbc2efeb1ea40d36faa857ec56dad6c4",
-          "message": "Docs: the held D-pad up is head mode, not a mode switch",
-          "author": "Drenayaz",
-          "date": "2026-12-09T14:04:33Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/f7ae0922fbc2efeb1ea40d36faa857ec56dad6c4"
-        },
-        {
-          "id": "62266b503d4aaad936f8dd47da25c39ca077f392",
-          "sha": "62266b503d4aaad936f8dd47da25c39ca077f392",
-          "message": "nfcd: nfc.hold, so the app can set cards up without them acting",
-          "author": "Drenayaz",
-          "date": "2026-12-09T14:01:35Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/62266b503d4aaad936f8dd47da25c39ca077f392"
         }
       ],
       "releases": [
         {
-          "id": "476727525",
+          "id": "478208679",
           "tag": "daemon-dev-main",
-          "name": "daemon 0.24.2-dev.2021.f18bcba (main)",
-          "published_at": "2026-12-10T13:40:05Z",
+          "name": "daemon 0.24.2-dev.2029.0a42f5e (main)",
+          "published_at": "2026-12-11T13:11:31Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
         },
         {
-          "id": "476753359",
-          "tag": "daemon-dev-duckstagram",
-          "name": "daemon 0.24.2-dev.2023.122bc2e (duckstagram)",
-          "published_at": "2026-12-10T13:59:28Z",
+          "id": "478131362",
+          "tag": "daemon-dev-fix/emotion-voice",
+          "name": "daemon 0.24.2-dev.2028.0df4376 (fix/emotion-voice)",
+          "published_at": "2026-12-11T12:15:28Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-duckstagram"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-fix/emotion-voice"
         },
         {
-          "id": "476954983",
-          "tag": "daemon-dev-claude/object-grasp-trigger-command-718137",
-          "name": "daemon 0.24.2-dev.2026.8695a65 (claude/object-grasp-trigger-command-718137)",
-          "published_at": "2026-12-10T16:15:28Z",
+          "id": "478235115",
+          "tag": "daemon-dev-duckstagram",
+          "name": "daemon 0.24.2-dev.2030.5d28997 (duckstagram)",
+          "published_at": "2026-12-11T13:30:20Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-claude/object-grasp-trigger-command-718137"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-duckstagram"
         }
       ],
       "pulls": [
         {
-          "id": "370",
-          "number": 370,
-          "title": "fix(robotd): complete twist stops with a zero command",
+          "id": "689",
+          "number": 689,
+          "title": "Footsteps: walk to a pose on planned steps, with the plan in the console",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T16:22:39Z",
+          "updated_at": "2026-12-11T15:12:57Z",
           "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/370"
+          "url": "https://github.com/pollen-robotics/microduck/pull/689"
         },
         {
-          "id": "683",
-          "number": 683,
-          "title": "robot.do: a skill's twist at trigger time, with per-skill bounds",
+          "id": "687",
+          "number": 687,
+          "title": "docs: a hardware page, the two NFC zones, 825 g",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T16:16:27Z",
+          "updated_at": "2026-12-11T15:00:41Z",
           "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/683"
+          "url": "https://github.com/pollen-robotics/microduck/pull/687"
         },
         {
-          "id": "684",
-          "number": 684,
-          "title": "docs: FAQ entry for ssh \"connection refused\" over Wi-Fi",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-10T16:06:57Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/684"
-        },
-        {
-          "id": "682",
-          "number": 682,
-          "title": "robotd: let head_imu.stream subscribers request lower latency",
+          "id": "688",
+          "number": 688,
+          "title": "detector: a third one, object, fetched only when asked for",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T14:49:24Z",
+          "updated_at": "2026-12-11T15:02:26Z",
           "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/682"
+          "url": "https://github.com/pollen-robotics/microduck/pull/688"
         },
         {
           "id": "681",
@@ -233,21 +223,22 @@
           "title": "Vet book: fix the day count on ducks with an unset clock; rename the Space to DuckStagram",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T13:54:18Z",
+          "updated_at": "2026-12-11T13:40:28Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/681"
+        },
+        {
+          "id": "683",
+          "number": 683,
+          "title": "robot.do: a skill's twist at trigger time, inside a declared range",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-11T13:05:23Z",
+          "merged_at": "2026-12-11T13:05:21Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/683"
         }
       ],
-      "issues": [
-        {
-          "id": "350",
-          "number": 350,
-          "title": "seed-policies: one failed manifest fetch installs the fallback set as a complete v5, and later runs never repair it",
-          "state": "open",
-          "updated_at": "2026-12-10T16:16:19Z",
-          "url": "https://github.com/pollen-robotics/microduck/issues/350"
-        }
-      ]
+      "issues": []
     },
     {
       "repo": "pollen-robotics/microduck_rl",
@@ -257,8 +248,8 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-10T14:09:28Z",
-      "pushed_at": "2026-12-10T15:52:23Z",
+      "updated_at": "2026-12-11T13:44:43Z",
+      "pushed_at": "2026-12-11T09:50:10Z",
       "open_issues_count": 67,
       "commits": [
         {
@@ -436,13 +427,61 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "777a6f1c5e3209188c3aec10ae47a4c0460fe4d6",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/777a6f1c5e3209188c3aec10ae47a4c0460fe4d6"
+        "sha": "9ddc7aebd1845873ea13886295bcd01af0bbc467",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/9ddc7aebd1845873ea13886295bcd01af0bbc467"
       },
-      "updated_at": "2026-12-10T19:34:12Z",
-      "pushed_at": "2026-12-10T17:08:28Z",
+      "updated_at": "2026-12-11T09:12:46Z",
+      "pushed_at": "2026-12-11T14:12:27Z",
       "open_issues_count": 35,
       "commits": [
+        {
+          "id": "9ddc7aebd1845873ea13886295bcd01af0bbc467",
+          "sha": "9ddc7aebd1845873ea13886295bcd01af0bbc467",
+          "message": "docs: add compact NexaMaker partner link to English README",
+          "author": "fanhao375",
+          "date": "2026-12-11T14:11:41Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/9ddc7aebd1845873ea13886295bcd01af0bbc467"
+        },
+        {
+          "id": "f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85",
+          "sha": "f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85",
+          "message": "docs: track grasp main merge and DuckStagram pending share contract",
+          "author": "fanhao375",
+          "date": "2026-12-11T14:11:30Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85"
+        },
+        {
+          "id": "d96013046a4054a2055b2dd02078833aa8043dd8",
+          "sha": "d96013046a4054a2055b2dd02078833aa8043dd8",
+          "message": "docs: track draft emotion voice synthesis and dev2028 sources",
+          "author": "fanhao375",
+          "date": "2026-12-11T13:03:13Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d96013046a4054a2055b2dd02078833aa8043dd8"
+        },
+        {
+          "id": "87061132f86974aa1be75db5d4420f8643329886",
+          "sha": "87061132f86974aa1be75db5d4420f8643329886",
+          "message": "docs: track grasp command range enforcement and dev2027 verification",
+          "author": "fanhao375",
+          "date": "2026-12-11T10:03:02Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/87061132f86974aa1be75db5d4420f8643329886"
+        },
+        {
+          "id": "04086efcdcad17294c23ca39849bfbedae5d983e",
+          "sha": "04086efcdcad17294c23ca39849bfbedae5d983e",
+          "message": "BOM: boards, servos and group buy link to the Taobao listing",
+          "author": "fanhao375",
+          "date": "2026-12-11T03:46:53Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/04086efcdcad17294c23ca39849bfbedae5d983e"
+        },
+        {
+          "id": "c63ae076433f048deaeb43f8551af363b90cd18f",
+          "sha": "c63ae076433f048deaeb43f8551af363b90cd18f",
+          "message": "docs: track software 12.9 control69 and refreshed 1104 image",
+          "author": "fanhao375",
+          "date": "2026-12-11T03:09:34Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/c63ae076433f048deaeb43f8551af363b90cd18f"
+        },
         {
           "id": "777a6f1c5e3209188c3aec10ae47a4c0460fe4d6",
           "sha": "777a6f1c5e3209188c3aec10ae47a4c0460fe4d6",
@@ -458,57 +497,17 @@
           "author": "fanhao375",
           "date": "2026-12-10T14:56:25Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/b64045489c6b5c2b435ea636822bbdad2fbc3279"
-        },
-        {
-          "id": "edc7282b6b2d32e664421550435181ffbaf5f7f8",
-          "sha": "edc7282b6b2d32e664421550435181ffbaf5f7f8",
-          "message": "docs: track merged chorale library and pending vetbook clock repair",
-          "author": "fanhao375",
-          "date": "2026-12-10T13:56:57Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/edc7282b6b2d32e664421550435181ffbaf5f7f8"
-        },
-        {
-          "id": "c7214f413770e415c9395a1618d82028378fc1ab",
-          "sha": "c7214f413770e415c9395a1618d82028378fc1ab",
-          "message": "docs: track per-run grasp command prototype and API76 contract split",
-          "author": "fanhao375",
-          "date": "2026-12-10T11:52:39Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/c7214f413770e415c9395a1618d82028378fc1ab"
-        },
-        {
-          "id": "5ae78b9adcdcb842c657eedcb2fec81633e73690",
-          "sha": "5ae78b9adcdcb842c657eedcb2fec81633e73690",
-          "message": "docs: track chorale API76 sync and unchanged beacon implementation",
-          "author": "fanhao375",
-          "date": "2026-12-10T10:45:52Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/5ae78b9adcdcb842c657eedcb2fec81633e73690"
-        },
-        {
-          "id": "e83e86c41081f68af47608f93162b39ee5fe34f1",
-          "sha": "e83e86c41081f68af47608f93162b39ee5fe34f1",
-          "message": "docs: track official 0.24.2 API75, OS delivery and HAT audio reference",
-          "author": "fanhao375",
-          "date": "2026-12-10T09:48:34Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e83e86c41081f68af47608f93162b39ee5fe34f1"
-        },
-        {
-          "id": "6a3809b200ffe4a3ffd6b91e50ae04afff74b886",
-          "sha": "6a3809b200ffe4a3ffd6b91e50ae04afff74b886",
-          "message": "docs: track held-squat behavior and restart scope in crouchstand prototype",
-          "author": "fanhao375",
-          "date": "2026-12-09T13:09:23Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/6a3809b200ffe4a3ffd6b91e50ae04afff74b886"
-        },
-        {
-          "id": "bd4770436d2a3ea945ab74fbfe8a65f30cc1174c",
-          "sha": "bd4770436d2a3ea945ab74fbfe8a65f30cc1174c",
-          "message": "docs: track pending NPU board-test path correction and evidence scope",
-          "author": "fanhao375",
-          "date": "2026-12-09T10:01:13Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/bd4770436d2a3ea945ab74fbfe8a65f30cc1174c"
         }
       ],
       "releases": [
+        {
+          "id": "477589733",
+          "tag": "microduck-software-v2026.12.9",
+          "name": "2026.12.9 正式软件 · 手柄按键设置（每个键都能改）、13 个官方情绪 · 配套驱动 control.69",
+          "published_at": "2026-12-11T02:29:57Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.9"
+        },
         {
           "id": "473266957",
           "tag": "microduck-software-v2026.12.8",
@@ -524,14 +523,6 @@
           "published_at": "2026-12-01T15:15:19Z",
           "prerelease": false,
           "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3"
-        },
-        {
-          "id": "464419267",
-          "tag": "microduck-software-v2026.12.2",
-          "name": "2026.12.2 正式软件 · 修复 2026.11.27 起网页上的更新装不上",
-          "published_at": "2026-12-01T07:34:21Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.2"
         }
       ],
       "pulls": [
@@ -745,9 +736,9 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-10T21:31:06Z",
+      "updated_at": "2026-12-11T13:03:33Z",
       "pushed_at": "2026-12-06T22:58:04Z",
-      "open_issues_count": 81,
+      "open_issues_count": 82,
       "commits": [
         {
           "id": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
@@ -842,6 +833,16 @@
       ],
       "pulls": [
         {
+          "id": "1396",
+          "number": 1396,
+          "title": "Add OptiX render backend support",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-11T02:42:12Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1396"
+        },
+        {
           "id": "1395",
           "number": 1395,
           "title": "Accept a z component in GridPatternCfg.offset",
@@ -880,16 +881,6 @@
           "updated_at": "2026-12-07T10:35:55Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1392"
-        },
-        {
-          "id": "1389",
-          "number": 1389,
-          "title": "[docs] Update Cloud Training README doc link",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-06T22:56:36Z",
-          "merged_at": "2026-12-06T22:56:36Z",
-          "url": "https://github.com/mujocolab/mjlab/pull/1389"
         }
       ],
       "issues": []
@@ -903,8 +894,8 @@
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/ed2364882dca70728ac678d431f50b57460b2569"
       },
       "updated_at": "2026-12-10T16:17:00Z",
-      "pushed_at": "2026-12-07T18:43:26Z",
-      "open_issues_count": 39,
+      "pushed_at": "2026-12-11T09:08:56Z",
+      "open_issues_count": 37,
       "commits": [
         {
           "id": "ed2364882dca70728ac678d431f50b57460b2569",
@@ -999,24 +990,14 @@
       ],
       "pulls": [
         {
-          "id": "291",
-          "number": 291,
-          "title": "Snapshot episode metrics before environment buffers are reused",
+          "id": "307",
+          "number": 307,
+          "title": "Capture PPO updates in a CUDA graph",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T05:05:40Z",
+          "updated_at": "2026-12-11T14:24:46Z",
           "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/291"
-        },
-        {
-          "id": "267",
-          "number": 267,
-          "title": "Aggregate episode metrics without mutating environment extras",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-10T05:03:01Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/267"
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/307"
         },
         {
           "id": "317",
@@ -1024,9 +1005,19 @@
           "title": "Average episode extras with one device sync",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-09T19:33:36Z",
+          "updated_at": "2026-12-11T14:12:28Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/317"
+        },
+        {
+          "id": "315",
+          "number": 315,
+          "title": "Record observations before stepping the environment",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-11T13:31:44Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/315"
         },
         {
           "id": "316",
@@ -1034,19 +1025,19 @@
           "title": "Normalize PPO advantages across learner ranks",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-09T06:16:05Z",
+          "updated_at": "2026-12-11T09:23:29Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/316"
         },
         {
-          "id": "315",
-          "number": 315,
-          "title": "Record observations before stepping the environment",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-07T20:28:12Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/315"
+          "id": "271",
+          "number": 271,
+          "title": "Add ExecuTorch export for policies",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-11T09:08:56Z",
+          "merged_at": "2026-12-11T09:08:56Z",
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/271"
         }
       ],
       "issues": []
