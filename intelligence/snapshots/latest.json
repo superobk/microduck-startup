@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:40:19Z",
+  "generated_at": "2026-12-13T04:33:01Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "b32034afebc65f0eb87ab3b6d9690ded141a7799",
-        "url": "https://github.com/superobk/microduck-startup/commit/b32034afebc65f0eb87ab3b6d9690ded141a7799"
+        "sha": "b9781c37a812114880af4e3680414178faa33807",
+        "url": "https://github.com/superobk/microduck-startup/commit/b9781c37a812114880af4e3680414178faa33807"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-11T15:14:58Z",
+      "pushed_at": "2026-12-12T09:40:36Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "b9781c37a812114880af4e3680414178faa33807",
+          "sha": "b9781c37a812114880af4e3680414178faa33807",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-12T09:40:35Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/b9781c37a812114880af4e3680414178faa33807"
+        },
         {
           "id": "b32034afebc65f0eb87ab3b6d9690ded141a7799",
           "sha": "b32034afebc65f0eb87ab3b6d9690ded141a7799",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-07T08:23:08Z",
           "url": "https://github.com/superobk/microduck-startup/commit/4796678af899a1b38f4bc0b404653f4f19ace45f"
-        },
-        {
-          "id": "b881bac2ed4e3cdb87c006e37776d06189e1eb4e",
-          "sha": "b881bac2ed4e3cdb87c006e37776d06189e1eb4e",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-06T20:36:57Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b881bac2ed4e3cdb87c006e37776d06189e1eb4e"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa",
         "url": "https://github.com/pollen-robotics/microduck/commit/0a42f5e62858fe7d13b7fad3398ff2d6ede2fafa"
       },
-      "updated_at": "2026-12-12T08:41:58Z",
-      "pushed_at": "2026-12-11T19:31:38Z",
+      "updated_at": "2026-12-13T04:21:47Z",
+      "pushed_at": "2026-12-12T11:03:09Z",
       "open_issues_count": 127,
       "commits": [
         {
@@ -162,20 +162,20 @@
       ],
       "releases": [
         {
+          "id": "479397859",
+          "tag": "daemon-dev-fix/emotion-voice",
+          "name": "daemon 0.24.2-dev.2043.c8a1617 (fix/emotion-voice)",
+          "published_at": "2026-12-12T11:03:10Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-fix/emotion-voice"
+        },
+        {
           "id": "478208679",
           "tag": "daemon-dev-main",
           "name": "daemon 0.24.2-dev.2029.0a42f5e (main)",
           "published_at": "2026-12-11T13:11:31Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
-        },
-        {
-          "id": "478131362",
-          "tag": "daemon-dev-fix/emotion-voice",
-          "name": "daemon 0.24.2-dev.2028.0df4376 (fix/emotion-voice)",
-          "published_at": "2026-12-11T12:15:28Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-fix/emotion-voice"
         },
         {
           "id": "478235115",
@@ -187,6 +187,26 @@
         }
       ],
       "pulls": [
+        {
+          "id": "352",
+          "number": 352,
+          "title": "fix(policies): retry incomplete seeds at the same revision",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-12T16:48:49Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/352"
+        },
+        {
+          "id": "686",
+          "number": 686,
+          "title": "Emotions play in each duck's own voice",
+          "state": "open",
+          "draft": true,
+          "updated_at": "2026-12-12T11:07:20Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/686"
+        },
         {
           "id": "690",
           "number": 690,
@@ -216,26 +236,6 @@
           "updated_at": "2026-12-11T18:28:40Z",
           "merged_at": "2026-12-11T18:28:38Z",
           "url": "https://github.com/pollen-robotics/microduck/pull/691"
-        },
-        {
-          "id": "688",
-          "number": 688,
-          "title": "detector: a third one, object, fetched only when asked for",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-11T17:49:43Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/688"
-        },
-        {
-          "id": "689",
-          "number": 689,
-          "title": "Footsteps: walk to a pose on planned steps, with the plan in the console",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-11T17:37:28Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/689"
         }
       ],
       "issues": []
@@ -248,9 +248,9 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-12T08:41:18Z",
+      "updated_at": "2026-12-12T21:03:36Z",
       "pushed_at": "2026-12-11T17:47:39Z",
-      "open_issues_count": 67,
+      "open_issues_count": 66,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -320,6 +320,16 @@
       "releases": [],
       "pulls": [
         {
+          "id": "17",
+          "number": 17,
+          "title": "joystick added to operate in infer_policy.py, README.md L#46 explains…",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-12T14:54:49Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/17"
+        },
+        {
           "id": "103",
           "number": 103,
           "title": "export: declare who writes the mouth servo (ONNX metadata `mouth`)",
@@ -358,16 +368,6 @@
           "updated_at": "2026-12-06T13:39:13Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/99"
-        },
-        {
-          "id": "98",
-          "number": 98,
-          "title": "MJCF: ToF site parallel to the camera",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-04T09:15:28Z",
-          "merged_at": "2026-12-04T09:15:28Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/98"
         }
       ],
       "issues": [
@@ -427,13 +427,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "a5295217c4822d7bdd1fa3d44108b4fea3d2efac",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/a5295217c4822d7bdd1fa3d44108b4fea3d2efac"
+        "sha": "66e7ce91e6e4bd395d08259935be823453ed5dc4",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/66e7ce91e6e4bd395d08259935be823453ed5dc4"
       },
-      "updated_at": "2026-12-11T09:12:46Z",
-      "pushed_at": "2026-12-11T20:14:25Z",
-      "open_issues_count": 37,
+      "updated_at": "2026-12-13T01:48:22Z",
+      "pushed_at": "2026-12-12T11:33:00Z",
+      "open_issues_count": 39,
       "commits": [
+        {
+          "id": "66e7ce91e6e4bd395d08259935be823453ed5dc4",
+          "sha": "66e7ce91e6e4bd395d08259935be823453ed5dc4",
+          "message": "docs: track emotion voice cleanup and merged CI scope",
+          "author": "fanhao375",
+          "date": "2026-12-12T11:32:56Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/66e7ce91e6e4bd395d08259935be823453ed5dc4"
+        },
         {
           "id": "a5295217c4822d7bdd1fa3d44108b4fea3d2efac",
           "sha": "a5295217c4822d7bdd1fa3d44108b4fea3d2efac",
@@ -489,14 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-11T14:11:41Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/9ddc7aebd1845873ea13886295bcd01af0bbc467"
-        },
-        {
-          "id": "f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85",
-          "sha": "f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85",
-          "message": "docs: track grasp main merge and DuckStagram pending share contract",
-          "author": "fanhao375",
-          "date": "2026-12-11T14:11:30Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/f8d910a2fe75f6a79bdb4df4530bfae8ccbdec85"
         }
       ],
       "releases": [
@@ -527,54 +527,54 @@
       ],
       "pulls": [
         {
+          "id": "84",
+          "number": 84,
+          "title": "feat(image): add opt-in Wi-Fi A/B updates for ZERO 3W microSD and eMMC",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-12T20:35:31Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/84"
+        },
+        {
           "id": "80",
           "number": 80,
           "title": "feat(studio): add Russian and English localization and Russian README",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-11T21:16:18Z",
+          "updated_at": "2026-12-12T19:55:42Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/80"
+        },
+        {
+          "id": "83",
+          "number": 83,
+          "title": "feat(wii): support Wii Remote through standard Studio pairing",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-12T15:44:20Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/83"
         },
         {
           "id": "81",
           "number": 81,
           "title": "feat: add opt-in Wii Remote controller support",
-          "state": "open",
+          "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-11T21:06:29Z",
+          "updated_at": "2026-12-12T15:43:40Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/81"
         },
         {
-          "id": "79",
-          "number": 79,
-          "title": "Feat/studio russian i18n",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-11T20:51:55Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/79"
-        },
-        {
-          "id": "78",
-          "number": 78,
-          "title": "docs：Xbox 手柄蓝牙反复断线的解决方法",
+          "id": "82",
+          "number": 82,
+          "title": "适用于 Cubie-A7Z 的音视频适配、动作优化、Studio交互升级、首次启动流程bug修复",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-10T16:30:20Z",
+          "updated_at": "2026-12-12T12:21:15Z",
           "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/78"
-        },
-        {
-          "id": "77",
-          "number": 77,
-          "title": "Studio：修复所有下拉框点不中（重绘时内置 Preact 改动 option / select）",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-10T16:28:25Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/77"
+          "url": "https://github.com/fanhao375/microduck-replica/pull/82"
         }
       ],
       "issues": []
@@ -584,13 +584,29 @@
       "role": "community index",
       "branch": "main",
       "head": {
-        "sha": "826af6295cf4407c5d6aea2486595465113b37a3",
-        "url": "https://github.com/joeynyc/awesome-microduck/commit/826af6295cf4407c5d6aea2486595465113b37a3"
+        "sha": "a312120082f1baa84b06b6cc286609f4affc9498",
+        "url": "https://github.com/joeynyc/awesome-microduck/commit/a312120082f1baa84b06b6cc286609f4affc9498"
       },
-      "updated_at": "2026-12-12T09:07:12Z",
-      "pushed_at": "2026-12-08T21:02:59Z",
+      "updated_at": "2026-12-12T22:54:36Z",
+      "pushed_at": "2026-12-12T20:51:32Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "a312120082f1baa84b06b6cc286609f4affc9498",
+          "sha": "a312120082f1baa84b06b6cc286609f4affc9498",
+          "message": "Add a licence caveat to the DuckSpace entry (#60)",
+          "author": "joeynyc",
+          "date": "2026-12-12T20:51:30Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/a312120082f1baa84b06b6cc286609f4affc9498"
+        },
+        {
+          "id": "55d05f23c549c3d1f68b6954904cd3fb05a0cf7c",
+          "sha": "55d05f23c549c3d1f68b6954904cd3fb05a0cf7c",
+          "message": "Add Universal DuckMotion, a second DuckBench, an agent harness and three community entries (#59)",
+          "author": "joeynyc",
+          "date": "2026-12-12T20:47:19Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/55d05f23c549c3d1f68b6954904cd3fb05a0cf7c"
+        },
         {
           "id": "826af6295cf4407c5d6aea2486595465113b37a3",
           "sha": "826af6295cf4407c5d6aea2486595465113b37a3",
@@ -638,26 +654,30 @@
           "author": "joeynyc",
           "date": "2026-11-22T21:28:33Z",
           "url": "https://github.com/joeynyc/awesome-microduck/commit/418ff4590b3df5d536fda40e75db93fda4d4474e"
-        },
-        {
-          "id": "944ad8fad819756d3d7f98b8458b812dafb466ec",
-          "sha": "944ad8fad819756d3d7f98b8458b812dafb466ec",
-          "message": "Add a Gazebo port, a Windows training setup and an iOS Studio shell (#52)",
-          "author": "joeynyc",
-          "date": "2026-11-18T20:51:38Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/944ad8fad819756d3d7f98b8458b812dafb466ec"
-        },
-        {
-          "id": "d05989b9bde32f299dffab4a8541a8092e02a960",
-          "sha": "d05989b9bde32f299dffab4a8541a8092e02a960",
-          "message": "Add MicroDuck Dialogue (#51)",
-          "author": "joeynyc",
-          "date": "2026-11-17T08:49:15Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/d05989b9bde32f299dffab4a8541a8092e02a960"
         }
       ],
       "releases": [],
       "pulls": [
+        {
+          "id": "60",
+          "number": 60,
+          "title": "Add a licence caveat to the DuckSpace entry",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-12T20:51:32Z",
+          "merged_at": "2026-12-12T20:51:30Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/60"
+        },
+        {
+          "id": "59",
+          "number": 59,
+          "title": "Add Universal DuckMotion, a second DuckBench, an agent harness and three community entries",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-12T20:47:22Z",
+          "merged_at": "2026-12-12T20:47:20Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/59"
+        },
         {
           "id": "58",
           "number": 58,
@@ -687,26 +707,6 @@
           "updated_at": "2026-11-27T20:34:43Z",
           "merged_at": "2026-11-27T20:34:40Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/56"
-        },
-        {
-          "id": "55",
-          "number": 55,
-          "title": "Add Microduck reward sweep",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-11-27T20:34:08Z",
-          "merged_at": "2026-11-27T20:34:07Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/55"
-        },
-        {
-          "id": "54",
-          "number": 54,
-          "title": "Add camera-based football, a Mac C++ walk trainer, a JEPA world-model demo and three community entries",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-11-24T13:37:34Z",
-          "merged_at": "2026-11-24T13:37:31Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/54"
         }
       ],
       "issues": []
@@ -719,7 +719,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-11T13:03:33Z",
+      "updated_at": "2026-12-12T17:57:54Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 82,
       "commits": [
@@ -876,7 +876,7 @@
         "sha": "ed2364882dca70728ac678d431f50b57460b2569",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/ed2364882dca70728ac678d431f50b57460b2569"
       },
-      "updated_at": "2026-12-12T06:14:30Z",
+      "updated_at": "2026-12-13T02:05:51Z",
       "pushed_at": "2026-12-11T09:08:56Z",
       "open_issues_count": 37,
       "commits": [
@@ -973,6 +973,16 @@
       ],
       "pulls": [
         {
+          "id": "316",
+          "number": 316,
+          "title": "Normalize PPO advantages across learner ranks",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-12T22:49:53Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/316"
+        },
+        {
           "id": "275",
           "number": 275,
           "title": "Add a TensorRT backend to the ExecuTorch export",
@@ -1011,16 +1021,6 @@
           "updated_at": "2026-12-11T13:31:44Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/315"
-        },
-        {
-          "id": "316",
-          "number": 316,
-          "title": "Normalize PPO advantages across learner ranks",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-11T09:23:29Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/316"
         }
       ],
       "issues": []
