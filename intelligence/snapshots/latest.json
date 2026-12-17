@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:08:15Z",
+  "generated_at": "2026-12-17T05:58:34Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "b19e4d19e577b7fc2d6c116ca90804a7c6376c94",
-        "url": "https://github.com/superobk/microduck-startup/commit/b19e4d19e577b7fc2d6c116ca90804a7c6376c94"
+        "sha": "a482efc60c21150bdceaf063e5d077265c828f27",
+        "url": "https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-16T08:38:53Z",
+      "pushed_at": "2026-12-16T21:08:30Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "a482efc60c21150bdceaf063e5d077265c828f27",
+          "sha": "a482efc60c21150bdceaf063e5d077265c828f27",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-16T21:08:29Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27"
+        },
         {
           "id": "b19e4d19e577b7fc2d6c116ca90804a7c6376c94",
           "sha": "b19e4d19e577b7fc2d6c116ca90804a7c6376c94",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-11T15:14:57Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b32034afebc65f0eb87ab3b6d9690ded141a7799"
-        },
-        {
-          "id": "79d2c88269bea3b09ff2224ada637b488e630469",
-          "sha": "79d2c88269bea3b09ff2224ada637b488e630469",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-10T22:54:46Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/79d2c88269bea3b09ff2224ada637b488e630469"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "7ebe9ae24e0d6847e776a194e0cbf151ce570cd4",
         "url": "https://github.com/pollen-robotics/microduck/commit/7ebe9ae24e0d6847e776a194e0cbf151ce570cd4"
       },
-      "updated_at": "2026-12-16T16:23:30Z",
+      "updated_at": "2026-12-17T05:33:07Z",
       "pushed_at": "2026-12-16T18:19:48Z",
       "open_issues_count": 126,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-16T17:09:32Z",
+      "updated_at": "2026-12-17T05:33:13Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 65,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "a02dd9e38c9268d54372325e3bd47063722192fa",
         "url": "https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa"
       },
-      "updated_at": "2026-12-16T12:55:39Z",
+      "updated_at": "2026-12-17T04:43:30Z",
       "pushed_at": "2026-12-16T17:18:23Z",
       "open_issues_count": 38,
       "commits": [
@@ -825,6 +825,16 @@
       ],
       "pulls": [
         {
+          "id": "1387",
+          "number": 1387,
+          "title": "Upgrade MuJoCo and MuJoCo Warp to 4.1.0",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T03:17:43Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1387"
+        },
+        {
           "id": "1404",
           "number": 1404,
           "title": "Add a push command to share policies on the Hugging Face Hub",
@@ -863,16 +873,6 @@
           "updated_at": "2026-12-15T15:30:38Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1401"
-        },
-        {
-          "id": "1400",
-          "number": 1400,
-          "title": "Build convex hulls for every variant's collision meshes",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-14T09:35:28Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1400"
         }
       ],
       "issues": []
@@ -885,7 +885,7 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-16T14:21:27Z",
+      "updated_at": "2026-12-17T02:45:11Z",
       "pushed_at": "2026-12-14T16:42:24Z",
       "open_issues_count": 32,
       "commits": [
@@ -982,6 +982,36 @@
       ],
       "pulls": [
         {
+          "id": "285",
+          "number": 285,
+          "title": "Avoid duplicate gradient communication for shared PPO encoders",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T03:10:44Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/285"
+        },
+        {
+          "id": "284",
+          "number": 284,
+          "title": "Bootstrap PPO timeouts from available final observations",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T03:03:51Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/284"
+        },
+        {
+          "id": "287",
+          "number": 287,
+          "title": "Preserve double-precision rollout targets and policy likelihoods",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T03:03:46Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/287"
+        },
+        {
           "id": "267",
           "number": 267,
           "title": "Aggregate episode metrics without mutating environment extras",
@@ -1000,36 +1030,6 @@
           "updated_at": "2026-12-16T14:24:56Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/292"
-        },
-        {
-          "id": "297",
-          "number": 297,
-          "title": "Stop all distributed ranks on nonfinite environment data",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-16T14:24:41Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/297"
-        },
-        {
-          "id": "298",
-          "number": 298,
-          "title": "Preserve the direction of adaptive KL learning-rate changes",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-15T04:15:28Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/298"
-        },
-        {
-          "id": "307",
-          "number": 307,
-          "title": "Capture PPO updates in a CUDA graph",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-14T16:42:25Z",
-          "merged_at": "2026-12-14T16:42:24Z",
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/307"
         }
       ],
       "issues": []
