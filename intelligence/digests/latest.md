@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-17T13:15:34Z`
+Generated: `2026-12-17T22:09:23Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,27 +8,29 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `78e5b37b51a2` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48)
+- Commit `b2d4308404f3` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/b2d4308404f3f057ee347759e8219262bf8fa081)
 
 ### pollen-robotics/microduck
 
-- Release [daemon 0.24.2-dev.2138.7454b91 (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
-- Release [daemon 0.24.2-dev.2153.ce4888a (av2/photos)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/photos) (prerelease)
-- Release [daemon 0.24.2-dev.2152.4d0c9ae (autod-v2)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2) (prerelease)
-- Commit `7454b917c763` [Merge pull request #709 from pollen-robotics/claude/missing-skill-costs-only-itself](https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089)
-- PR #728 [\[autod v2\] The duck takes photos of what caught its eye](https://github.com/pollen-robotics/microduck/pull/728) — open
-- PR #727 [\[autod v2\] Looks at what is held out, and takes or refuses it by taste](https://github.com/pollen-robotics/microduck/pull/727) — closed
-- PR #722 [duckctl: skip busy BLE targets and expired BlueZ scan objects](https://github.com/pollen-robotics/microduck/pull/722) — open
-- PR #726 [\[autod v2\] Console: the object's colour on its marker](https://github.com/pollen-robotics/microduck/pull/726) — closed
-
-### fanhao375/microduck-replica
-
-- PR #91 [Claude/project thread gggbky](https://github.com/fanhao375/microduck-replica/pull/91) — open
+- Release [daemon 0.25.0](https://github.com/pollen-robotics/microduck/releases/tag/daemon-v0.25.0)
+- Release [daemon 0.25.0-dev.2164.73e7e31 (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
+- Release [daemon 0.24.2-dev.2162.d234914 (av2/sing-together)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/sing-together) (prerelease)
+- Commit `73e7e31dc125` [Merge pull request #732 from pollen-robotics/dependabot/npm_and_yarn/spaces/policy-playground/web/vite-7.3.8](https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b)
+- Commit `9909eecd42af` [build(deps-dev): bump vite in /spaces/policy-playground/web](https://github.com/pollen-robotics/microduck/commit/9909eecd42af96daf8b20b4fce4be519bc6fa265)
+- Commit `3115056a205a` [Merge pull request #729 from pollen-robotics/release-0.25.0](https://github.com/pollen-robotics/microduck/commit/3115056a205ac51f06e6938239820f43a360fbcb)
+- Commit `67e75322abfa` [Prepare release 0.25.0](https://github.com/pollen-robotics/microduck/commit/67e75322abfab0ec115e6ccfdebca9f47b464bff)
+- Commit `3a540eaf9b63` [Merge pull request #719 from pollen-robotics/roller](https://github.com/pollen-robotics/microduck/commit/3a540eaf9b63908a453799a949a6984b24e553a8)
+- Commit `3ab7d994ac26` [robotd: no duck on its own in roller mode, for now](https://github.com/pollen-robotics/microduck/commit/3ab7d994ac2638cc46c1513897d297161b225038)
+- Commit `d4e93ac05b0e` [robotd: a roller does not sit when asked, so the photo tag poses it standing](https://github.com/pollen-robotics/microduck/commit/d4e93ac05b0ec780bd279e2a7a25b26d3dba4c99)
+- PR #733 [Pep/upstream sync and bow](https://github.com/pollen-robotics/microduck/pull/733) — closed
+- PR #732 [build(deps-dev): bump vite from 7.3.7 to 7.3.8 in /spaces/policy-playground/web](https://github.com/pollen-robotics/microduck/pull/732) — closed
+- PR #370 [fix(robotd): complete twist stops with a zero command](https://github.com/pollen-robotics/microduck/pull/370) — open
+- PR #731 [\[autod v2\] Ducks sing together on their own](https://github.com/pollen-robotics/microduck/pull/731) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [78e5b37b51a2](https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48); pushed `2026-12-17T05:58:51Z`
-- **pollen-robotics/microduck** `main` → [7454b917c763](https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089); pushed `2026-12-17T12:40:20Z`
+- **superobk/microduck-startup** `main` → [b2d4308404f3](https://github.com/superobk/microduck-startup/commit/b2d4308404f3f057ee347759e8219262bf8fa081); pushed `2026-12-17T13:15:50Z`
+- **pollen-robotics/microduck** `main` → [73e7e31dc125](https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b); pushed `2026-12-17T17:45:49Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
 - **fanhao375/microduck-replica** `master` → [a02dd9e38c92](https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa); pushed `2026-12-16T17:18:23Z`
