@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:58:34Z",
+  "generated_at": "2026-12-17T13:15:34Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "a482efc60c21150bdceaf063e5d077265c828f27",
-        "url": "https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27"
+        "sha": "78e5b37b51a256a07e1615ecdfadab85b6afaa48",
+        "url": "https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-16T21:08:30Z",
+      "pushed_at": "2026-12-17T05:58:51Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "78e5b37b51a256a07e1615ecdfadab85b6afaa48",
+          "sha": "78e5b37b51a256a07e1615ecdfadab85b6afaa48",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-17T05:58:50Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48"
+        },
         {
           "id": "a482efc60c21150bdceaf063e5d077265c828f27",
           "sha": "a482efc60c21150bdceaf063e5d077265c828f27",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-12T09:40:35Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b9781c37a812114880af4e3680414178faa33807"
-        },
-        {
-          "id": "b32034afebc65f0eb87ab3b6d9690ded141a7799",
-          "sha": "b32034afebc65f0eb87ab3b6d9690ded141a7799",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-11T15:14:57Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b32034afebc65f0eb87ab3b6d9690ded141a7799"
         }
       ],
       "releases": [],
@@ -88,13 +88,21 @@
       "role": "official runtime and hardware software",
       "branch": "main",
       "head": {
-        "sha": "7ebe9ae24e0d6847e776a194e0cbf151ce570cd4",
-        "url": "https://github.com/pollen-robotics/microduck/commit/7ebe9ae24e0d6847e776a194e0cbf151ce570cd4"
+        "sha": "7454b917c7632d3d48ad51c6703c07a111fd9089",
+        "url": "https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089"
       },
-      "updated_at": "2026-12-17T05:33:07Z",
-      "pushed_at": "2026-12-16T18:19:48Z",
+      "updated_at": "2026-12-17T12:24:43Z",
+      "pushed_at": "2026-12-17T12:40:20Z",
       "open_issues_count": 126,
       "commits": [
+        {
+          "id": "7454b917c7632d3d48ad51c6703c07a111fd9089",
+          "sha": "7454b917c7632d3d48ad51c6703c07a111fd9089",
+          "message": "Merge pull request #709 from pollen-robotics/claude/missing-skill-costs-only-itself",
+          "author": "apirrone",
+          "date": "2026-12-17T08:43:46Z",
+          "url": "https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089"
+        },
         {
           "id": "7ebe9ae24e0d6847e776a194e0cbf151ce570cd4",
           "sha": "7ebe9ae24e0d6847e776a194e0cbf151ce570cd4",
@@ -150,62 +158,44 @@
           "author": "RemiFabre",
           "date": "2026-12-16T09:18:34Z",
           "url": "https://github.com/pollen-robotics/microduck/commit/d5413112090a93819a9153837ba4630727914a2d"
-        },
-        {
-          "id": "7ada5019dd130e936027dfdf7a367f7cc9b6bbac",
-          "sha": "7ada5019dd130e936027dfdf7a367f7cc9b6bbac",
-          "message": "Merge pull request #707 from pollen-robotics/vetbook-falls",
-          "author": "apirrone",
-          "date": "2026-12-15T18:43:02Z",
-          "url": "https://github.com/pollen-robotics/microduck/commit/7ada5019dd130e936027dfdf7a367f7cc9b6bbac"
         }
       ],
       "releases": [
         {
-          "id": "484528879",
-          "tag": "daemon-dev-snapshot/fetch-v2-2026-12-16",
-          "name": "daemon 0.24.2-dev.2091.4000df1 (snapshot/fetch-v2-2026-12-16)",
-          "published_at": "2026-12-16T09:17:42Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-snapshot/fetch-v2-2026-12-16"
-        },
-        {
-          "id": "485257187",
-          "tag": "daemon-dev-roller",
-          "name": "daemon 0.24.2-dev.2137.3ab7d99 (roller)",
-          "published_at": "2026-12-16T18:19:49Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-roller"
-        },
-        {
-          "id": "485175409",
+          "id": "486073920",
           "tag": "daemon-dev-main",
-          "name": "daemon 0.24.2-dev.2134.7ebe9ae (main)",
-          "published_at": "2026-12-16T17:15:40Z",
+          "name": "daemon 0.24.2-dev.2138.7454b91 (main)",
+          "published_at": "2026-12-17T08:54:14Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
+        },
+        {
+          "id": "486350783",
+          "tag": "daemon-dev-av2/photos",
+          "name": "daemon 0.24.2-dev.2153.ce4888a (av2/photos)",
+          "published_at": "2026-12-17T12:40:21Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/photos"
+        },
+        {
+          "id": "486325112",
+          "tag": "daemon-dev-autod-v2",
+          "name": "daemon 0.24.2-dev.2152.4d0c9ae (autod-v2)",
+          "published_at": "2026-12-17T12:19:12Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2"
         }
       ],
       "pulls": [
         {
-          "id": "720",
-          "number": 720,
-          "title": "[autod v2] A photo has the robot to itself",
+          "id": "728",
+          "number": 728,
+          "title": "[autod v2] The duck takes photos of what caught its eye",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-16T18:19:55Z",
+          "updated_at": "2026-12-17T12:37:11Z",
           "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/720"
-        },
-        {
-          "id": "719",
-          "number": 719,
-          "title": "Roller mode: get up with velstand, pick-up detection, no sitting on wheels",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-16T18:16:22Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/719"
+          "url": "https://github.com/pollen-robotics/microduck/pull/728"
         },
         {
           "id": "718",
@@ -213,29 +203,39 @@
           "title": "Autonomous mode v2",
           "state": "open",
           "draft": true,
-          "updated_at": "2026-12-16T18:01:09Z",
+          "updated_at": "2026-12-17T12:21:25Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/718"
         },
         {
-          "id": "534",
-          "number": 534,
-          "title": "updater: a dev build on a non-dev board says how to allow it",
+          "id": "727",
+          "number": 727,
+          "title": "[autod v2] Looks at what is held out, and takes or refuses it by taste",
           "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-16T17:48:50Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/534"
+          "updated_at": "2026-12-17T12:14:24Z",
+          "merged_at": "2026-12-17T12:14:22Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/727"
         },
         {
-          "id": "404",
-          "number": 404,
-          "title": "Bluetooth pad works with netpad enabled, and comes first",
+          "id": "722",
+          "number": 722,
+          "title": "duckctl: skip busy BLE targets and expired BlueZ scan objects",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T10:57:31Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/722"
+        },
+        {
+          "id": "726",
+          "number": 726,
+          "title": "[autod v2] Console: the object's colour on its marker",
           "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-16T17:48:30Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/404"
+          "updated_at": "2026-12-17T09:54:57Z",
+          "merged_at": "2026-12-17T09:48:18Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/726"
         }
       ],
       "issues": []
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-17T05:33:13Z",
+      "updated_at": "2026-12-17T12:14:15Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 65,
       "commits": [
@@ -430,9 +430,9 @@
         "sha": "a02dd9e38c9268d54372325e3bd47063722192fa",
         "url": "https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa"
       },
-      "updated_at": "2026-12-17T04:43:30Z",
+      "updated_at": "2026-12-17T13:03:05Z",
       "pushed_at": "2026-12-16T17:18:23Z",
-      "open_issues_count": 38,
+      "open_issues_count": 39,
       "commits": [
         {
           "id": "a02dd9e38c9268d54372325e3bd47063722192fa",
@@ -527,6 +527,16 @@
       ],
       "pulls": [
         {
+          "id": "91",
+          "number": 91,
+          "title": "Claude/project thread gggbky",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-17T08:36:29Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/91"
+        },
+        {
           "id": "89",
           "number": 89,
           "title": "fix(studio): 改密后断电不再写坏密码文件，文件损坏时明确提示",
@@ -565,16 +575,6 @@
           "updated_at": "2026-12-14T03:34:27Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/82"
-        },
-        {
-          "id": "87",
-          "number": 87,
-          "title": "语音蓝牙：加 BlueALSA 源码补丁，让 AirPods 能当麦克风",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-13T16:54:41Z",
-          "merged_at": "2026-12-13T16:54:40Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/87"
         }
       ],
       "issues": [
@@ -887,7 +887,7 @@
       },
       "updated_at": "2026-12-17T02:45:11Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 32,
+      "open_issues_count": 33,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",

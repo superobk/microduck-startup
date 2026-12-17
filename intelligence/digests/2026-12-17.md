@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-17T05:58:34Z`
+Generated: `2026-12-17T13:15:34Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,22 +8,27 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `a482efc60c21` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27)
+- Commit `78e5b37b51a2` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48)
 
-### mujocolab/mjlab
+### pollen-robotics/microduck
 
-- PR #1387 [Upgrade MuJoCo and MuJoCo Warp to 4.1.0](https://github.com/mujocolab/mjlab/pull/1387) — open
+- Release [daemon 0.24.2-dev.2138.7454b91 (main)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main) (prerelease)
+- Release [daemon 0.24.2-dev.2153.ce4888a (av2/photos)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/photos) (prerelease)
+- Release [daemon 0.24.2-dev.2152.4d0c9ae (autod-v2)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2) (prerelease)
+- Commit `7454b917c763` [Merge pull request #709 from pollen-robotics/claude/missing-skill-costs-only-itself](https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089)
+- PR #728 [\[autod v2\] The duck takes photos of what caught its eye](https://github.com/pollen-robotics/microduck/pull/728) — open
+- PR #727 [\[autod v2\] Looks at what is held out, and takes or refuses it by taste](https://github.com/pollen-robotics/microduck/pull/727) — closed
+- PR #722 [duckctl: skip busy BLE targets and expired BlueZ scan objects](https://github.com/pollen-robotics/microduck/pull/722) — open
+- PR #726 [\[autod v2\] Console: the object's colour on its marker](https://github.com/pollen-robotics/microduck/pull/726) — closed
 
-### leggedrobotics/rsl_rl
+### fanhao375/microduck-replica
 
-- PR #285 [Avoid duplicate gradient communication for shared PPO encoders](https://github.com/leggedrobotics/rsl_rl/pull/285) — open
-- PR #284 [Bootstrap PPO timeouts from available final observations](https://github.com/leggedrobotics/rsl_rl/pull/284) — open
-- PR #287 [Preserve double-precision rollout targets and policy likelihoods](https://github.com/leggedrobotics/rsl_rl/pull/287) — open
+- PR #91 [Claude/project thread gggbky](https://github.com/fanhao375/microduck-replica/pull/91) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [a482efc60c21](https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27); pushed `2026-12-16T21:08:30Z`
-- **pollen-robotics/microduck** `main` → [7ebe9ae24e0d](https://github.com/pollen-robotics/microduck/commit/7ebe9ae24e0d6847e776a194e0cbf151ce570cd4); pushed `2026-12-16T18:19:48Z`
+- **superobk/microduck-startup** `main` → [78e5b37b51a2](https://github.com/superobk/microduck-startup/commit/78e5b37b51a256a07e1615ecdfadab85b6afaa48); pushed `2026-12-17T05:58:51Z`
+- **pollen-robotics/microduck** `main` → [7454b917c763](https://github.com/pollen-robotics/microduck/commit/7454b917c7632d3d48ad51c6703c07a111fd9089); pushed `2026-12-17T12:40:20Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
 - **fanhao375/microduck-replica** `master` → [a02dd9e38c92](https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa); pushed `2026-12-16T17:18:23Z`
