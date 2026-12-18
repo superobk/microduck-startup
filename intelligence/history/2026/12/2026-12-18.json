@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:29:28Z",
+  "generated_at": "2026-12-18T12:53:28Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "5e4d9aaf91ed47c02cab65d3672c83aec9585c4e",
-        "url": "https://github.com/superobk/microduck-startup/commit/5e4d9aaf91ed47c02cab65d3672c83aec9585c4e"
+        "sha": "0b995becf2a6978b394cb1906a8dc1eaeebbb4e3",
+        "url": "https://github.com/superobk/microduck-startup/commit/0b995becf2a6978b394cb1906a8dc1eaeebbb4e3"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-17T22:09:47Z",
+      "pushed_at": "2026-12-18T05:29:43Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "0b995becf2a6978b394cb1906a8dc1eaeebbb4e3",
+          "sha": "0b995becf2a6978b394cb1906a8dc1eaeebbb4e3",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-18T05:29:42Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/0b995becf2a6978b394cb1906a8dc1eaeebbb4e3"
+        },
         {
           "id": "5e4d9aaf91ed47c02cab65d3672c83aec9585c4e",
           "sha": "5e4d9aaf91ed47c02cab65d3672c83aec9585c4e",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-14T14:18:55Z",
           "url": "https://github.com/superobk/microduck-startup/commit/5aad186991a882b787f765dce3548cbdb1084a4b"
-        },
-        {
-          "id": "e87f4429e235247f4644d174ec881b578d180327",
-          "sha": "e87f4429e235247f4644d174ec881b578d180327",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-13T21:46:19Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/e87f4429e235247f4644d174ec881b578d180327"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-18T04:41:34Z",
-      "pushed_at": "2026-12-17T17:45:49Z",
+      "updated_at": "2026-12-18T10:26:57Z",
+      "pushed_at": "2026-12-18T12:10:44Z",
       "open_issues_count": 125,
       "commits": [
         {
@@ -162,31 +162,71 @@
       ],
       "releases": [
         {
-          "id": "486514326",
-          "tag": "daemon-v0.25.0",
-          "name": "daemon 0.25.0",
-          "published_at": "2026-12-17T14:35:59Z",
-          "prerelease": false,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-v0.25.0"
+          "id": "487799650",
+          "tag": "daemon-dev-navette-proto",
+          "name": "daemon 0.23.2-dev.2169.dadb1bb (navette-proto)",
+          "published_at": "2026-12-18T11:33:54Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto"
         },
         {
-          "id": "486784927",
-          "tag": "daemon-dev-main",
-          "name": "daemon 0.25.0-dev.2164.73e7e31 (main)",
-          "published_at": "2026-12-17T17:45:50Z",
+          "id": "487840309",
+          "tag": "daemon-dev-av2/stuck",
+          "name": "daemon 0.24.2-dev.2172.8ec80d1 (av2/stuck)",
+          "published_at": "2026-12-18T12:10:45Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/stuck"
         },
         {
-          "id": "486582080",
-          "tag": "daemon-dev-av2/sing-together",
-          "name": "daemon 0.24.2-dev.2162.d234914 (av2/sing-together)",
-          "published_at": "2026-12-17T15:20:56Z",
+          "id": "487808631",
+          "tag": "daemon-dev-autod-v2",
+          "name": "daemon 0.24.2-dev.2170.2db52b8 (autod-v2)",
+          "published_at": "2026-12-18T11:42:12Z",
           "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/sing-together"
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2"
         }
       ],
       "pulls": [
+        {
+          "id": "734",
+          "number": 734,
+          "title": "[autod v2] Notices it is not getting anywhere, backs off and turns",
+          "state": "open",
+          "draft": true,
+          "updated_at": "2026-12-18T12:14:12Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/734"
+        },
+        {
+          "id": "735",
+          "number": 735,
+          "title": "[autod v2] Half the CPU: read state frames straight, cheaper floor map",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-18T11:35:16Z",
+          "merged_at": "2026-12-18T11:35:14Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/735"
+        },
+        {
+          "id": "718",
+          "number": 718,
+          "title": "Autonomous mode v2",
+          "state": "open",
+          "draft": true,
+          "updated_at": "2026-12-18T11:35:16Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/718"
+        },
+        {
+          "id": "731",
+          "number": 731,
+          "title": "[autod v2] Ducks sing together on their own",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-18T08:34:46Z",
+          "merged_at": "2026-12-18T08:34:43Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/731"
+        },
         {
           "id": "733",
           "number": 733,
@@ -196,46 +236,6 @@
           "updated_at": "2026-12-17T17:52:23Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/733"
-        },
-        {
-          "id": "732",
-          "number": 732,
-          "title": "build(deps-dev): bump vite from 7.3.7 to 7.3.8 in /spaces/policy-playground/web",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-17T17:10:01Z",
-          "merged_at": "2026-12-17T17:09:59Z",
-          "url": "https://github.com/pollen-robotics/microduck/pull/732"
-        },
-        {
-          "id": "370",
-          "number": 370,
-          "title": "fix(robotd): complete twist stops with a zero command",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-17T16:19:31Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/370"
-        },
-        {
-          "id": "731",
-          "number": 731,
-          "title": "[autod v2] Ducks sing together on their own",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-17T15:22:55Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/731"
-        },
-        {
-          "id": "718",
-          "number": 718,
-          "title": "Autonomous mode v2",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-17T15:06:18Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/718"
         }
       ],
       "issues": []
@@ -248,9 +248,9 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-18T03:51:04Z",
+      "updated_at": "2026-12-18T09:46:43Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 65,
+      "open_issues_count": 66,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -320,6 +320,16 @@
       "releases": [],
       "pulls": [
         {
+          "id": "106",
+          "number": 106,
+          "title": "deps: bump wandb 0.24.0 → 0.24.2 (0.24.0 is yanked)",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-18T05:55:30Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/106"
+        },
+        {
           "id": "105",
           "number": 105,
           "title": "deps: bump wandb 0.24.0 → 0.24.2 (0.24.0 is yanked)",
@@ -358,16 +368,6 @@
           "updated_at": "2026-12-07T06:52:37Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/101"
-        },
-        {
-          "id": "100",
-          "number": 100,
-          "title": "mdp Patch 8+9: host syncs out of the env step, set_const from a CUDA graph (+20 % env throughput)",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-07T00:49:06Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/100"
         }
       ],
       "issues": [
@@ -427,13 +427,45 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "a02dd9e38c9268d54372325e3bd47063722192fa",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa"
+        "sha": "ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f"
       },
-      "updated_at": "2026-12-18T03:55:39Z",
-      "pushed_at": "2026-12-16T17:18:23Z",
+      "updated_at": "2026-12-18T10:20:18Z",
+      "pushed_at": "2026-12-18T12:03:57Z",
       "open_issues_count": 39,
       "commits": [
+        {
+          "id": "ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f",
+          "sha": "ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f",
+          "message": "docs: track Navette prototype and autod-v2 CPU changes through dev.2171",
+          "author": "fanhao375",
+          "date": "2026-12-18T12:03:50Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f"
+        },
+        {
+          "id": "ae0ffffbe08809e979bf051c8ab6f5a590afba1f",
+          "sha": "ae0ffffbe08809e979bf051c8ab6f5a590afba1f",
+          "message": "docs: track autonomous recovery and CPU optimization drafts through dev.2168",
+          "author": "fanhao375",
+          "date": "2026-12-18T11:07:08Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ae0ffffbe08809e979bf051c8ab6f5a590afba1f"
+        },
+        {
+          "id": "c30b105f2a6dfad802207f8b925ff89e926ea0ec",
+          "sha": "c30b105f2a6dfad802207f8b925ff89e926ea0ec",
+          "message": "docs: track autonomous singing in autod-v2 build 2165 and archive dev.2162",
+          "author": "fanhao375",
+          "date": "2026-12-18T08:56:36Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/c30b105f2a6dfad802207f8b925ff89e926ea0ec"
+        },
+        {
+          "id": "a2eda9c9019ee8594a8285611f53af6cf470e3be",
+          "sha": "a2eda9c9019ee8594a8285611f53af6cf470e3be",
+          "message": "docs: track daemon 0.25.0, Yocto channels and autonomous development through build 2164",
+          "author": "fanhao375",
+          "date": "2026-12-18T08:05:26Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/a2eda9c9019ee8594a8285611f53af6cf470e3be"
+        },
         {
           "id": "a02dd9e38c9268d54372325e3bd47063722192fa",
           "sha": "a02dd9e38c9268d54372325e3bd47063722192fa",
@@ -465,38 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-16T16:54:22Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/89bbd6ff41a038c0424ca25e4184638e5e659ef9"
-        },
-        {
-          "id": "4ea123ae2105923bb5c340f669a8564b6e4b4b54",
-          "sha": "4ea123ae2105923bb5c340f669a8564b6e4b4b54",
-          "message": "fix(wii): never extend Select on overlapping stop keys",
-          "author": "fanhao375",
-          "date": "2026-12-16T16:54:22Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/4ea123ae2105923bb5c340f669a8564b6e4b4b54"
-        },
-        {
-          "id": "e65b260044ac3e75387e9d2c5bd4082e88033f76",
-          "sha": "e65b260044ac3e75387e9d2c5bd4082e88033f76",
-          "message": "fix(studio): distinguish voice commands from credentials and clarify robot shutdown prompts",
-          "author": "fanhao375",
-          "date": "2026-12-16T16:54:22Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e65b260044ac3e75387e9d2c5bd4082e88033f76"
-        },
-        {
-          "id": "9d5791f50f0d6418ea17ecd048f59a1de22b81ba",
-          "sha": "9d5791f50f0d6418ea17ecd048f59a1de22b81ba",
-          "message": "Explain how to use English Studio and distinguish optional 1104 adapters and source patches",
-          "author": "fanhao375",
-          "date": "2026-12-16T16:47:55Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/9d5791f50f0d6418ea17ecd048f59a1de22b81ba"
-        },
-        {
-          "id": "611e9f0390d19cfd08f28dd78354443601debf18",
-          "sha": "611e9f0390d19cfd08f28dd78354443601debf18",
-          "message": "Merge #80: localize Studio on public 1104, retain Chinese by default and preserve pose shortcuts",
-          "author": "fanhao375",
-          "date": "2026-12-16T16:47:44Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/611e9f0390d19cfd08f28dd78354443601debf18"
         }
       ],
       "releases": [
@@ -728,7 +728,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-18T04:17:37Z",
+      "updated_at": "2026-12-18T11:16:39Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 89,
       "commits": [
@@ -885,7 +885,7 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-17T14:13:25Z",
+      "updated_at": "2026-12-18T09:46:11Z",
       "pushed_at": "2026-12-14T16:42:24Z",
       "open_issues_count": 33,
       "commits": [
