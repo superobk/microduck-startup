@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:20:30Z",
+  "generated_at": "2026-12-19T12:19:32Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "7412388b4e472b31b36f389d5dad720dd38086a5",
-        "url": "https://github.com/superobk/microduck-startup/commit/7412388b4e472b31b36f389d5dad720dd38086a5"
+        "sha": "00feedc34405e6582ed4eda15ab51443b8837bfb",
+        "url": "https://github.com/superobk/microduck-startup/commit/00feedc34405e6582ed4eda15ab51443b8837bfb"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-18T22:04:38Z",
+      "pushed_at": "2026-12-19T05:20:47Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "00feedc34405e6582ed4eda15ab51443b8837bfb",
+          "sha": "00feedc34405e6582ed4eda15ab51443b8837bfb",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-19T05:20:46Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/00feedc34405e6582ed4eda15ab51443b8837bfb"
+        },
         {
           "id": "7412388b4e472b31b36f389d5dad720dd38086a5",
           "sha": "7412388b4e472b31b36f389d5dad720dd38086a5",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-16T21:08:29Z",
           "url": "https://github.com/superobk/microduck-startup/commit/a482efc60c21150bdceaf063e5d077265c828f27"
-        },
-        {
-          "id": "b19e4d19e577b7fc2d6c116ca90804a7c6376c94",
-          "sha": "b19e4d19e577b7fc2d6c116ca90804a7c6376c94",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-16T08:38:52Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b19e4d19e577b7fc2d6c116ca90804a7c6376c94"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-19T02:02:39Z",
+      "updated_at": "2026-12-19T10:53:26Z",
       "pushed_at": "2026-12-18T19:20:42Z",
       "open_issues_count": 124,
       "commits": [
@@ -248,9 +248,9 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-18T23:24:34Z",
+      "updated_at": "2026-12-19T12:13:16Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 66,
+      "open_issues_count": 67,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -372,6 +372,14 @@
       ],
       "issues": [
         {
+          "id": "107",
+          "number": 107,
+          "title": "Proposal: optional `--thermal` for `duck-body`, servo temperatures from a per-servo heat model",
+          "state": "open",
+          "updated_at": "2026-12-19T05:23:10Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/issues/107"
+        },
+        {
           "id": "104",
           "number": 104,
           "title": "VelStand can't be trained outside Pollen: stand teacher only resolves via private W&B",
@@ -427,13 +435,29 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "b44f037d7662f8f0359a0153ca2553ac0ec4dcec",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/b44f037d7662f8f0359a0153ca2553ac0ec4dcec"
+        "sha": "d67a9e016528c790d7cef24b74c07eab316624c1",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/d67a9e016528c790d7cef24b74c07eab316624c1"
       },
-      "updated_at": "2026-12-18T18:48:10Z",
-      "pushed_at": "2026-12-18T15:05:23Z",
-      "open_issues_count": 39,
+      "updated_at": "2026-12-19T10:30:33Z",
+      "pushed_at": "2026-12-19T12:03:04Z",
+      "open_issues_count": 40,
       "commits": [
+        {
+          "id": "d67a9e016528c790d7cef24b74c07eab316624c1",
+          "sha": "d67a9e016528c790d7cef24b74c07eab316624c1",
+          "message": "docs: record confirmed ZERO 3W 1104 journald damage and pending PR #92",
+          "author": "fanhao375",
+          "date": "2026-12-19T12:02:59Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d67a9e016528c790d7cef24b74c07eab316624c1"
+        },
+        {
+          "id": "172f5713cc1d5285eb2572bfacdb5af7ff67258a",
+          "sha": "172f5713cc1d5285eb2572bfacdb5af7ff67258a",
+          "message": "docs: track autonomous petting changes and hand tracking draft through dev.2187",
+          "author": "fanhao375",
+          "date": "2026-12-19T05:35:20Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/172f5713cc1d5285eb2572bfacdb5af7ff67258a"
+        },
         {
           "id": "b44f037d7662f8f0359a0153ca2553ac0ec4dcec",
           "sha": "b44f037d7662f8f0359a0153ca2553ac0ec4dcec",
@@ -481,22 +505,6 @@
           "author": "fanhao375",
           "date": "2026-12-18T08:56:36Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/c30b105f2a6dfad802207f8b925ff89e926ea0ec"
-        },
-        {
-          "id": "a2eda9c9019ee8594a8285611f53af6cf470e3be",
-          "sha": "a2eda9c9019ee8594a8285611f53af6cf470e3be",
-          "message": "docs: track daemon 0.25.0, Yocto channels and autonomous development through build 2164",
-          "author": "fanhao375",
-          "date": "2026-12-18T08:05:26Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/a2eda9c9019ee8594a8285611f53af6cf470e3be"
-        },
-        {
-          "id": "a02dd9e38c9268d54372325e3bd47063722192fa",
-          "sha": "a02dd9e38c9268d54372325e3bd47063722192fa",
-          "message": "docs: track daemon builds through 2134, roller policy v11 and public Studio source merges",
-          "author": "fanhao375",
-          "date": "2026-12-16T17:18:15Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/a02dd9e38c9268d54372325e3bd47063722192fa"
         }
       ],
       "releases": [
@@ -526,6 +534,16 @@
         }
       ],
       "pulls": [
+        {
+          "id": "92",
+          "number": 92,
+          "title": "fix(image): repair corrupt ZERO 3W journald configuration",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-19T12:07:50Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/92"
+        },
         {
           "id": "91",
           "number": 91,
@@ -565,28 +583,9 @@
           "updated_at": "2026-12-15T20:00:18Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/90"
-        },
-        {
-          "id": "82",
-          "number": 82,
-          "title": "适用于 Cubie-A7Z 的音视频适配、动作优化、Studio交互升级、首次启动流程bug修复",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-14T03:34:27Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/82"
         }
       ],
-      "issues": [
-        {
-          "id": "88",
-          "number": 88,
-          "title": "我可以使用 Microduck-kissqy 提供的 robotd 吗?",
-          "state": "open",
-          "updated_at": "2026-12-14T18:14:34Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/88"
-        }
-      ]
+      "issues": []
     },
     {
       "repo": "joeynyc/awesome-microduck",
@@ -728,7 +727,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-19T03:30:18Z",
+      "updated_at": "2026-12-19T09:34:43Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 89,
       "commits": [
