@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:04:20Z",
+  "generated_at": "2026-12-19T05:20:30Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "477dc20998bd3c18242109837cdbc010515d3346",
-        "url": "https://github.com/superobk/microduck-startup/commit/477dc20998bd3c18242109837cdbc010515d3346"
+        "sha": "7412388b4e472b31b36f389d5dad720dd38086a5",
+        "url": "https://github.com/superobk/microduck-startup/commit/7412388b4e472b31b36f389d5dad720dd38086a5"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-18T12:53:50Z",
+      "pushed_at": "2026-12-18T22:04:38Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "7412388b4e472b31b36f389d5dad720dd38086a5",
+          "sha": "7412388b4e472b31b36f389d5dad720dd38086a5",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-18T22:04:37Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/7412388b4e472b31b36f389d5dad720dd38086a5"
+        },
         {
           "id": "477dc20998bd3c18242109837cdbc010515d3346",
           "sha": "477dc20998bd3c18242109837cdbc010515d3346",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-16T08:38:52Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b19e4d19e577b7fc2d6c116ca90804a7c6376c94"
-        },
-        {
-          "id": "db01e84545545b1c673a1f964d5561f174d62e59",
-          "sha": "db01e84545545b1c673a1f964d5561f174d62e59",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-15T14:00:03Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/db01e84545545b1c673a1f964d5561f174d62e59"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-18T21:41:21Z",
+      "updated_at": "2026-12-19T02:02:39Z",
       "pushed_at": "2026-12-18T19:20:42Z",
       "open_issues_count": 124,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-18T20:11:34Z",
+      "updated_at": "2026-12-18T23:24:34Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 66,
       "commits": [
@@ -728,7 +728,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-18T11:16:39Z",
+      "updated_at": "2026-12-19T03:30:18Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 89,
       "commits": [
