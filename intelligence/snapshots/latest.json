@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:26:56Z",
+  "generated_at": "2026-12-20T21:40:13Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
-        "url": "https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b"
+        "sha": "765025765f02719f70ab288dcb620e4112521920",
+        "url": "https://github.com/superobk/microduck-startup/commit/765025765f02719f70ab288dcb620e4112521920"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-20T05:10:25Z",
+      "pushed_at": "2026-12-20T12:27:10Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "765025765f02719f70ab288dcb620e4112521920",
+          "sha": "765025765f02719f70ab288dcb620e4112521920",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-20T12:27:09Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/765025765f02719f70ab288dcb620e4112521920"
+        },
         {
           "id": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
           "sha": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-18T05:29:42Z",
           "url": "https://github.com/superobk/microduck-startup/commit/0b995becf2a6978b394cb1906a8dc1eaeebbb4e3"
-        },
-        {
-          "id": "5e4d9aaf91ed47c02cab65d3672c83aec9585c4e",
-          "sha": "5e4d9aaf91ed47c02cab65d3672c83aec9585c4e",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-17T22:09:45Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/5e4d9aaf91ed47c02cab65d3672c83aec9585c4e"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-20T08:08:12Z",
+      "updated_at": "2026-12-20T20:24:48Z",
       "pushed_at": "2026-12-18T19:20:42Z",
       "open_issues_count": 124,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-20T11:21:41Z",
+      "updated_at": "2026-12-20T17:17:53Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 68,
       "commits": [
@@ -435,79 +435,87 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "a69a190a74727e5b946e339390a3b5532deb5ccb",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/a69a190a74727e5b946e339390a3b5532deb5ccb"
+        "sha": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/a07b150afb0c38010ba1e5b1a3a70aee756fa42d"
       },
-      "updated_at": "2026-12-20T10:58:58Z",
-      "pushed_at": "2026-12-20T04:31:34Z",
-      "open_issues_count": 40,
+      "updated_at": "2026-12-20T18:19:26Z",
+      "pushed_at": "2026-12-20T15:00:16Z",
+      "open_issues_count": 38,
       "commits": [
         {
-          "id": "a69a190a74727e5b946e339390a3b5532deb5ccb",
-          "sha": "a69a190a74727e5b946e339390a3b5532deb5ccb",
-          "message": "docs: refresh WeChat group 19 QR code valid before December 27",
+          "id": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
+          "sha": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
+          "message": "docs: track public fetch model metadata and the 2026.12.20 Studio and 1104 release",
           "author": "fanhao375",
-          "date": "2026-12-20T04:31:32Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/a69a190a74727e5b946e339390a3b5532deb5ccb"
+          "date": "2026-12-20T15:00:01Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/a07b150afb0c38010ba1e5b1a3a70aee756fa42d"
         },
         {
-          "id": "d67a9e016528c790d7cef24b74c07eab316624c1",
-          "sha": "d67a9e016528c790d7cef24b74c07eab316624c1",
-          "message": "docs: record confirmed ZERO 3W 1104 journald damage and pending PR #92",
+          "id": "d0ab9f0b34fd9284665e60a330541cffdbedee73",
+          "sha": "d0ab9f0b34fd9284665e60a330541cffdbedee73",
+          "message": "Use verified Wii controls in pairing guidance and avoid guessing emergency buttons",
           "author": "fanhao375",
-          "date": "2026-12-19T12:02:59Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/d67a9e016528c790d7cef24b74c07eab316624c1"
+          "date": "2026-12-20T14:10:23Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d0ab9f0b34fd9284665e60a330541cffdbedee73"
         },
         {
-          "id": "172f5713cc1d5285eb2572bfacdb5af7ff67258a",
-          "sha": "172f5713cc1d5285eb2572bfacdb5af7ff67258a",
-          "message": "docs: track autonomous petting changes and hand tracking draft through dev.2187",
+          "id": "cbd2b8ae5c7fb5560d4d811e39244120a37adad8",
+          "sha": "cbd2b8ae5c7fb5560d4d811e39244120a37adad8",
+          "message": "Guard IMU verification against stale drafts across read failures and restarts",
           "author": "fanhao375",
-          "date": "2026-12-19T05:35:20Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/172f5713cc1d5285eb2572bfacdb5af7ff67258a"
+          "date": "2026-12-20T14:10:23Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/cbd2b8ae5c7fb5560d4d811e39244120a37adad8"
         },
         {
-          "id": "b44f037d7662f8f0359a0153ca2553ac0ec4dcec",
-          "sha": "b44f037d7662f8f0359a0153ca2553ac0ec4dcec",
-          "message": "docs: track beta microphone petting detection through dev.2175 and PR 504 visibility",
+          "id": "9d21938bf39009d690e56ec61fef6ebeaf2aa3a6",
+          "sha": "9d21938bf39009d690e56ec61fef6ebeaf2aa3a6",
+          "message": "Show neutral pad guidance until the Wii adapter and mapping are verified",
           "author": "fanhao375",
-          "date": "2026-12-18T15:05:17Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/b44f037d7662f8f0359a0153ca2553ac0ec4dcec"
+          "date": "2026-12-20T07:04:28Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/9d21938bf39009d690e56ec61fef6ebeaf2aa3a6"
         },
         {
-          "id": "981e16dabf705f106736487748d50d220200718c",
-          "sha": "981e16dabf705f106736487748d50d220200718c",
-          "message": "docs: track autonomous recovery merge in dev.2173 and retire av2/stuck",
+          "id": "e1cefd5e8fa5672cc013806b8701f07acf6b7d5c",
+          "sha": "e1cefd5e8fa5672cc013806b8701f07acf6b7d5c",
+          "message": "Discard superseded IMU drafts on readback and block reuse after cleanup errors",
           "author": "fanhao375",
-          "date": "2026-12-18T14:09:43Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/981e16dabf705f106736487748d50d220200718c"
+          "date": "2026-12-20T07:04:28Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/e1cefd5e8fa5672cc013806b8701f07acf6b7d5c"
         },
         {
-          "id": "3d45d98d44a50c80effa4b4f611792392063bdac",
-          "sha": "3d45d98d44a50c80effa4b4f611792392063bdac",
-          "message": "docs: track draft edge retreat limits in autonomous build 2172",
+          "id": "60cbab34bf3629bc81b37e8196b203bc356d23b5",
+          "sha": "60cbab34bf3629bc81b37e8196b203bc356d23b5",
+          "message": "Invalidate old sessions even when a password change loses the session file update",
           "author": "fanhao375",
-          "date": "2026-12-18T13:07:14Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/3d45d98d44a50c80effa4b4f611792392063bdac"
+          "date": "2026-12-20T07:04:27Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/60cbab34bf3629bc81b37e8196b203bc356d23b5"
         },
         {
-          "id": "ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f",
-          "sha": "ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f",
-          "message": "docs: track Navette prototype and autod-v2 CPU changes through dev.2171",
+          "id": "05283319d44149250f8a284a8089d03d01078b9d",
+          "sha": "05283319d44149250f8a284a8089d03d01078b9d",
+          "message": "Exercise offline SDIO checks with the selected Bash and LF board fixtures on Windows",
           "author": "fanhao375",
-          "date": "2026-12-18T12:03:50Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/ec8d8af56776fc0aa3612ee5e4cf9d65ba2fe17f"
+          "date": "2026-12-20T06:48:18Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/05283319d44149250f8a284a8089d03d01078b9d"
         },
         {
-          "id": "ae0ffffbe08809e979bf051c8ab6f5a590afba1f",
-          "sha": "ae0ffffbe08809e979bf051c8ab6f5a590afba1f",
-          "message": "docs: track autonomous recovery and CPU optimization drafts through dev.2168",
+          "id": "d0000266316f04c8186d9fb6e24cadc12630701b",
+          "sha": "d0000266316f04c8186d9fb6e24cadc12630701b",
+          "message": "Link reviewed driver sources from 1104 notes using the software build manifest",
           "author": "fanhao375",
-          "date": "2026-12-18T11:07:08Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/ae0ffffbe08809e979bf051c8ab6f5a590afba1f"
+          "date": "2026-12-20T06:44:03Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d0000266316f04c8186d9fb6e24cadc12630701b"
         }
       ],
       "releases": [
+        {
+          "id": "490106780",
+          "tag": "microduck-software-v2026.12.20",
+          "name": "Microduck Studio 2026.12.20 · 1104 公版",
+          "published_at": "2026-12-20T14:46:22Z",
+          "prerelease": false,
+          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.20"
+        },
         {
           "id": "477589733",
           "tag": "microduck-software-v2026.12.9",
@@ -523,26 +531,48 @@
           "published_at": "2026-12-08T05:14:37Z",
           "prerelease": false,
           "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.8"
-        },
-        {
-          "id": "464961583",
-          "tag": "microduck-software-v2026.12.3",
-          "name": "2026.12.3 正式软件 · 追激光，可选的新版配套驱动",
-          "published_at": "2026-12-01T15:15:19Z",
-          "prerelease": false,
-          "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3"
         }
       ],
       "pulls": [
         {
+          "id": "93",
+          "number": 93,
+          "title": "docs: 补充旧版1104在线更新故障排查及真机验证",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-20T14:53:19Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/93"
+        },
+        {
           "id": "92",
           "number": 92,
           "title": "fix(image): repair corrupt ZERO 3W journald configuration",
-          "state": "open",
+          "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-19T12:07:50Z",
-          "merged_at": null,
+          "updated_at": "2026-12-20T14:41:04Z",
+          "merged_at": "2026-12-20T14:41:04Z",
           "url": "https://github.com/fanhao375/microduck-replica/pull/92"
+        },
+        {
+          "id": "90",
+          "number": 90,
+          "title": "feat(wii): expand Wii Remote controls and show live stick travel in Studio",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-20T14:41:04Z",
+          "merged_at": "2026-12-20T14:41:04Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/90"
+        },
+        {
+          "id": "85",
+          "number": 85,
+          "title": "fix(image): update Radxa ZERO 3W SDIO driver for Wi-Fi reconnection after power loss",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-20T14:41:04Z",
+          "merged_at": "2026-12-20T14:41:04Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/85"
         },
         {
           "id": "91",
@@ -553,36 +583,6 @@
           "updated_at": "2026-12-17T08:36:29Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/91"
-        },
-        {
-          "id": "89",
-          "number": 89,
-          "title": "fix(studio): 改密后断电不再写坏密码文件，文件损坏时明确提示",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-16T16:56:57Z",
-          "merged_at": "2026-12-16T16:56:57Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/89"
-        },
-        {
-          "id": "80",
-          "number": 80,
-          "title": "feat(studio): add Russian and English localization and Russian README",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-16T16:56:57Z",
-          "merged_at": "2026-12-16T16:56:57Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/80"
-        },
-        {
-          "id": "90",
-          "number": 90,
-          "title": "feat(wii): expand Wii Remote controls and show live stick travel in Studio",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-15T20:00:18Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/90"
         }
       ],
       "issues": []
@@ -727,9 +727,9 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-20T06:14:28Z",
+      "updated_at": "2026-12-20T13:34:08Z",
       "pushed_at": "2026-12-06T22:58:04Z",
-      "open_issues_count": 89,
+      "open_issues_count": 90,
       "commits": [
         {
           "id": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
@@ -824,6 +824,16 @@
       ],
       "pulls": [
         {
+          "id": "1405",
+          "number": 1405,
+          "title": "Report zero for last and max metrics when resetting before the first step",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-20T21:35:14Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1405"
+        },
+        {
           "id": "1387",
           "number": 1387,
           "title": "Upgrade MuJoCo and MuJoCo Warp to 4.1.0",
@@ -862,16 +872,6 @@
           "updated_at": "2026-12-15T17:24:11Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1328"
-        },
-        {
-          "id": "1401",
-          "number": 1401,
-          "title": "Seed position targets from joint state writes instead of a cleared mask",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-15T15:30:38Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1401"
         }
       ],
       "issues": []
@@ -884,9 +884,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-20T07:11:02Z",
+      "updated_at": "2026-12-20T13:08:08Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 33,
+      "open_issues_count": 34,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -981,6 +981,16 @@
       ],
       "pulls": [
         {
+          "id": "320",
+          "number": 320,
+          "title": "Preserve nested TensorDict observations in recurrent rollouts",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-20T19:22:50Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/320"
+        },
+        {
           "id": "285",
           "number": 285,
           "title": "Avoid duplicate gradient communication for shared PPO encoders",
@@ -1019,16 +1029,6 @@
           "updated_at": "2026-12-16T14:25:34Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/267"
-        },
-        {
-          "id": "292",
-          "number": 292,
-          "title": "Keep recurrent rollout collection outside autograd graphs",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-16T14:24:56Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/292"
         }
       ],
       "issues": []
