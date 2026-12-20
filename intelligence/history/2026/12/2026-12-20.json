@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:10:08Z",
+  "generated_at": "2026-12-20T12:26:56Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66",
-        "url": "https://github.com/superobk/microduck-startup/commit/536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66"
+        "sha": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
+        "url": "https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-19T21:24:58Z",
+      "pushed_at": "2026-12-20T05:10:25Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
+          "sha": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-20T05:10:24Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b"
+        },
         {
           "id": "536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66",
           "sha": "536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-17T22:09:45Z",
           "url": "https://github.com/superobk/microduck-startup/commit/5e4d9aaf91ed47c02cab65d3672c83aec9585c4e"
-        },
-        {
-          "id": "b2d4308404f3f057ee347759e8219262bf8fa081",
-          "sha": "b2d4308404f3f057ee347759e8219262bf8fa081",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-17T13:15:49Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b2d4308404f3f057ee347759e8219262bf8fa081"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-20T04:49:18Z",
+      "updated_at": "2026-12-20T08:08:12Z",
       "pushed_at": "2026-12-18T19:20:42Z",
       "open_issues_count": 124,
       "commits": [
@@ -248,9 +248,9 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-20T04:43:09Z",
+      "updated_at": "2026-12-20T11:21:41Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 67,
+      "open_issues_count": 68,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -320,6 +320,26 @@
       "releases": [],
       "pulls": [
         {
+          "id": "12",
+          "number": 12,
+          "title": "Add AMD GPU (ROCm/HIP) training support",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-20T12:26:03Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/12"
+        },
+        {
+          "id": "93",
+          "number": 93,
+          "title": "docs: fix references to non-existent scripts and XMLs",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-20T11:32:09Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/93"
+        },
+        {
           "id": "106",
           "number": 106,
           "title": "deps: bump wandb 0.24.0 → 0.24.2 (0.24.0 is yanked)",
@@ -348,29 +368,17 @@
           "updated_at": "2026-12-12T14:54:49Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/17"
-        },
-        {
-          "id": "103",
-          "number": 103,
-          "title": "export: declare who writes the mouth servo (ONNX metadata `mouth`)",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-08T11:14:38Z",
-          "merged_at": "2026-12-08T11:14:38Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/103"
-        },
-        {
-          "id": "101",
-          "number": 101,
-          "title": "rollers: keep the mouth out of the pose reward (Velocity-Rollers crashes on the first step)",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-07T06:52:37Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/101"
         }
       ],
       "issues": [
+        {
+          "id": "108",
+          "number": 108,
+          "title": "Would a fall-rate test across random pushes be useful for Microduck policies?",
+          "state": "open",
+          "updated_at": "2026-12-20T11:22:51Z",
+          "url": "https://github.com/pollen-robotics/microduck_rl/issues/108"
+        },
         {
           "id": "107",
           "number": 107,
@@ -378,14 +386,6 @@
           "state": "open",
           "updated_at": "2026-12-19T05:23:10Z",
           "url": "https://github.com/pollen-robotics/microduck_rl/issues/107"
-        },
-        {
-          "id": "104",
-          "number": 104,
-          "title": "VelStand can't be trained outside Pollen: stand teacher only resolves via private W&B",
-          "state": "open",
-          "updated_at": "2026-12-13T13:33:53Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/issues/104"
         }
       ]
     },
@@ -438,7 +438,7 @@
         "sha": "a69a190a74727e5b946e339390a3b5532deb5ccb",
         "url": "https://github.com/fanhao375/microduck-replica/commit/a69a190a74727e5b946e339390a3b5532deb5ccb"
       },
-      "updated_at": "2026-12-20T03:58:52Z",
+      "updated_at": "2026-12-20T10:58:58Z",
       "pushed_at": "2026-12-20T04:31:34Z",
       "open_issues_count": 40,
       "commits": [
@@ -727,7 +727,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-19T22:40:09Z",
+      "updated_at": "2026-12-20T06:14:28Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 89,
       "commits": [
@@ -884,7 +884,7 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-18T09:46:11Z",
+      "updated_at": "2026-12-20T07:11:02Z",
       "pushed_at": "2026-12-14T16:42:24Z",
       "open_issues_count": 33,
       "commits": [

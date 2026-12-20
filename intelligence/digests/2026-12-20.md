@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-20T05:10:08Z`
+Generated: `2026-12-20T12:26:56Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,15 +8,16 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `536fe3fd143a` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66)
+- Commit `4c7432cd2d17` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b)
 
-### fanhao375/microduck-replica
+### pollen-robotics/microduck_rl
 
-- Commit `a69a190a7472` [docs: refresh WeChat group 19 QR code valid before December 27](https://github.com/fanhao375/microduck-replica/commit/a69a190a74727e5b946e339390a3b5532deb5ccb)
+- PR #12 [Add AMD GPU (ROCm/HIP) training support](https://github.com/pollen-robotics/microduck_rl/pull/12) — open
+- PR #93 [docs: fix references to non-existent scripts and XMLs](https://github.com/pollen-robotics/microduck_rl/pull/93) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [536fe3fd143a](https://github.com/superobk/microduck-startup/commit/536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66); pushed `2026-12-19T21:24:58Z`
+- **superobk/microduck-startup** `main` → [4c7432cd2d17](https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b); pushed `2026-12-20T05:10:25Z`
 - **pollen-robotics/microduck** `main` → [73e7e31dc125](https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b); pushed `2026-12-18T19:20:42Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
