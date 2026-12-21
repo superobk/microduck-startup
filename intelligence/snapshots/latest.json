@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T21:40:13Z",
+  "generated_at": "2026-12-21T05:47:23Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "765025765f02719f70ab288dcb620e4112521920",
-        "url": "https://github.com/superobk/microduck-startup/commit/765025765f02719f70ab288dcb620e4112521920"
+        "sha": "a56c3e48c1037119dd59728bb061b2ddee8b8804",
+        "url": "https://github.com/superobk/microduck-startup/commit/a56c3e48c1037119dd59728bb061b2ddee8b8804"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-20T12:27:10Z",
+      "pushed_at": "2026-12-20T21:40:30Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "a56c3e48c1037119dd59728bb061b2ddee8b8804",
+          "sha": "a56c3e48c1037119dd59728bb061b2ddee8b8804",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-20T21:40:29Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/a56c3e48c1037119dd59728bb061b2ddee8b8804"
+        },
         {
           "id": "765025765f02719f70ab288dcb620e4112521920",
           "sha": "765025765f02719f70ab288dcb620e4112521920",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-18T12:53:49Z",
           "url": "https://github.com/superobk/microduck-startup/commit/477dc20998bd3c18242109837cdbc010515d3346"
-        },
-        {
-          "id": "0b995becf2a6978b394cb1906a8dc1eaeebbb4e3",
-          "sha": "0b995becf2a6978b394cb1906a8dc1eaeebbb4e3",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-18T05:29:42Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/0b995becf2a6978b394cb1906a8dc1eaeebbb4e3"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "73e7e31dc125d616ba00f10799683a1272535f7b",
         "url": "https://github.com/pollen-robotics/microduck/commit/73e7e31dc125d616ba00f10799683a1272535f7b"
       },
-      "updated_at": "2026-12-20T20:24:48Z",
-      "pushed_at": "2026-12-18T19:20:42Z",
+      "updated_at": "2026-12-21T05:40:44Z",
+      "pushed_at": "2026-12-21T04:23:24Z",
       "open_issues_count": 124,
       "commits": [
         {
@@ -170,20 +170,20 @@
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto"
         },
         {
-          "id": "488336582",
-          "tag": "daemon-dev-av2/petting-reactions",
-          "name": "daemon 0.24.2-dev.2183.1c8c786 (av2/petting-reactions)",
-          "published_at": "2026-12-18T18:51:41Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/petting-reactions"
-        },
-        {
           "id": "488369528",
           "tag": "daemon-dev-av2/hands",
           "name": "daemon 0.24.2-dev.2187.002820b (av2/hands)",
           "published_at": "2026-12-18T19:20:43Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-av2/hands"
+        },
+        {
+          "id": "488339928",
+          "tag": "daemon-dev-autod-v2",
+          "name": "daemon 0.24.2-dev.2185.180cb39 (autod-v2)",
+          "published_at": "2026-12-18T18:55:00Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-autod-v2"
         }
       ],
       "pulls": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-20T17:17:53Z",
+      "updated_at": "2026-12-21T05:29:41Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 68,
       "commits": [
@@ -435,13 +435,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/a07b150afb0c38010ba1e5b1a3a70aee756fa42d"
+        "sha": "42d3a4f2f57a7507940c31695ba39661f3386348",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/42d3a4f2f57a7507940c31695ba39661f3386348"
       },
-      "updated_at": "2026-12-20T18:19:26Z",
-      "pushed_at": "2026-12-20T15:00:16Z",
+      "updated_at": "2026-12-21T05:14:53Z",
+      "pushed_at": "2026-12-21T04:46:44Z",
       "open_issues_count": 38,
       "commits": [
+        {
+          "id": "42d3a4f2f57a7507940c31695ba39661f3386348",
+          "sha": "42d3a4f2f57a7507940c31695ba39661f3386348",
+          "message": "docs: archive two pruned autod-v2 prereleases and retain source references",
+          "author": "fanhao375",
+          "date": "2026-12-21T04:46:40Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/42d3a4f2f57a7507940c31695ba39661f3386348"
+        },
         {
           "id": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
           "sha": "a07b150afb0c38010ba1e5b1a3a70aee756fa42d",
@@ -497,14 +505,6 @@
           "author": "fanhao375",
           "date": "2026-12-20T06:48:18Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/05283319d44149250f8a284a8089d03d01078b9d"
-        },
-        {
-          "id": "d0000266316f04c8186d9fb6e24cadc12630701b",
-          "sha": "d0000266316f04c8186d9fb6e24cadc12630701b",
-          "message": "Link reviewed driver sources from 1104 notes using the software build manifest",
-          "author": "fanhao375",
-          "date": "2026-12-20T06:44:03Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/d0000266316f04c8186d9fb6e24cadc12630701b"
         }
       ],
       "releases": [
@@ -595,7 +595,7 @@
         "sha": "a312120082f1baa84b06b6cc286609f4affc9498",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/a312120082f1baa84b06b6cc286609f4affc9498"
       },
-      "updated_at": "2026-12-18T20:10:39Z",
+      "updated_at": "2026-12-21T00:30:18Z",
       "pushed_at": "2026-12-12T20:51:32Z",
       "open_issues_count": 0,
       "commits": [
@@ -727,7 +727,7 @@
         "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
         "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
       },
-      "updated_at": "2026-12-20T13:34:08Z",
+      "updated_at": "2026-12-21T04:37:28Z",
       "pushed_at": "2026-12-06T22:58:04Z",
       "open_issues_count": 90,
       "commits": [
@@ -884,7 +884,7 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-20T13:08:08Z",
+      "updated_at": "2026-12-21T03:11:31Z",
       "pushed_at": "2026-12-14T16:42:24Z",
       "open_issues_count": 34,
       "commits": [
