@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T14:10:52Z",
+  "generated_at": "2026-12-22T23:12:08Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "b3032e782f2badaae3e4e0e54f88433fb14a279d",
-        "url": "https://github.com/superobk/microduck-startup/commit/b3032e782f2badaae3e4e0e54f88433fb14a279d"
+        "sha": "f3a82b628579928bd0f3d4c61267fcfc6c88bcdf",
+        "url": "https://github.com/superobk/microduck-startup/commit/f3a82b628579928bd0f3d4c61267fcfc6c88bcdf"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-22T00:42:00Z",
+      "pushed_at": "2026-12-22T14:11:18Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "f3a82b628579928bd0f3d4c61267fcfc6c88bcdf",
+          "sha": "f3a82b628579928bd0f3d4c61267fcfc6c88bcdf",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-22T14:11:16Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/f3a82b628579928bd0f3d4c61267fcfc6c88bcdf"
+        },
         {
           "id": "b3032e782f2badaae3e4e0e54f88433fb14a279d",
           "sha": "b3032e782f2badaae3e4e0e54f88433fb14a279d",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-19T21:24:57Z",
           "url": "https://github.com/superobk/microduck-startup/commit/536fe3fd143aeaaa6c25e4418c2a938bd1c6fc66"
-        },
-        {
-          "id": "6c9f69fa87b0746f5ac2993604ba43b23ea26bea",
-          "sha": "6c9f69fa87b0746f5ac2993604ba43b23ea26bea",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-19T12:19:48Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/6c9f69fa87b0746f5ac2993604ba43b23ea26bea"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-22T13:26:31Z",
+      "updated_at": "2026-12-22T20:24:51Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 121,
       "commits": [
@@ -188,6 +188,16 @@
       ],
       "pulls": [
         {
+          "id": "709",
+          "number": 709,
+          "title": "robotd: a configured skill that will not load costs that skill, not every policy",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-22T15:53:14Z",
+          "merged_at": "2026-12-17T08:43:46Z",
+          "url": "https://github.com/pollen-robotics/microduck/pull/709"
+        },
+        {
           "id": "386",
           "number": 386,
           "title": "robotctl: quack opens the beak for the length of a chirp",
@@ -226,16 +236,6 @@
           "updated_at": "2026-12-21T15:43:48Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/538"
-        },
-        {
-          "id": "537",
-          "number": 537,
-          "title": "spaces: preserve control replies across HTTP chunks",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T15:43:48Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/537"
         }
       ],
       "issues": []
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-22T13:30:23Z",
+      "updated_at": "2026-12-22T20:26:21Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 66,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "e78ec7e2fd2703fa967ed875037d4be9f4e859fa",
         "url": "https://github.com/fanhao375/microduck-replica/commit/e78ec7e2fd2703fa967ed875037d4be9f4e859fa"
       },
-      "updated_at": "2026-12-22T06:32:21Z",
+      "updated_at": "2026-12-22T17:07:39Z",
       "pushed_at": "2026-12-22T12:03:35Z",
       "open_issues_count": 39,
       "commits": [
@@ -584,13 +584,21 @@
       "role": "community index",
       "branch": "main",
       "head": {
-        "sha": "2560ad7644aad2330983dba69591f942cdaf08b8",
-        "url": "https://github.com/joeynyc/awesome-microduck/commit/2560ad7644aad2330983dba69591f942cdaf08b8"
+        "sha": "bd02468897c9017160d752a74212c53bd28d348c",
+        "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
       },
       "updated_at": "2026-12-21T12:32:05Z",
-      "pushed_at": "2026-12-22T13:14:45Z",
+      "pushed_at": "2026-12-22T14:31:38Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "bd02468897c9017160d752a74212c53bd28d348c",
+          "sha": "bd02468897c9017160d752a74212c53bd28d348c",
+          "message": "Record hardware results for the HD1910 replica policies and fix a moved link (#62)",
+          "author": "joeynyc",
+          "date": "2026-12-22T14:31:36Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
+        },
         {
           "id": "2560ad7644aad2330983dba69591f942cdaf08b8",
           "sha": "2560ad7644aad2330983dba69591f942cdaf08b8",
@@ -646,18 +654,20 @@
           "author": "bsh12341",
           "date": "2026-11-27T20:34:07Z",
           "url": "https://github.com/joeynyc/awesome-microduck/commit/0065d6f9780f5314d53be5039f37bee5e294885a"
-        },
-        {
-          "id": "4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8",
-          "sha": "4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8",
-          "message": "Add camera-based football, a Mac C++ walk trainer, a JEPA world-model demo and three community entries (#54)",
-          "author": "joeynyc",
-          "date": "2026-11-24T13:37:31Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/4c3cd2f2a913e6a80e8a2e9cde2d33f0e94430c8"
         }
       ],
       "releases": [],
       "pulls": [
+        {
+          "id": "62",
+          "number": 62,
+          "title": "Record hardware results for the HD1910 replica policies and fix a moved link",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-22T14:31:39Z",
+          "merged_at": "2026-12-22T14:31:37Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/62"
+        },
         {
           "id": "61",
           "number": 61,
@@ -697,16 +707,6 @@
           "updated_at": "2026-12-08T21:03:00Z",
           "merged_at": "2026-12-08T21:02:57Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/58"
-        },
-        {
-          "id": "57",
-          "number": 57,
-          "title": "Add Pollen's person detector, a D2 port, a photo build tutorial and four community entries; rename quackd to Roboglot",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-04T12:58:59Z",
-          "merged_at": "2026-12-04T12:58:56Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/57"
         }
       ],
       "issues": []
@@ -719,9 +719,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-22T07:49:00Z",
+      "updated_at": "2026-12-22T15:13:43Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 53,
+      "open_issues_count": 55,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -816,6 +816,26 @@
       ],
       "pulls": [
         {
+          "id": "1413",
+          "number": 1413,
+          "title": "Keep HfRandomUniformTerrainCfg heights within noise_range",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-22T19:22:31Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1413"
+        },
+        {
+          "id": "1412",
+          "number": 1412,
+          "title": "perf: use index_fill_ for indexed scalar reset writes",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-22T14:55:50Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1412"
+        },
+        {
           "id": "1384",
           "number": 1384,
           "title": "fix(rl): stabilize spatial softmax at low temperatures",
@@ -844,26 +864,6 @@
           "updated_at": "2026-12-22T13:30:52Z",
           "merged_at": "2026-12-22T01:40:59Z",
           "url": "https://github.com/mujocolab/mjlab/pull/1393"
-        },
-        {
-          "id": "1392",
-          "number": 1392,
-          "title": "Fall back to CPU in train when no CUDA GPU is found",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-22T13:30:17Z",
-          "merged_at": "2026-12-22T00:33:21Z",
-          "url": "https://github.com/mujocolab/mjlab/pull/1392"
-        },
-        {
-          "id": "1396",
-          "number": 1396,
-          "title": "Add OptiX render backend support",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-22T03:21:03Z",
-          "merged_at": "2026-12-22T03:21:02Z",
-          "url": "https://github.com/mujocolab/mjlab/pull/1396"
         }
       ],
       "issues": []
@@ -878,7 +878,7 @@
       },
       "updated_at": "2026-12-22T14:05:17Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 35,
+      "open_issues_count": 36,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -973,6 +973,16 @@
       ],
       "pulls": [
         {
+          "id": "322",
+          "number": 322,
+          "title": "Fix PPO update crash when a CNN model is paired with a recurrent model",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-22T23:12:01Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/322"
+        },
+        {
           "id": "320",
           "number": 320,
           "title": "Preserve nested TensorDict observations in recurrent rollouts",
@@ -1011,16 +1021,6 @@
           "updated_at": "2026-12-17T03:03:51Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/284"
-        },
-        {
-          "id": "287",
-          "number": 287,
-          "title": "Preserve double-precision rollout targets and policy likelihoods",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-17T03:03:46Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/287"
         }
       ],
       "issues": []
