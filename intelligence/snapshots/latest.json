@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:34:17Z",
+  "generated_at": "2026-12-22T00:41:46Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "8cad04371087cba5f31a06b9a2b2c4806d8f0981",
-        "url": "https://github.com/superobk/microduck-startup/commit/8cad04371087cba5f31a06b9a2b2c4806d8f0981"
+        "sha": "ed37305733ef509f752ffd8e110f967168ee64f2",
+        "url": "https://github.com/superobk/microduck-startup/commit/ed37305733ef509f752ffd8e110f967168ee64f2"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-21T05:47:38Z",
+      "pushed_at": "2026-12-21T15:34:36Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "ed37305733ef509f752ffd8e110f967168ee64f2",
+          "sha": "ed37305733ef509f752ffd8e110f967168ee64f2",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-21T15:34:35Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/ed37305733ef509f752ffd8e110f967168ee64f2"
+        },
         {
           "id": "8cad04371087cba5f31a06b9a2b2c4806d8f0981",
           "sha": "8cad04371087cba5f31a06b9a2b2c4806d8f0981",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-19T05:20:46Z",
           "url": "https://github.com/superobk/microduck-startup/commit/00feedc34405e6582ed4eda15ab51443b8837bfb"
-        },
-        {
-          "id": "7412388b4e472b31b36f389d5dad720dd38086a5",
-          "sha": "7412388b4e472b31b36f389d5dad720dd38086a5",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-18T22:04:37Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/7412388b4e472b31b36f389d5dad720dd38086a5"
         }
       ],
       "releases": [],
@@ -91,9 +91,9 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-21T14:42:17Z",
-      "pushed_at": "2026-12-21T13:51:05Z",
-      "open_issues_count": 124,
+      "updated_at": "2026-12-21T16:14:21Z",
+      "pushed_at": "2026-12-21T15:46:21Z",
+      "open_issues_count": 120,
       "commits": [
         {
           "id": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
@@ -188,74 +188,57 @@
       ],
       "pulls": [
         {
+          "id": "370",
+          "number": 370,
+          "title": "fix(robotd): complete twist stops with a zero command",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-21T18:07:56Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/370"
+        },
+        {
+          "id": "538",
+          "number": 538,
+          "title": "duck-sim: preserve scene paths when launching the body",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-21T15:43:48Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/538"
+        },
+        {
+          "id": "537",
+          "number": 537,
+          "title": "spaces: preserve control replies across HTTP chunks",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-21T15:43:48Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/537"
+        },
+        {
+          "id": "536",
+          "number": 536,
+          "title": "duck-sim: match shutdown paths literally",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-21T15:43:47Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/536"
+        },
+        {
           "id": "749",
           "number": 749,
           "title": "[autod v2] Hand detector arrives with the install, like the others",
-          "state": "open",
+          "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-21T13:55:07Z",
-          "merged_at": null,
+          "updated_at": "2026-12-21T15:39:58Z",
+          "merged_at": "2026-12-21T15:39:55Z",
           "url": "https://github.com/pollen-robotics/microduck/pull/749"
-        },
-        {
-          "id": "684",
-          "number": 684,
-          "title": "docs: FAQ entry for ssh \"connection refused\" over Wi-Fi",
-          "state": "closed",
-          "draft": true,
-          "updated_at": "2026-12-21T13:20:45Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/684"
-        },
-        {
-          "id": "748",
-          "number": 748,
-          "title": "Prepare release 0.25.1",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T11:54:38Z",
-          "merged_at": "2026-12-21T11:46:59Z",
-          "url": "https://github.com/pollen-robotics/microduck/pull/748"
-        },
-        {
-          "id": "747",
-          "number": 747,
-          "title": "Prepare release 0.26.0",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T11:54:18Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/747"
-        },
-        {
-          "id": "746",
-          "number": 746,
-          "title": "Policies: pin set v12, the official set without the roulade",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T11:45:18Z",
-          "merged_at": "2026-12-21T11:45:16Z",
-          "url": "https://github.com/pollen-robotics/microduck/pull/746"
         }
       ],
-      "issues": [
-        {
-          "id": "597",
-          "number": 597,
-          "title": "duck-sim: with the pinned set (v9/v10, v7's velstand) the default `drive` doesn't walk and in-place turns barely turn; simulation.md §11 numbers are v8's",
-          "state": "closed",
-          "updated_at": "2026-12-21T13:13:02Z",
-          "url": "https://github.com/pollen-robotics/microduck/issues/597"
-        },
-        {
-          "id": "642",
-          "number": 642,
-          "title": "follow (duck or human) seems pretty hesitant, jumping command ?",
-          "state": "closed",
-          "updated_at": "2026-12-21T13:12:03Z",
-          "url": "https://github.com/pollen-robotics/microduck/issues/642"
-        }
-      ]
+      "issues": []
     },
     {
       "repo": "pollen-robotics/microduck_rl",
@@ -267,7 +250,7 @@
       },
       "updated_at": "2026-12-21T07:10:44Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 68,
+      "open_issues_count": 66,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -337,6 +320,26 @@
       "releases": [],
       "pulls": [
         {
+          "id": "90",
+          "number": 90,
+          "title": "docs: add training and simulation troubleshooting",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-21T15:44:09Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/90"
+        },
+        {
+          "id": "82",
+          "number": 82,
+          "title": "Fix shared rough-terrain configs and walking curriculum",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-21T15:44:08Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/82"
+        },
+        {
           "id": "12",
           "number": 12,
           "title": "Add AMD GPU (ROCm/HIP) training support",
@@ -365,26 +368,6 @@
           "updated_at": "2026-12-18T05:55:30Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/106"
-        },
-        {
-          "id": "105",
-          "number": 105,
-          "title": "deps: bump wandb 0.24.0 → 0.24.2 (0.24.0 is yanked)",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-18T05:18:11Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/105"
-        },
-        {
-          "id": "17",
-          "number": 17,
-          "title": "joystick added to operate in infer_policy.py, README.md L#46 explains…",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-12T14:54:49Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/17"
         }
       ],
       "issues": [
@@ -395,14 +378,6 @@
           "state": "open",
           "updated_at": "2026-12-20T11:22:51Z",
           "url": "https://github.com/pollen-robotics/microduck_rl/issues/108"
-        },
-        {
-          "id": "107",
-          "number": 107,
-          "title": "Proposal: optional `--thermal` for `duck-body`, servo temperatures from a per-servo heat model",
-          "state": "open",
-          "updated_at": "2026-12-19T05:23:10Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/issues/107"
         }
       ]
     },
@@ -741,76 +716,76 @@
       "role": "MuJoCo Warp RL framework",
       "branch": "main",
       "head": {
-        "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
-        "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
+        "sha": "ae75db6370598b3ad5aa289bf290ca93e53c4d4f",
+        "url": "https://github.com/mujocolab/mjlab/commit/ae75db6370598b3ad5aa289bf290ca93e53c4d4f"
       },
       "updated_at": "2026-12-21T13:10:41Z",
-      "pushed_at": "2026-12-06T22:58:04Z",
-      "open_issues_count": 89,
+      "pushed_at": "2026-12-22T00:41:02Z",
+      "open_issues_count": 72,
       "commits": [
         {
-          "id": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
-          "sha": "447b0edb93844cc6ea25ff1a0aab8dd8ee173730",
-          "message": "Update Cloud Training README doc link (#1389)",
-          "author": "nathan-t4",
-          "date": "2026-12-06T22:56:35Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/447b0edb93844cc6ea25ff1a0aab8dd8ee173730"
-        },
-        {
-          "id": "a982b2105607524dd5f3567e12ae6cbc325113de",
-          "sha": "a982b2105607524dd5f3567e12ae6cbc325113de",
-          "message": "Download demo assets from a GitHub release instead of GCS. (#1380)",
-          "author": "kevinzakka",
-          "date": "2026-11-28T00:07:06Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/a982b2105607524dd5f3567e12ae6cbc325113de"
-        },
-        {
-          "id": "d872bfd2b048da657345c07669172fa284b38abf",
-          "sha": "d872bfd2b048da657345c07669172fa284b38abf",
-          "message": "Add SimulationCfg.nccdmax (#1374)",
-          "author": "bd-pmorais",
-          "date": "2026-11-25T04:09:35Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/d872bfd2b048da657345c07669172fa284b38abf"
-        },
-        {
-          "id": "1f48001802bd89257537c2dc16979d41b9686e86",
-          "sha": "1f48001802bd89257537c2dc16979d41b9686e86",
-          "message": "Preserve camera projection batch dimensions (#1372)",
+          "id": "ae75db6370598b3ad5aa289bf290ca93e53c4d4f",
+          "sha": "ae75db6370598b3ad5aa289bf290ca93e53c4d4f",
+          "message": "fix(rl): don't bootstrap terminated episodes at the time limit (#1385)",
           "author": "Ramcharan49",
-          "date": "2026-11-22T18:43:23Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/1f48001802bd89257537c2dc16979d41b9686e86"
+          "date": "2026-12-22T00:41:02Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/ae75db6370598b3ad5aa289bf290ca93e53c4d4f"
         },
         {
-          "id": "55182f0903b8359033fca90560aab871c417465d",
-          "sha": "55182f0903b8359033fca90560aab871c417465d",
-          "message": "Score tracking body velocities relative to the anchor heading. (#1274)",
-          "author": "qiayuanl",
-          "date": "2026-11-20T05:39:33Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/55182f0903b8359033fca90560aab871c417465d"
+          "id": "4a7b2759ab2432d8345a96e7f7b5ebd1a9a3ff6a",
+          "sha": "4a7b2759ab2432d8345a96e7f7b5ebd1a9a3ff6a",
+          "message": "Stop partial resets from adding tracking error to other envs' metrics (#1310)",
+          "author": "Chr0mium24",
+          "date": "2026-12-22T00:38:56Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/4a7b2759ab2432d8345a96e7f7b5ebd1a9a3ff6a"
         },
         {
-          "id": "5e3b2e6cf1f00b37515a6658d1972e47e6059da0",
-          "sha": "5e3b2e6cf1f00b37515a6658d1972e47e6059da0",
-          "message": "Add G1 ankle coupled limits via fixed tendons (#1367)",
-          "author": "qiayuanl",
-          "date": "2026-11-17T23:59:34Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/5e3b2e6cf1f00b37515a6658d1972e47e6059da0"
+          "id": "2c0e877acbfa76f9f689bf9e522352c4a067eab1",
+          "sha": "2c0e877acbfa76f9f689bf9e522352c4a067eab1",
+          "message": "Reject tactile rays that run parallel to a hull face outside the hull (#1375)",
+          "author": "mmporong",
+          "date": "2026-12-22T00:37:38Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/2c0e877acbfa76f9f689bf9e522352c4a067eab1"
         },
         {
-          "id": "6ab9846ea068714678fd0e9f791f898c6b697b20",
-          "sha": "6ab9846ea068714678fd0e9f791f898c6b697b20",
-          "message": "Read joint limits from the model so they follow DR. (#1365)",
+          "id": "c2777a147fed84c48c07eb22e01e7990ea9b61c8",
+          "sha": "c2777a147fed84c48c07eb22e01e7990ea9b61c8",
+          "message": "Add an option to capture true terminal observations under auto-reset. (#1030)",
           "author": "kevinzakka",
-          "date": "2026-11-14T19:29:51Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/6ab9846ea068714678fd0e9f791f898c6b697b20"
+          "date": "2026-12-22T00:35:38Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/c2777a147fed84c48c07eb22e01e7990ea9b61c8"
         },
         {
-          "id": "f548b666eb49cf726afae8c5e0daf68af89291c9",
-          "sha": "f548b666eb49cf726afae8c5e0daf68af89291c9",
-          "message": "Reset recurrent policies on truncation when the viewer drives a raw env. (#1359)",
+          "id": "363515db91081bd9a02234591dee7f0ef4eda90f",
+          "sha": "363515db91081bd9a02234591dee7f0ef4eda90f",
+          "message": "Merge pull request #1407 from mujocolab/yunyv-fixes",
           "author": "kevinzakka",
-          "date": "2026-11-14T18:45:37Z",
-          "url": "https://github.com/mujocolab/mjlab/commit/f548b666eb49cf726afae8c5e0daf68af89291c9"
+          "date": "2026-12-22T00:35:34Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/363515db91081bd9a02234591dee7f0ef4eda90f"
+        },
+        {
+          "id": "dce39051f1cd5a373f26025b7c80bcb39b7022de",
+          "sha": "dce39051f1cd5a373f26025b7c80bcb39b7022de",
+          "message": "Fall back to CPU in train when no CUDA GPU is found (#1392)",
+          "author": "EaindrayMFU26",
+          "date": "2026-12-22T00:33:20Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/dce39051f1cd5a373f26025b7c80bcb39b7022de"
+        },
+        {
+          "id": "35a1dde7837b68ee65a3a114962439fbe20c877a",
+          "sha": "35a1dde7837b68ee65a3a114962439fbe20c877a",
+          "message": "Read position components without constructing full poses (#1289)",
+          "author": "cyanseek",
+          "date": "2026-12-22T00:33:09Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/35a1dde7837b68ee65a3a114962439fbe20c877a"
+        },
+        {
+          "id": "4db4ac19f5f3bc44edd7b650c7aab16a924692dd",
+          "sha": "4db4ac19f5f3bc44edd7b650c7aab16a924692dd",
+          "message": "Tidy imports after merging.",
+          "author": "kevinzakka",
+          "date": "2026-12-22T00:28:48Z",
+          "url": "https://github.com/mujocolab/mjlab/commit/4db4ac19f5f3bc44edd7b650c7aab16a924692dd"
         }
       ],
       "releases": [
@@ -841,54 +816,54 @@
       ],
       "pulls": [
         {
-          "id": "1401",
-          "number": 1401,
-          "title": "Seed position targets from joint state writes instead of a cleared mask",
+          "id": "1385",
+          "number": 1385,
+          "title": "Fix RSL-RL bootstrapping at simultaneous termination and timeout",
           "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-21T15:12:59Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1401"
+          "updated_at": "2026-12-22T00:41:03Z",
+          "merged_at": "2026-12-22T00:41:03Z",
+          "url": "https://github.com/mujocolab/mjlab/pull/1385"
         },
         {
-          "id": "1405",
-          "number": 1405,
-          "title": "Report zero for last and max metrics when resetting before the first step",
+          "id": "1310",
+          "number": 1310,
+          "title": "Stop partial resets from adding tracking error to other envs' metrics",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-22T00:38:57Z",
+          "merged_at": "2026-12-22T00:38:57Z",
+          "url": "https://github.com/mujocolab/mjlab/pull/1310"
+        },
+        {
+          "id": "1375",
+          "number": 1375,
+          "title": "Reject tactile rays that run parallel to a hull face outside the hull",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-22T00:37:39Z",
+          "merged_at": "2026-12-22T00:37:39Z",
+          "url": "https://github.com/mujocolab/mjlab/pull/1375"
+        },
+        {
+          "id": "1382",
+          "number": 1382,
+          "title": "Preserve endpoints and small rotations in pose interpolation",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-20T21:35:14Z",
+          "updated_at": "2026-12-22T00:36:43Z",
           "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1405"
+          "url": "https://github.com/mujocolab/mjlab/pull/1382"
         },
         {
-          "id": "1387",
-          "number": 1387,
-          "title": "Upgrade MuJoCo and MuJoCo Warp to 4.1.0",
+          "id": "1381",
+          "number": 1381,
+          "title": "Support tuple environment IDs in observation buffers",
           "state": "open",
           "draft": false,
-          "updated_at": "2026-12-17T03:17:43Z",
+          "updated_at": "2026-12-22T00:36:43Z",
           "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1387"
-        },
-        {
-          "id": "1404",
-          "number": 1404,
-          "title": "Add a push command to share policies on the Hugging Face Hub",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-16T09:40:28Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1404"
-        },
-        {
-          "id": "1402",
-          "number": 1402,
-          "title": "Load checkpoints from the Hugging Face Hub",
-          "state": "open",
-          "draft": true,
-          "updated_at": "2026-12-16T09:37:27Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1402"
+          "url": "https://github.com/mujocolab/mjlab/pull/1381"
         }
       ],
       "issues": []
@@ -901,9 +876,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-21T13:21:08Z",
+      "updated_at": "2026-12-21T21:57:36Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 34,
+      "open_issues_count": 35,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -998,6 +973,16 @@
       ],
       "pulls": [
         {
+          "id": "321",
+          "number": 321,
+          "title": "Merge main into extras for CUDA graph PPO",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-21T22:47:40Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/321"
+        },
+        {
           "id": "320",
           "number": 320,
           "title": "Preserve nested TensorDict observations in recurrent rollouts",
@@ -1036,16 +1021,6 @@
           "updated_at": "2026-12-17T03:03:46Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/287"
-        },
-        {
-          "id": "267",
-          "number": 267,
-          "title": "Aggregate episode metrics without mutating environment extras",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-16T14:25:34Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/267"
         }
       ],
       "issues": []
