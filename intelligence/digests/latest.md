@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-22T00:41:46Z`
+Generated: `2026-12-22T14:10:52Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,49 +8,51 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `ed37305733ef` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/ed37305733ef509f752ffd8e110f967168ee64f2)
+- Commit `b3032e782f2b` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/b3032e782f2badaae3e4e0e54f88433fb14a279d)
 
 ### pollen-robotics/microduck
 
-- PR #370 [fix(robotd): complete twist stops with a zero command](https://github.com/pollen-robotics/microduck/pull/370) — open
-- PR #538 [duck-sim: preserve scene paths when launching the body](https://github.com/pollen-robotics/microduck/pull/538) — closed
-- PR #537 [spaces: preserve control replies across HTTP chunks](https://github.com/pollen-robotics/microduck/pull/537) — closed
-- PR #536 [duck-sim: match shutdown paths literally](https://github.com/pollen-robotics/microduck/pull/536) — closed
+- PR #386 [robotctl: quack opens the beak for the length of a chirp](https://github.com/pollen-robotics/microduck/pull/386) — open
+- PR #750 [odometry: refresh pending contact coordinates before handoff](https://github.com/pollen-robotics/microduck/pull/750) — open
 
-### pollen-robotics/microduck_rl
+### fanhao375/microduck-replica
 
-- PR #90 [docs: add training and simulation troubleshooting](https://github.com/pollen-robotics/microduck_rl/pull/90) — closed
-- PR #82 [Fix shared rough-terrain configs and walking curriculum](https://github.com/pollen-robotics/microduck_rl/pull/82) — closed
+- Commit `e78ec7e2fd27` [docs: track object detector training, odometry handoff and Training Studio preview PR](https://github.com/fanhao375/microduck-replica/commit/e78ec7e2fd2703fa967ed875037d4be9f4e859fa)
+- Commit `233d1fd5f679` [docs: shorten the Cubie A7Z note in the Chinese README](https://github.com/fanhao375/microduck-replica/commit/233d1fd5f6794e428e8601af5558da55173a4d37)
+- Commit `c3f3c2fad81c` [docs: track OS 1.5.1 source pins and hand detector delivery in autod-v2](https://github.com/fanhao375/microduck-replica/commit/c3f3c2fad81c2b868904d214fd02ffbce43e3c89)
+- PR #94 [修复training-studio页面无法显示鸭子3d演示的问题](https://github.com/fanhao375/microduck-replica/pull/94) — open
+
+### joeynyc/awesome-microduck
+
+- Commit `2560ad7644aa` [Update shipping status and add Pollen's app and detectors, NVIDIA's Jetson setup and community entries (#61)](https://github.com/joeynyc/awesome-microduck/commit/2560ad7644aad2330983dba69591f942cdaf08b8)
+- PR #61 [Update shipping status and add Pollen's app and detectors, NVIDIA's Jetson setup and community entries](https://github.com/joeynyc/awesome-microduck/pull/61) — closed
 
 ### mujocolab/mjlab
 
-- Commit `ae75db637059` [fix(rl): don't bootstrap terminated episodes at the time limit (#1385)](https://github.com/mujocolab/mjlab/commit/ae75db6370598b3ad5aa289bf290ca93e53c4d4f)
-- Commit `4a7b2759ab24` [Stop partial resets from adding tracking error to other envs' metrics (#1310)](https://github.com/mujocolab/mjlab/commit/4a7b2759ab2432d8345a96e7f7b5ebd1a9a3ff6a)
-- Commit `2c0e877acbfa` [Reject tactile rays that run parallel to a hull face outside the hull (#1375)](https://github.com/mujocolab/mjlab/commit/2c0e877acbfa76f9f689bf9e522352c4a067eab1)
-- Commit `c2777a147fed` [Add an option to capture true terminal observations under auto-reset. (#1030)](https://github.com/mujocolab/mjlab/commit/c2777a147fed84c48c07eb22e01e7990ea9b61c8)
-- Commit `363515db9108` [Merge pull request #1407 from mujocolab/yunyv-fixes](https://github.com/mujocolab/mjlab/commit/363515db91081bd9a02234591dee7f0ef4eda90f)
-- Commit `dce39051f1cd` [Fall back to CPU in train when no CUDA GPU is found (#1392)](https://github.com/mujocolab/mjlab/commit/dce39051f1cd5a373f26025b7c80bcb39b7022de)
-- Commit `35a1dde7837b` [Read position components without constructing full poses (#1289)](https://github.com/mujocolab/mjlab/commit/35a1dde7837b68ee65a3a114962439fbe20c877a)
-- Commit `4db4ac19f5f3` [Tidy imports after merging.](https://github.com/mujocolab/mjlab/commit/4db4ac19f5f3bc44edd7b650c7aab16a924692dd)
-- PR #1385 [Fix RSL-RL bootstrapping at simultaneous termination and timeout](https://github.com/mujocolab/mjlab/pull/1385) — closed
-- PR #1310 [Stop partial resets from adding tracking error to other envs' metrics](https://github.com/mujocolab/mjlab/pull/1310) — closed
-- PR #1375 [Reject tactile rays that run parallel to a hull face outside the hull](https://github.com/mujocolab/mjlab/pull/1375) — closed
-- PR #1382 [Preserve endpoints and small rotations in pose interpolation](https://github.com/mujocolab/mjlab/pull/1382) — open
-- PR #1381 [Support tuple environment IDs in observation buffers](https://github.com/mujocolab/mjlab/pull/1381) — open
-
-### leggedrobotics/rsl_rl
-
-- PR #321 [Merge main into extras for CUDA graph PPO](https://github.com/leggedrobotics/rsl_rl/pull/321) — open
+- Release [mjlab v1.6.2](https://github.com/mujocolab/mjlab/releases/tag/v1.6.2)
+- Commit `ee7df0329cac` [Add OptiX render backend support (#1396)](https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9)
+- Commit `bd29f950ea6d` [Raise an error for entities with ball joints. (#1410)](https://github.com/mujocolab/mjlab/commit/bd29f950ea6d825dba874e768429c2938884d1ff)
+- Commit `7b06fb2bf46b` [Give each task variant its own experiment directory (#1393)](https://github.com/mujocolab/mjlab/commit/7b06fb2bf46b0cb3ceb4f4b229ca526d07862d58)
+- Commit `7cc1cfeb1e24` [Randomize the selected actuators in pd_gains and effort_limits. (#1409)](https://github.com/mujocolab/mjlab/commit/7cc1cfeb1e242c0d6320b12e5495049fcc041217)
+- Commit `2bb1ca5bfb04` [Tidy up recently merged changes (#1408)](https://github.com/mujocolab/mjlab/commit/2bb1ca5bfb04d7269a130bad2a2a39cab3f3198c)
+- Commit `04a865e5a0f6` [Build convex hulls for every variant's collision meshes (#1400)](https://github.com/mujocolab/mjlab/commit/04a865e5a0f63dbd50c13d6891d0a4a88f6eaa7f)
+- Commit `834b4b0056ae` [Preserve endpoints and small rotations in pose interpolation (#1382)](https://github.com/mujocolab/mjlab/commit/834b4b0056aeda53a44c809d7ba4ea6bb39c8f93)
+- Commit `e7a54c0aacae` [Keep torch.compile max-autotune working after configure_torch_backends. (#1285)](https://github.com/mujocolab/mjlab/commit/e7a54c0aacaef7e7248b19d6b5f3f9fa7e5e0bd6)
+- PR #1384 [fix(rl): stabilize spatial softmax at low temperatures](https://github.com/mujocolab/mjlab/pull/1384) — open
+- PR #1411 [feat(tasks): support factory callables and custom kwargs in register_mjlab_task](https://github.com/mujocolab/mjlab/pull/1411) — open
+- PR #1393 [Give each task variant its own experiment directory](https://github.com/mujocolab/mjlab/pull/1393) — closed
+- PR #1392 [Fall back to CPU in train when no CUDA GPU is found](https://github.com/mujocolab/mjlab/pull/1392) — closed
+- PR #1396 [Add OptiX render backend support](https://github.com/mujocolab/mjlab/pull/1396) — closed
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [ed37305733ef](https://github.com/superobk/microduck-startup/commit/ed37305733ef509f752ffd8e110f967168ee64f2); pushed `2026-12-21T15:34:36Z`
+- **superobk/microduck-startup** `main` → [b3032e782f2b](https://github.com/superobk/microduck-startup/commit/b3032e782f2badaae3e4e0e54f88433fb14a279d); pushed `2026-12-22T00:42:00Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-21T15:46:21Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
-- **fanhao375/microduck-replica** `master` → [213d7f85cb68](https://github.com/fanhao375/microduck-replica/commit/213d7f85cb684be29f87376edb730fcd2e6c8d38); pushed `2026-12-21T12:15:08Z`
-- **joeynyc/awesome-microduck** `main` → [a312120082f1](https://github.com/joeynyc/awesome-microduck/commit/a312120082f1baa84b06b6cc286609f4affc9498); pushed `2026-12-12T20:51:32Z`
-- **mujocolab/mjlab** `main` → [ae75db637059](https://github.com/mujocolab/mjlab/commit/ae75db6370598b3ad5aa289bf290ca93e53c4d4f); pushed `2026-12-22T00:41:02Z`
+- **fanhao375/microduck-replica** `master` → [e78ec7e2fd27](https://github.com/fanhao375/microduck-replica/commit/e78ec7e2fd2703fa967ed875037d4be9f4e859fa); pushed `2026-12-22T12:03:35Z`
+- **joeynyc/awesome-microduck** `main` → [2560ad7644aa](https://github.com/joeynyc/awesome-microduck/commit/2560ad7644aad2330983dba69591f942cdaf08b8); pushed `2026-12-22T13:14:45Z`
+- **mujocolab/mjlab** `main` → [ee7df0329cac](https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9); pushed `2026-12-22T03:22:53Z`
 - **leggedrobotics/rsl_rl** `main` → [026172b08124](https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff); pushed `2026-12-14T16:42:24Z`
 
 ## Social feeds
