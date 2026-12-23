@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:07:39Z",
+  "generated_at": "2026-12-23T13:55:22Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "c42c84748af9f27e145839b5b819e32191b51784",
-        "url": "https://github.com/superobk/microduck-startup/commit/c42c84748af9f27e145839b5b819e32191b51784"
+        "sha": "7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e",
+        "url": "https://github.com/superobk/microduck-startup/commit/7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-22T23:12:31Z",
+      "pushed_at": "2026-12-23T06:07:53Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e",
+          "sha": "7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T06:07:52Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e"
+        },
         {
           "id": "c42c84748af9f27e145839b5b819e32191b51784",
           "sha": "c42c84748af9f27e145839b5b819e32191b51784",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-20T12:27:09Z",
           "url": "https://github.com/superobk/microduck-startup/commit/765025765f02719f70ab288dcb620e4112521920"
-        },
-        {
-          "id": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
-          "sha": "4c7432cd2d170bb267b7a12016e3a18fd14e405b",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-20T05:10:24Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/4c7432cd2d170bb267b7a12016e3a18fd14e405b"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-23T05:25:28Z",
+      "updated_at": "2026-12-23T13:49:56Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 121,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-23T05:26:52Z",
+      "updated_at": "2026-12-23T08:25:52Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 66,
       "commits": [
@@ -427,13 +427,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "17dd986e25aca9e24abe21cdc83204a5c5e7baf9",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/17dd986e25aca9e24abe21cdc83204a5c5e7baf9"
+        "sha": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/48d4c2904daaf864bab2c57306fb47818f19b6c1"
       },
-      "updated_at": "2026-12-22T17:07:39Z",
-      "pushed_at": "2026-12-23T03:13:29Z",
-      "open_issues_count": 39,
+      "updated_at": "2026-12-23T13:50:29Z",
+      "pushed_at": "2026-12-23T12:11:45Z",
+      "open_issues_count": 41,
       "commits": [
+        {
+          "id": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
+          "sha": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
+          "message": "docs: track pending wiring guide illustrations and HUB port labels (#95)",
+          "author": "fanhao375",
+          "date": "2026-12-23T12:11:40Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/48d4c2904daaf864bab2c57306fb47818f19b6c1"
+        },
         {
           "id": "17dd986e25aca9e24abe21cdc83204a5c5e7baf9",
           "sha": "17dd986e25aca9e24abe21cdc83204a5c5e7baf9",
@@ -489,14 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-21T12:14:54Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/213d7f85cb684be29f87376edb730fcd2e6c8d38"
-        },
-        {
-          "id": "e9e7a2ce0286fc99e5e2498151585618be934add",
-          "sha": "e9e7a2ce0286fc99e5e2498151585618be934add",
-          "message": "docs: distinguish detection overlay fixes from WQ9201S streaming changes",
-          "author": "fanhao375",
-          "date": "2026-12-21T10:56:26Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e9e7a2ce0286fc99e5e2498151585618be934add"
         }
       ],
       "releases": [
@@ -526,6 +526,16 @@
         }
       ],
       "pulls": [
+        {
+          "id": "95",
+          "number": 95,
+          "title": "docs: 补充 3D 接线教程的实物标注与装配示意图",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-23T06:22:59Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/95"
+        },
         {
           "id": "94",
           "number": 94,
@@ -565,19 +575,26 @@
           "updated_at": "2026-12-20T14:41:04Z",
           "merged_at": "2026-12-20T14:41:04Z",
           "url": "https://github.com/fanhao375/microduck-replica/pull/90"
-        },
-        {
-          "id": "85",
-          "number": 85,
-          "title": "fix(image): update Radxa ZERO 3W SDIO driver for Wi-Fi reconnection after power loss",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-20T14:41:04Z",
-          "merged_at": "2026-12-20T14:41:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/85"
         }
       ],
-      "issues": []
+      "issues": [
+        {
+          "id": "96",
+          "number": 96,
+          "title": "【鸭友项目分享】RDK X5 Duck｜飞特版机器鸭机载部署与 24 章复刻手册",
+          "state": "open",
+          "updated_at": "2026-12-23T13:21:57Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/96"
+        },
+        {
+          "id": "49",
+          "number": 49,
+          "title": "拼团咨询：HAT 板 + imu_to_dxl 板（越南） / Group buy inquiry: HAT + IMU board (Vietnam)",
+          "state": "open",
+          "updated_at": "2026-12-23T06:58:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/49"
+        }
+      ]
     },
     {
       "repo": "joeynyc/awesome-microduck",
@@ -719,9 +736,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-23T05:43:17Z",
+      "updated_at": "2026-12-23T11:30:46Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 55,
+      "open_issues_count": 56,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -816,6 +833,16 @@
       ],
       "pulls": [
         {
+          "id": "1414",
+          "number": 1414,
+          "title": "Keep random spread boxes off the spawn platform",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-23T10:39:47Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1414"
+        },
+        {
           "id": "1413",
           "number": 1413,
           "title": "Keep HfRandomUniformTerrainCfg heights within noise_range",
@@ -854,16 +881,6 @@
           "updated_at": "2026-12-22T13:32:45Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1411"
-        },
-        {
-          "id": "1393",
-          "number": 1393,
-          "title": "Give each task variant its own experiment directory",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-22T13:30:52Z",
-          "merged_at": "2026-12-22T01:40:59Z",
-          "url": "https://github.com/mujocolab/mjlab/pull/1393"
         }
       ],
       "issues": []
@@ -878,7 +895,7 @@
       },
       "updated_at": "2026-12-22T14:05:17Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 36,
+      "open_issues_count": 37,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -973,6 +990,16 @@
       ],
       "pulls": [
         {
+          "id": "323",
+          "number": 323,
+          "title": "Export ONNX policies as a single file",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-23T10:30:18Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/323"
+        },
+        {
           "id": "322",
           "number": 322,
           "title": "Fix PPO update crash when a CNN model is paired with a recurrent model",
@@ -1011,16 +1038,6 @@
           "updated_at": "2026-12-17T03:10:44Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/285"
-        },
-        {
-          "id": "284",
-          "number": 284,
-          "title": "Bootstrap PPO timeouts from available final observations",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-17T03:03:51Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/284"
         }
       ],
       "issues": []
