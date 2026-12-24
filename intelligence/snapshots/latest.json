@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:03:42Z",
+  "generated_at": "2026-12-24T06:14:16Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "b7250872f182af4b4aefcab16cc7653d35486fc3",
-        "url": "https://github.com/superobk/microduck-startup/commit/b7250872f182af4b4aefcab16cc7653d35486fc3"
+        "sha": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
+        "url": "https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-23T13:55:39Z",
+      "pushed_at": "2026-12-23T23:04:01Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
+          "sha": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-23T23:04:00Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6"
+        },
         {
           "id": "b7250872f182af4b4aefcab16cc7653d35486fc3",
           "sha": "b7250872f182af4b4aefcab16cc7653d35486fc3",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-21T05:47:37Z",
           "url": "https://github.com/superobk/microduck-startup/commit/8cad04371087cba5f31a06b9a2b2c4806d8f0981"
-        },
-        {
-          "id": "a56c3e48c1037119dd59728bb061b2ddee8b8804",
-          "sha": "a56c3e48c1037119dd59728bb061b2ddee8b8804",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-20T21:40:29Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/a56c3e48c1037119dd59728bb061b2ddee8b8804"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-23T18:56:15Z",
+      "updated_at": "2026-12-24T06:10:36Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-23T14:10:40Z",
+      "updated_at": "2026-12-24T04:19:23Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 66,
       "commits": [
@@ -439,9 +439,9 @@
         "sha": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
         "url": "https://github.com/fanhao375/microduck-replica/commit/48d4c2904daaf864bab2c57306fb47818f19b6c1"
       },
-      "updated_at": "2026-12-23T18:22:44Z",
+      "updated_at": "2026-12-24T05:18:14Z",
       "pushed_at": "2026-12-23T12:11:45Z",
-      "open_issues_count": 41,
+      "open_issues_count": 43,
       "commits": [
         {
           "id": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
@@ -587,6 +587,22 @@
         }
       ],
       "issues": [
+        {
+          "id": "98",
+          "number": 98,
+          "title": "20261224 微信的交流群二维码失效了，麻烦再更新一下",
+          "state": "open",
+          "updated_at": "2026-12-24T05:09:21Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/98"
+        },
+        {
+          "id": "97",
+          "number": 97,
+          "title": "Inquiry about purchasing MicroDuck hardware components from South Korea",
+          "state": "open",
+          "updated_at": "2026-12-24T04:26:22Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/97"
+        },
         {
           "id": "96",
           "number": 96,
@@ -747,7 +763,7 @@
       },
       "updated_at": "2026-12-23T20:20:11Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 59,
+      "open_issues_count": 61,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -842,6 +858,26 @@
       ],
       "pulls": [
         {
+          "id": "1419",
+          "number": 1419,
+          "title": "Hold body impulses and cooldowns for the configured time",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T04:45:25Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1419"
+        },
+        {
+          "id": "1418",
+          "number": 1418,
+          "title": "Place heightfield flat patches where their height was read",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T02:35:52Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1418"
+        },
+        {
           "id": "1416",
           "number": 1416,
           "title": "Split reduce logic out of reset in MetricsManager",
@@ -870,26 +906,6 @@
           "updated_at": "2026-12-22T19:22:31Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1413"
-        },
-        {
-          "id": "1412",
-          "number": 1412,
-          "title": "perf: use index_fill_ for indexed scalar reset writes",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-22T14:55:50Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1412"
-        },
-        {
-          "id": "1384",
-          "number": 1384,
-          "title": "fix(rl): stabilize spatial softmax at low temperatures",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-22T14:08:02Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1384"
         }
       ],
       "issues": []
@@ -904,7 +920,7 @@
       },
       "updated_at": "2026-12-22T14:05:17Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 39,
+      "open_issues_count": 41,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -999,6 +1015,26 @@
       ],
       "pulls": [
         {
+          "id": "326",
+          "number": 326,
+          "title": "Add an optional Gated DeltaNet recurrent policy for partially observable tasks",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T05:38:10Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/326"
+        },
+        {
+          "id": "320",
+          "number": 320,
+          "title": "Preserve nested TensorDict observations in recurrent rollouts",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T01:00:46Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/320"
+        },
+        {
           "id": "324",
           "number": 324,
           "title": "Log the post-update policy std when PPO updates run in a CUDA graph",
@@ -1027,26 +1063,6 @@
           "updated_at": "2026-12-22T23:12:01Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/322"
-        },
-        {
-          "id": "320",
-          "number": 320,
-          "title": "Preserve nested TensorDict observations in recurrent rollouts",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-22T10:02:52Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/320"
-        },
-        {
-          "id": "321",
-          "number": 321,
-          "title": "Merge main into extras for CUDA graph PPO",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-21T22:47:40Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/321"
         }
       ],
       "issues": []

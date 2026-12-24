@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-23T23:03:42Z`
+Generated: `2026-12-24T06:14:16Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,19 +8,20 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `b7250872f182` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/b7250872f182af4b4aefcab16cc7653d35486fc3)
+- Commit `0d281d96321e` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6)
 
 ### mujocolab/mjlab
 
-- PR #1416 [Split reduce logic out of reset in MetricsManager](https://github.com/mujocolab/mjlab/pull/1416) — open
+- PR #1419 [Hold body impulses and cooldowns for the configured time](https://github.com/mujocolab/mjlab/pull/1419) — open
+- PR #1418 [Place heightfield flat patches where their height was read](https://github.com/mujocolab/mjlab/pull/1418) — open
 
 ### leggedrobotics/rsl_rl
 
-- PR #324 [Log the post-update policy std when PPO updates run in a CUDA graph](https://github.com/leggedrobotics/rsl_rl/pull/324) — open
+- PR #326 [Add an optional Gated DeltaNet recurrent policy for partially observable tasks](https://github.com/leggedrobotics/rsl_rl/pull/326) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [b7250872f182](https://github.com/superobk/microduck-startup/commit/b7250872f182af4b4aefcab16cc7653d35486fc3); pushed `2026-12-23T13:55:39Z`
+- **superobk/microduck-startup** `main` → [0d281d96321e](https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6); pushed `2026-12-23T23:04:01Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-21T15:46:21Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
