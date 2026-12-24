@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:14:16Z",
+  "generated_at": "2026-12-24T14:03:15Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
-        "url": "https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6"
+        "sha": "9d2b3ad7992703168600580bbaabaf70cb8dc4df",
+        "url": "https://github.com/superobk/microduck-startup/commit/9d2b3ad7992703168600580bbaabaf70cb8dc4df"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-23T23:04:01Z",
+      "pushed_at": "2026-12-24T06:14:31Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "9d2b3ad7992703168600580bbaabaf70cb8dc4df",
+          "sha": "9d2b3ad7992703168600580bbaabaf70cb8dc4df",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-24T06:14:29Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/9d2b3ad7992703168600580bbaabaf70cb8dc4df"
+        },
         {
           "id": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
           "sha": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-21T15:34:35Z",
           "url": "https://github.com/superobk/microduck-startup/commit/ed37305733ef509f752ffd8e110f967168ee64f2"
-        },
-        {
-          "id": "8cad04371087cba5f31a06b9a2b2c4806d8f0981",
-          "sha": "8cad04371087cba5f31a06b9a2b2c4806d8f0981",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-21T05:47:37Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/8cad04371087cba5f31a06b9a2b2c4806d8f0981"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-24T06:10:36Z",
+      "updated_at": "2026-12-24T13:07:02Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,9 +257,9 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-24T04:19:23Z",
+      "updated_at": "2026-12-24T10:56:45Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 66,
+      "open_issues_count": 68,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -329,6 +329,36 @@
       "releases": [],
       "pulls": [
         {
+          "id": "111",
+          "number": 111,
+          "title": "Reject fixed action vectors in the ONNX publishing smoke test",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T13:53:13Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/111"
+        },
+        {
+          "id": "110",
+          "number": 110,
+          "title": "Reject missing --init-checkpoint values before starting training",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T13:06:40Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/110"
+        },
+        {
+          "id": "109",
+          "number": 109,
+          "title": "Experiment/dof reduction 8 scs0009",
+          "state": "closed",
+          "draft": true,
+          "updated_at": "2026-12-24T12:24:02Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/109"
+        },
+        {
           "id": "90",
           "number": 90,
           "title": "docs: add training and simulation troubleshooting",
@@ -347,48 +377,9 @@
           "updated_at": "2026-12-21T15:44:08Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/82"
-        },
-        {
-          "id": "12",
-          "number": 12,
-          "title": "Add AMD GPU (ROCm/HIP) training support",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-20T12:26:03Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/12"
-        },
-        {
-          "id": "93",
-          "number": 93,
-          "title": "docs: fix references to non-existent scripts and XMLs",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-20T11:32:09Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/93"
-        },
-        {
-          "id": "106",
-          "number": 106,
-          "title": "deps: bump wandb 0.24.0 → 0.24.2 (0.24.0 is yanked)",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-18T05:55:30Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/106"
         }
       ],
-      "issues": [
-        {
-          "id": "108",
-          "number": 108,
-          "title": "Would a fall-rate test across random pushes be useful for Microduck policies?",
-          "state": "open",
-          "updated_at": "2026-12-20T11:22:51Z",
-          "url": "https://github.com/pollen-robotics/microduck_rl/issues/108"
-        }
-      ]
+      "issues": []
     },
     {
       "repo": "IronSpiderMan/MicroDuckModels",
@@ -436,13 +427,29 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/48d4c2904daaf864bab2c57306fb47818f19b6c1"
+        "sha": "210c58ef00ae5c02962df663f4df8264bad040e5",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/210c58ef00ae5c02962df663f4df8264bad040e5"
       },
-      "updated_at": "2026-12-24T05:18:14Z",
-      "pushed_at": "2026-12-23T12:11:45Z",
-      "open_issues_count": 43,
+      "updated_at": "2026-12-24T07:17:35Z",
+      "pushed_at": "2026-12-24T12:12:21Z",
+      "open_issues_count": 44,
       "commits": [
+        {
+          "id": "210c58ef00ae5c02962df663f4df8264bad040e5",
+          "sha": "210c58ef00ae5c02962df663f4df8264bad040e5",
+          "message": "docs: 记录安卓客户端提案 #99 和 IMU 标定验收要点",
+          "author": "fanhao375",
+          "date": "2026-12-24T12:12:15Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/210c58ef00ae5c02962df663f4df8264bad040e5"
+        },
+        {
+          "id": "eab2b44f956584ce4dc8447821469399c25ade68",
+          "sha": "eab2b44f956584ce4dc8447821469399c25ade68",
+          "message": "docs: update WeChat group 20 QR code valid before December 31",
+          "author": "fanhao375",
+          "date": "2026-12-24T06:31:45Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/eab2b44f956584ce4dc8447821469399c25ade68"
+        },
         {
           "id": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
           "sha": "48d4c2904daaf864bab2c57306fb47818f19b6c1",
@@ -490,22 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-22T06:58:59Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/233d1fd5f6794e428e8601af5558da55173a4d37"
-        },
-        {
-          "id": "c3f3c2fad81c2b868904d214fd02ffbce43e3c89",
-          "sha": "c3f3c2fad81c2b868904d214fd02ffbce43e3c89",
-          "message": "docs: track OS 1.5.1 source pins and hand detector delivery in autod-v2",
-          "author": "fanhao375",
-          "date": "2026-12-22T01:52:25Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/c3f3c2fad81c2b868904d214fd02ffbce43e3c89"
-        },
-        {
-          "id": "213d7f85cb684be29f87376edb730fcd2e6c8d38",
-          "sha": "213d7f85cb684be29f87376edb730fcd2e6c8d38",
-          "message": "docs: track daemon 0.25.1 and removal of the default forward roll in policy set v12",
-          "author": "fanhao375",
-          "date": "2026-12-21T12:14:54Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/213d7f85cb684be29f87376edb730fcd2e6c8d38"
         }
       ],
       "releases": [
@@ -535,6 +526,16 @@
         }
       ],
       "pulls": [
+        {
+          "id": "99",
+          "number": 99,
+          "title": "feat(app): 添加 fanduck 安卓 App 源码",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-24T08:49:26Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/99"
+        },
         {
           "id": "95",
           "number": 95,
@@ -574,16 +575,6 @@
           "updated_at": "2026-12-20T14:41:04Z",
           "merged_at": "2026-12-20T14:41:04Z",
           "url": "https://github.com/fanhao375/microduck-replica/pull/92"
-        },
-        {
-          "id": "90",
-          "number": 90,
-          "title": "feat(wii): expand Wii Remote controls and show live stick travel in Studio",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-20T14:41:04Z",
-          "merged_at": "2026-12-20T14:41:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/90"
         }
       ],
       "issues": [
@@ -629,7 +620,7 @@
         "sha": "bd02468897c9017160d752a74212c53bd28d348c",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
       },
-      "updated_at": "2026-12-21T12:32:05Z",
+      "updated_at": "2026-12-24T08:44:33Z",
       "pushed_at": "2026-12-22T14:31:38Z",
       "open_issues_count": 0,
       "commits": [
@@ -761,7 +752,7 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-23T20:20:11Z",
+      "updated_at": "2026-12-24T10:02:18Z",
       "pushed_at": "2026-12-22T03:22:53Z",
       "open_issues_count": 61,
       "commits": [
