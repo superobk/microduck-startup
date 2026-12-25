@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:12:44Z",
+  "generated_at": "2026-12-25T13:56:57Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "18e6b5f033db37a84d6038becd9f06791584c25f",
-        "url": "https://github.com/superobk/microduck-startup/commit/18e6b5f033db37a84d6038becd9f06791584c25f"
+        "sha": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
+        "url": "https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-24T22:59:54Z",
+      "pushed_at": "2026-12-25T06:13:01Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
+          "sha": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-25T06:13:00Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2"
+        },
         {
           "id": "18e6b5f033db37a84d6038becd9f06791584c25f",
           "sha": "18e6b5f033db37a84d6038becd9f06791584c25f",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-22T23:12:30Z",
           "url": "https://github.com/superobk/microduck-startup/commit/c42c84748af9f27e145839b5b819e32191b51784"
-        },
-        {
-          "id": "f3a82b628579928bd0f3d4c61267fcfc6c88bcdf",
-          "sha": "f3a82b628579928bd0f3d4c61267fcfc6c88bcdf",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T14:11:16Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/f3a82b628579928bd0f3d4c61267fcfc6c88bcdf"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-25T06:08:57Z",
+      "updated_at": "2026-12-25T13:37:17Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-24T14:19:53Z",
+      "updated_at": "2026-12-25T10:37:29Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
         "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
       },
-      "updated_at": "2026-12-25T03:56:15Z",
+      "updated_at": "2026-12-25T07:56:12Z",
       "pushed_at": "2026-12-25T04:31:12Z",
       "open_issues_count": 44,
       "commits": [
@@ -579,20 +579,20 @@
       ],
       "issues": [
         {
+          "id": "97",
+          "number": 97,
+          "title": "Inquiry about purchasing MicroDuck hardware components from South Korea",
+          "state": "open",
+          "updated_at": "2026-12-25T07:47:40Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/97"
+        },
+        {
           "id": "98",
           "number": 98,
           "title": "20261224 微信的交流群二维码失效了，麻烦再更新一下",
           "state": "open",
           "updated_at": "2026-12-24T05:09:21Z",
           "url": "https://github.com/fanhao375/microduck-replica/issues/98"
-        },
-        {
-          "id": "97",
-          "number": 97,
-          "title": "Inquiry about purchasing MicroDuck hardware components from South Korea",
-          "state": "open",
-          "updated_at": "2026-12-24T04:26:22Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/97"
         },
         {
           "id": "96",
@@ -752,9 +752,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-24T10:02:18Z",
+      "updated_at": "2026-12-25T06:35:03Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 62,
+      "open_issues_count": 64,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +849,26 @@
       ],
       "pulls": [
         {
+          "id": "1422",
+          "number": 1422,
+          "title": "Choose the terrain tile before resetting Go1 and G1 in play mode",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T08:19:15Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1422"
+        },
+        {
+          "id": "1421",
+          "number": 1421,
+          "title": "Fix the environment count flag in the training examples",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T08:14:54Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1421"
+        },
+        {
           "id": "1420",
           "number": 1420,
           "title": "Reject unknown or empty body_names in tracking rewards and terminations",
@@ -877,26 +897,6 @@
           "updated_at": "2026-12-24T02:35:52Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1418"
-        },
-        {
-          "id": "1416",
-          "number": 1416,
-          "title": "Split reduce logic out of reset in MetricsManager",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-23T21:32:21Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1416"
-        },
-        {
-          "id": "1414",
-          "number": 1414,
-          "title": "Keep random spread boxes off the spawn platform",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-23T10:39:47Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1414"
         }
       ],
       "issues": []
