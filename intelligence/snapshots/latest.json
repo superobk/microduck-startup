@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:56:57Z",
+  "generated_at": "2026-12-25T22:59:16Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
-        "url": "https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2"
+        "sha": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
+        "url": "https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-25T06:13:01Z",
+      "pushed_at": "2026-12-25T13:57:11Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
+          "sha": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-25T13:57:10Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e"
+        },
         {
           "id": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
           "sha": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-23T06:07:52Z",
           "url": "https://github.com/superobk/microduck-startup/commit/7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e"
-        },
-        {
-          "id": "c42c84748af9f27e145839b5b819e32191b51784",
-          "sha": "c42c84748af9f27e145839b5b819e32191b51784",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T23:12:30Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/c42c84748af9f27e145839b5b819e32191b51784"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-25T13:37:17Z",
+      "updated_at": "2026-12-25T22:31:43Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
         "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
       },
-      "updated_at": "2026-12-25T07:56:12Z",
+      "updated_at": "2026-12-25T16:00:17Z",
       "pushed_at": "2026-12-25T04:31:12Z",
       "open_issues_count": 44,
       "commits": [
@@ -752,9 +752,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-25T06:35:03Z",
+      "updated_at": "2026-12-25T19:32:25Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 64,
+      "open_issues_count": 66,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +849,26 @@
       ],
       "pulls": [
         {
+          "id": "1424",
+          "number": 1424,
+          "title": "Follow randomized joint limits in DifferentialIKAction",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T20:05:34Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1424"
+        },
+        {
+          "id": "1423",
+          "number": 1423,
+          "title": "Put wave and Perlin terrain spawn origins on the surface",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T16:10:56Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1423"
+        },
+        {
           "id": "1422",
           "number": 1422,
           "title": "Choose the terrain tile before resetting Go1 and G1 in play mode",
@@ -877,26 +897,6 @@
           "updated_at": "2026-12-24T21:19:55Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1420"
-        },
-        {
-          "id": "1419",
-          "number": 1419,
-          "title": "Hold body impulses and cooldowns for the configured time",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-24T04:45:25Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1419"
-        },
-        {
-          "id": "1418",
-          "number": 1418,
-          "title": "Place heightfield flat patches where their height was read",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-24T02:35:52Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1418"
         }
       ],
       "issues": []
@@ -911,7 +911,7 @@
       },
       "updated_at": "2026-12-24T21:20:09Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 41,
+      "open_issues_count": 42,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",

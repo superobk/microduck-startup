@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-25T13:56:57Z`
+Generated: `2026-12-25T22:59:16Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,16 +8,16 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `e77a01f99ce5` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2)
+- Commit `d3a035072c64` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e)
 
 ### mujocolab/mjlab
 
-- PR #1422 [Choose the terrain tile before resetting Go1 and G1 in play mode](https://github.com/mujocolab/mjlab/pull/1422) — open
-- PR #1421 [Fix the environment count flag in the training examples](https://github.com/mujocolab/mjlab/pull/1421) — open
+- PR #1424 [Follow randomized joint limits in DifferentialIKAction](https://github.com/mujocolab/mjlab/pull/1424) — open
+- PR #1423 [Put wave and Perlin terrain spawn origins on the surface](https://github.com/mujocolab/mjlab/pull/1423) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [e77a01f99ce5](https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2); pushed `2026-12-25T06:13:01Z`
+- **superobk/microduck-startup** `main` → [d3a035072c64](https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e); pushed `2026-12-25T13:57:11Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-21T15:46:21Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
