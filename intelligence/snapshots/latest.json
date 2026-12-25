@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:59:33Z",
+  "generated_at": "2026-12-25T06:12:44Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "a1ad8effdcc1a6de6688318efd1e894c5a63afdd",
-        "url": "https://github.com/superobk/microduck-startup/commit/a1ad8effdcc1a6de6688318efd1e894c5a63afdd"
+        "sha": "18e6b5f033db37a84d6038becd9f06791584c25f",
+        "url": "https://github.com/superobk/microduck-startup/commit/18e6b5f033db37a84d6038becd9f06791584c25f"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-24T14:03:31Z",
+      "pushed_at": "2026-12-24T22:59:54Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "18e6b5f033db37a84d6038becd9f06791584c25f",
+          "sha": "18e6b5f033db37a84d6038becd9f06791584c25f",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-24T22:59:52Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/18e6b5f033db37a84d6038becd9f06791584c25f"
+        },
         {
           "id": "a1ad8effdcc1a6de6688318efd1e894c5a63afdd",
           "sha": "a1ad8effdcc1a6de6688318efd1e894c5a63afdd",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-22T14:11:16Z",
           "url": "https://github.com/superobk/microduck-startup/commit/f3a82b628579928bd0f3d4c61267fcfc6c88bcdf"
-        },
-        {
-          "id": "b3032e782f2badaae3e4e0e54f88433fb14a279d",
-          "sha": "b3032e782f2badaae3e4e0e54f88433fb14a279d",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-22T00:41:59Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b3032e782f2badaae3e4e0e54f88433fb14a279d"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-24T19:30:53Z",
+      "updated_at": "2026-12-25T06:08:57Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -259,7 +259,7 @@
       },
       "updated_at": "2026-12-24T14:19:53Z",
       "pushed_at": "2026-12-16T09:07:27Z",
-      "open_issues_count": 68,
+      "open_issues_count": 70,
       "commits": [
         {
           "id": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
@@ -329,6 +329,26 @@
       "releases": [],
       "pulls": [
         {
+          "id": "113",
+          "number": 113,
+          "title": "Keep same-named policy exports separate in benchmark tables",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T03:11:16Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/113"
+        },
+        {
+          "id": "112",
+          "number": 112,
+          "title": "Report the highest numbered checkpoint in the W&B run summary",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-25T03:08:56Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck_rl/pull/112"
+        },
+        {
           "id": "111",
           "number": 111,
           "title": "Reject fixed action vectors in the ONNX publishing smoke test",
@@ -357,26 +377,6 @@
           "updated_at": "2026-12-24T12:24:02Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck_rl/pull/109"
-        },
-        {
-          "id": "90",
-          "number": 90,
-          "title": "docs: add training and simulation troubleshooting",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T15:44:09Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/90"
-        },
-        {
-          "id": "82",
-          "number": 82,
-          "title": "Fix shared rough-terrain configs and walking curriculum",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-21T15:44:08Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck_rl/pull/82"
         }
       ],
       "issues": []
@@ -427,13 +427,29 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "210c58ef00ae5c02962df663f4df8264bad040e5",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/210c58ef00ae5c02962df663f4df8264bad040e5"
+        "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
       },
-      "updated_at": "2026-12-24T15:31:32Z",
-      "pushed_at": "2026-12-24T12:12:21Z",
+      "updated_at": "2026-12-25T03:56:15Z",
+      "pushed_at": "2026-12-25T04:31:12Z",
       "open_issues_count": 44,
       "commits": [
+        {
+          "id": "f5580d52964ac5ea716a5486422b6d19205a75d1",
+          "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
+          "message": "docs: 记录训练仓 #109 至 #113 的状态和公版模型检查差异",
+          "author": "fanhao375",
+          "date": "2026-12-25T04:31:08Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
+        },
+        {
+          "id": "60c42a171126ac59f1db4e4baa4e670c9e92f3f6",
+          "sha": "60c42a171126ac59f1db4e4baa4e670c9e92f3f6",
+          "message": "docs: remove the English README partner banner and referral link",
+          "author": "fanhao375",
+          "date": "2026-12-25T03:03:52Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/60c42a171126ac59f1db4e4baa4e670c9e92f3f6"
+        },
         {
           "id": "210c58ef00ae5c02962df663f4df8264bad040e5",
           "sha": "210c58ef00ae5c02962df663f4df8264bad040e5",
@@ -481,22 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-23T03:08:53Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/3e46af99b60e837928087ad02dd36aef78c47f4b"
-        },
-        {
-          "id": "e78ec7e2fd2703fa967ed875037d4be9f4e859fa",
-          "sha": "e78ec7e2fd2703fa967ed875037d4be9f4e859fa",
-          "message": "docs: track object detector training, odometry handoff and Training Studio preview PR",
-          "author": "fanhao375",
-          "date": "2026-12-22T12:03:30Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/e78ec7e2fd2703fa967ed875037d4be9f4e859fa"
-        },
-        {
-          "id": "233d1fd5f6794e428e8601af5558da55173a4d37",
-          "sha": "233d1fd5f6794e428e8601af5558da55173a4d37",
-          "message": "docs: shorten the Cubie A7Z note in the Chinese README",
-          "author": "fanhao375",
-          "date": "2026-12-22T06:58:59Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/233d1fd5f6794e428e8601af5558da55173a4d37"
         }
       ],
       "releases": [
@@ -620,7 +620,7 @@
         "sha": "bd02468897c9017160d752a74212c53bd28d348c",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
       },
-      "updated_at": "2026-12-24T08:44:33Z",
+      "updated_at": "2026-12-25T04:39:02Z",
       "pushed_at": "2026-12-22T14:31:38Z",
       "open_issues_count": 0,
       "commits": [
