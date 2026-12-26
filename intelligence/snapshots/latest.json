@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:00:09Z",
+  "generated_at": "2026-12-26T13:15:05Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "585f3da476817acde694e7b953648de6b89d7781",
-        "url": "https://github.com/superobk/microduck-startup/commit/585f3da476817acde694e7b953648de6b89d7781"
+        "sha": "11b90f44a468d0d8e999af030362d52c016cf367",
+        "url": "https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-25T22:59:30Z",
+      "pushed_at": "2026-12-26T06:00:30Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "11b90f44a468d0d8e999af030362d52c016cf367",
+          "sha": "11b90f44a468d0d8e999af030362d52c016cf367",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T06:00:29Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367"
+        },
         {
           "id": "585f3da476817acde694e7b953648de6b89d7781",
           "sha": "585f3da476817acde694e7b953648de6b89d7781",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-23T23:04:00Z",
           "url": "https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6"
-        },
-        {
-          "id": "b7250872f182af4b4aefcab16cc7653d35486fc3",
-          "sha": "b7250872f182af4b4aefcab16cc7653d35486fc3",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T13:55:37Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/b7250872f182af4b4aefcab16cc7653d35486fc3"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-26T05:08:00Z",
-      "pushed_at": "2026-12-21T15:46:21Z",
+      "updated_at": "2026-12-26T12:54:15Z",
+      "pushed_at": "2026-12-26T11:36:43Z",
       "open_issues_count": 122,
       "commits": [
         {
@@ -162,6 +162,14 @@
       ],
       "releases": [
         {
+          "id": "498345901",
+          "tag": "daemon-dev-navette-proto",
+          "name": "daemon 0.23.2-dev.2206.3b283ef (navette-proto)",
+          "published_at": "2026-12-26T11:36:44Z",
+          "prerelease": true,
+          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto"
+        },
+        {
           "id": "491142985",
           "tag": "daemon-v0.25.1",
           "name": "daemon 0.25.1",
@@ -176,14 +184,6 @@
           "published_at": "2026-12-21T11:59:09Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-main"
-        },
-        {
-          "id": "490988255",
-          "tag": "daemon-dev-claude/compassionate-leakey-a938b0",
-          "name": "daemon 0.25.0-dev.2191.89b5b9c (claude/compassionate-leakey-a938b0)",
-          "published_at": "2026-12-21T09:48:39Z",
-          "prerelease": true,
-          "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-claude/compassionate-leakey-a938b0"
         }
       ],
       "pulls": [
@@ -427,13 +427,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
+        "sha": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42"
       },
-      "updated_at": "2026-12-26T05:42:56Z",
-      "pushed_at": "2026-12-25T04:31:12Z",
+      "updated_at": "2026-12-26T09:45:23Z",
+      "pushed_at": "2026-12-26T12:10:53Z",
       "open_issues_count": 44,
       "commits": [
+        {
+          "id": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
+          "sha": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
+          "message": "docs: 记录 Navette 原型到点规划变化与 1104 公版核对结果",
+          "author": "fanhao375",
+          "date": "2026-12-26T12:10:36Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42"
+        },
         {
           "id": "f5580d52964ac5ea716a5486422b6d19205a75d1",
           "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
@@ -489,14 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-23T03:09:53Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/ac907807d32d817ef02ebed23976602475bdf29b"
-        },
-        {
-          "id": "3e46af99b60e837928087ad02dd36aef78c47f4b",
-          "sha": "3e46af99b60e837928087ad02dd36aef78c47f4b",
-          "message": "fix(1104): repair stale updater health checks and verify factory images (#74)",
-          "author": "fanhao375",
-          "date": "2026-12-23T03:08:53Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/3e46af99b60e837928087ad02dd36aef78c47f4b"
         }
       ],
       "releases": [
@@ -752,9 +752,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-26T02:47:12Z",
+      "updated_at": "2026-12-26T11:13:25Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 67,
+      "open_issues_count": 68,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +849,16 @@
       ],
       "pulls": [
         {
+          "id": "1426",
+          "number": 1426,
+          "title": "Let terms share a SceneEntityCfg",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T10:51:09Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1426"
+        },
+        {
           "id": "1425",
           "number": 1425,
           "title": "Use the selected joints in the posture and power rewards",
@@ -887,16 +897,6 @@
           "updated_at": "2026-12-25T08:19:15Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1422"
-        },
-        {
-          "id": "1421",
-          "number": 1421,
-          "title": "Fix the environment count flag in the training examples",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-25T08:14:54Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1421"
         }
       ],
       "issues": []
@@ -909,9 +909,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-24T21:20:09Z",
+      "updated_at": "2026-12-26T09:45:26Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 43,
+      "open_issues_count": 46,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -1006,6 +1006,26 @@
       ],
       "pulls": [
         {
+          "id": "332",
+          "number": 332,
+          "title": "Base the ETA on the current learn() call",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T11:07:06Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/332"
+        },
+        {
+          "id": "331",
+          "number": 331,
+          "title": "Broadcast RND normalizers and schedule counter in PPO",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T08:59:31Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/331"
+        },
+        {
           "id": "329",
           "number": 329,
           "title": "Store git diffs that contain non-UTF-8 text",
@@ -1034,26 +1054,6 @@
           "updated_at": "2026-12-24T01:00:46Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/320"
-        },
-        {
-          "id": "324",
-          "number": 324,
-          "title": "Log the post-update policy std when PPO updates run in a CUDA graph",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-23T17:13:25Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/324"
-        },
-        {
-          "id": "323",
-          "number": 323,
-          "title": "Export ONNX policies as a single file",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-23T10:30:18Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/323"
         }
       ],
       "issues": []
