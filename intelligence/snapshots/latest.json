@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:59:16Z",
+  "generated_at": "2026-12-26T06:00:09Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
-        "url": "https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e"
+        "sha": "585f3da476817acde694e7b953648de6b89d7781",
+        "url": "https://github.com/superobk/microduck-startup/commit/585f3da476817acde694e7b953648de6b89d7781"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-25T13:57:11Z",
+      "pushed_at": "2026-12-25T22:59:30Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "585f3da476817acde694e7b953648de6b89d7781",
+          "sha": "585f3da476817acde694e7b953648de6b89d7781",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-25T22:59:29Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/585f3da476817acde694e7b953648de6b89d7781"
+        },
         {
           "id": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
           "sha": "d3a035072c64b543437fecc3b9ecf0fc3ffdb38e",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-23T13:55:37Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b7250872f182af4b4aefcab16cc7653d35486fc3"
-        },
-        {
-          "id": "7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e",
-          "sha": "7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T06:07:52Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/7f4ac42e1f2a09b42f66ec7fcc664753c8920b0e"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-25T22:31:43Z",
+      "updated_at": "2026-12-26T05:08:00Z",
       "pushed_at": "2026-12-21T15:46:21Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-25T10:37:29Z",
+      "updated_at": "2026-12-26T02:02:40Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "f5580d52964ac5ea716a5486422b6d19205a75d1",
         "url": "https://github.com/fanhao375/microduck-replica/commit/f5580d52964ac5ea716a5486422b6d19205a75d1"
       },
-      "updated_at": "2026-12-25T16:00:17Z",
+      "updated_at": "2026-12-26T05:42:56Z",
       "pushed_at": "2026-12-25T04:31:12Z",
       "open_issues_count": 44,
       "commits": [
@@ -752,9 +752,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-25T19:32:25Z",
+      "updated_at": "2026-12-26T02:47:12Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 66,
+      "open_issues_count": 67,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +849,16 @@
       ],
       "pulls": [
         {
+          "id": "1425",
+          "number": 1425,
+          "title": "Use the selected joints in the posture and power rewards",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T00:35:57Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1425"
+        },
+        {
           "id": "1424",
           "number": 1424,
           "title": "Follow randomized joint limits in DifferentialIKAction",
@@ -887,16 +897,6 @@
           "updated_at": "2026-12-25T08:14:54Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1421"
-        },
-        {
-          "id": "1420",
-          "number": 1420,
-          "title": "Reject unknown or empty body_names in tracking rewards and terminations",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-24T21:19:55Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1420"
         }
       ],
       "issues": []
@@ -911,7 +911,7 @@
       },
       "updated_at": "2026-12-24T21:20:09Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 42,
+      "open_issues_count": 43,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -1006,6 +1006,16 @@
       ],
       "pulls": [
         {
+          "id": "329",
+          "number": 329,
+          "title": "Store git diffs that contain non-UTF-8 text",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T00:36:09Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/329"
+        },
+        {
           "id": "326",
           "number": 326,
           "title": "Add an optional Gated DeltaNet recurrent policy for partially observable tasks",
@@ -1044,16 +1054,6 @@
           "updated_at": "2026-12-23T10:30:18Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/323"
-        },
-        {
-          "id": "322",
-          "number": 322,
-          "title": "Fix PPO update crash when a CNN model is paired with a recurrent model",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-22T23:12:01Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/322"
         }
       ],
       "issues": []
