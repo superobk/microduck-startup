@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-26T13:15:05Z`
+Generated: `2026-12-26T21:56:01Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,28 +8,19 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `11b90f44a468` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367)
-
-### pollen-robotics/microduck
-
-- Release [daemon 0.23.2-dev.2206.3b283ef (navette-proto)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto) (prerelease)
-
-### fanhao375/microduck-replica
-
-- Commit `17bdf1c13d3a` [docs: 记录 Navette 原型到点规划变化与 1104 公版核对结果](https://github.com/fanhao375/microduck-replica/commit/17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42)
+- Commit `054adbddc963` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d)
 
 ### mujocolab/mjlab
 
-- PR #1426 [Let terms share a SceneEntityCfg](https://github.com/mujocolab/mjlab/pull/1426) — open
+- PR #1427 [Preserve small rotations when resampling tracking motions](https://github.com/mujocolab/mjlab/pull/1427) — open
 
 ### leggedrobotics/rsl_rl
 
-- PR #332 [Base the ETA on the current learn() call](https://github.com/leggedrobotics/rsl_rl/pull/332) — open
-- PR #331 [Broadcast RND normalizers and schedule counter in PPO](https://github.com/leggedrobotics/rsl_rl/pull/331) — open
+- PR #333 [Log the loaded learning rate after resuming Distillation and SAC](https://github.com/leggedrobotics/rsl_rl/pull/333) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [11b90f44a468](https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367); pushed `2026-12-26T06:00:30Z`
+- **superobk/microduck-startup** `main` → [054adbddc963](https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d); pushed `2026-12-26T13:15:21Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-26T11:36:43Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`

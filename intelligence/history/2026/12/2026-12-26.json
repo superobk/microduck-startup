@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:15:05Z",
+  "generated_at": "2026-12-26T21:56:01Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "11b90f44a468d0d8e999af030362d52c016cf367",
-        "url": "https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367"
+        "sha": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
+        "url": "https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-26T06:00:30Z",
+      "pushed_at": "2026-12-26T13:15:21Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
+          "sha": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T13:15:20Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d"
+        },
         {
           "id": "11b90f44a468d0d8e999af030362d52c016cf367",
           "sha": "11b90f44a468d0d8e999af030362d52c016cf367",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-24T06:14:29Z",
           "url": "https://github.com/superobk/microduck-startup/commit/9d2b3ad7992703168600580bbaabaf70cb8dc4df"
-        },
-        {
-          "id": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
-          "sha": "0d281d96321eeaee8c64703ab72a0bd98fe8bea6",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-23T23:04:00Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/0d281d96321eeaee8c64703ab72a0bd98fe8bea6"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-26T12:54:15Z",
+      "updated_at": "2026-12-26T19:45:38Z",
       "pushed_at": "2026-12-26T11:36:43Z",
       "open_issues_count": 122,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
         "url": "https://github.com/fanhao375/microduck-replica/commit/17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42"
       },
-      "updated_at": "2026-12-26T09:45:23Z",
+      "updated_at": "2026-12-26T15:33:01Z",
       "pushed_at": "2026-12-26T12:10:53Z",
       "open_issues_count": 44,
       "commits": [
@@ -752,9 +752,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-26T11:13:25Z",
+      "updated_at": "2026-12-26T14:14:45Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 68,
+      "open_issues_count": 69,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +849,16 @@
       ],
       "pulls": [
         {
+          "id": "1427",
+          "number": 1427,
+          "title": "Preserve small rotations when resampling tracking motions",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T15:53:08Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1427"
+        },
+        {
           "id": "1426",
           "number": 1426,
           "title": "Let terms share a SceneEntityCfg",
@@ -887,16 +897,6 @@
           "updated_at": "2026-12-25T16:10:56Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1423"
-        },
-        {
-          "id": "1422",
-          "number": 1422,
-          "title": "Choose the terrain tile before resetting Go1 and G1 in play mode",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-25T08:19:15Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1422"
         }
       ],
       "issues": []
@@ -909,9 +909,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-26T09:45:26Z",
+      "updated_at": "2026-12-26T19:07:47Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 46,
+      "open_issues_count": 47,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -1006,6 +1006,16 @@
       ],
       "pulls": [
         {
+          "id": "333",
+          "number": 333,
+          "title": "Log the loaded learning rate after resuming Distillation and SAC",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T14:21:46Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/333"
+        },
+        {
           "id": "332",
           "number": 332,
           "title": "Base the ETA on the current learn() call",
@@ -1044,16 +1054,6 @@
           "updated_at": "2026-12-24T05:38:10Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/326"
-        },
-        {
-          "id": "320",
-          "number": 320,
-          "title": "Preserve nested TensorDict observations in recurrent rollouts",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-24T01:00:46Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/320"
         }
       ],
       "issues": []
