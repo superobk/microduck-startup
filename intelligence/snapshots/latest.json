@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T21:56:01Z",
+  "generated_at": "2026-12-27T05:52:32Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
-        "url": "https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d"
+        "sha": "0ab723340f9debc8007d85cc858bed9acd121aab",
+        "url": "https://github.com/superobk/microduck-startup/commit/0ab723340f9debc8007d85cc858bed9acd121aab"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-26T13:15:21Z",
+      "pushed_at": "2026-12-26T21:56:17Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "0ab723340f9debc8007d85cc858bed9acd121aab",
+          "sha": "0ab723340f9debc8007d85cc858bed9acd121aab",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-26T21:56:16Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/0ab723340f9debc8007d85cc858bed9acd121aab"
+        },
         {
           "id": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
           "sha": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-24T14:03:30Z",
           "url": "https://github.com/superobk/microduck-startup/commit/a1ad8effdcc1a6de6688318efd1e894c5a63afdd"
-        },
-        {
-          "id": "9d2b3ad7992703168600580bbaabaf70cb8dc4df",
-          "sha": "9d2b3ad7992703168600580bbaabaf70cb8dc4df",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-24T06:14:29Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/9d2b3ad7992703168600580bbaabaf70cb8dc4df"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-26T19:45:38Z",
+      "updated_at": "2026-12-27T04:35:09Z",
       "pushed_at": "2026-12-26T11:36:43Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-26T02:02:40Z",
+      "updated_at": "2026-12-26T22:02:44Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -432,7 +432,7 @@
       },
       "updated_at": "2026-12-26T15:33:01Z",
       "pushed_at": "2026-12-26T12:10:53Z",
-      "open_issues_count": 44,
+      "open_issues_count": 45,
       "commits": [
         {
           "id": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
@@ -527,6 +527,16 @@
       ],
       "pulls": [
         {
+          "id": "100",
+          "number": 100,
+          "title": "docs: map partial Feetech orders in the English shopping guide",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-27T00:31:49Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/100"
+        },
+        {
           "id": "99",
           "number": 99,
           "title": "feat(app): 添加 fanduck 安卓 App 源码",
@@ -565,25 +575,23 @@
           "updated_at": "2026-12-20T14:53:19Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/93"
-        },
-        {
-          "id": "92",
-          "number": 92,
-          "title": "fix(image): repair corrupt ZERO 3W journald configuration",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-20T14:41:04Z",
-          "merged_at": "2026-12-20T14:41:04Z",
-          "url": "https://github.com/fanhao375/microduck-replica/pull/92"
         }
       ],
       "issues": [
+        {
+          "id": "72",
+          "number": 72,
+          "title": "拼团咨询：越南学生想买 HD-1910M 舵机 + URT2，希望进群 / Group buy: student in Vietnam (HD-1910M + URT2), hoping to join the group",
+          "state": "open",
+          "updated_at": "2026-12-26T23:53:07Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/72"
+        },
         {
           "id": "97",
           "number": 97,
           "title": "Inquiry about purchasing MicroDuck hardware components from South Korea",
           "state": "open",
-          "updated_at": "2026-12-25T07:47:40Z",
+          "updated_at": "2026-12-26T23:51:13Z",
           "url": "https://github.com/fanhao375/microduck-replica/issues/97"
         },
         {
@@ -593,22 +601,6 @@
           "state": "open",
           "updated_at": "2026-12-24T05:09:21Z",
           "url": "https://github.com/fanhao375/microduck-replica/issues/98"
-        },
-        {
-          "id": "96",
-          "number": 96,
-          "title": "【鸭友项目分享】RDK X5 Duck｜飞特版机器鸭机载部署与 24 章复刻手册",
-          "state": "open",
-          "updated_at": "2026-12-23T13:21:57Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/96"
-        },
-        {
-          "id": "49",
-          "number": 49,
-          "title": "拼团咨询：HAT 板 + imu_to_dxl 板（越南） / Group buy inquiry: HAT + IMU board (Vietnam)",
-          "state": "open",
-          "updated_at": "2026-12-23T06:58:58Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/49"
         }
       ]
     },
@@ -620,7 +612,7 @@
         "sha": "bd02468897c9017160d752a74212c53bd28d348c",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
       },
-      "updated_at": "2026-12-25T04:39:02Z",
+      "updated_at": "2026-12-27T00:31:04Z",
       "pushed_at": "2026-12-22T14:31:38Z",
       "open_issues_count": 0,
       "commits": [
@@ -752,9 +744,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-26T14:14:45Z",
+      "updated_at": "2026-12-26T23:52:06Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 69,
+      "open_issues_count": 71,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -849,6 +841,26 @@
       ],
       "pulls": [
         {
+          "id": "1429",
+          "number": 1429,
+          "title": "Respect reference motion frame rates in tracking",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-27T04:37:26Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1429"
+        },
+        {
+          "id": "1428",
+          "number": 1428,
+          "title": "Configure Warp determinism and solver warnings before graph capture",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-27T02:03:24Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1428"
+        },
+        {
           "id": "1427",
           "number": 1427,
           "title": "Preserve small rotations when resampling tracking motions",
@@ -877,26 +889,6 @@
           "updated_at": "2026-12-26T00:35:57Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1425"
-        },
-        {
-          "id": "1424",
-          "number": 1424,
-          "title": "Follow randomized joint limits in DifferentialIKAction",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-25T20:05:34Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1424"
-        },
-        {
-          "id": "1423",
-          "number": 1423,
-          "title": "Put wave and Perlin terrain spawn origins on the surface",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-25T16:10:56Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1423"
         }
       ],
       "issues": []
@@ -909,9 +901,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-26T19:07:47Z",
+      "updated_at": "2026-12-26T22:33:46Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 47,
+      "open_issues_count": 49,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -1006,6 +998,26 @@
       ],
       "pulls": [
         {
+          "id": "335",
+          "number": 335,
+          "title": "Match the SAC entropy target to the action scale",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T22:07:09Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/335"
+        },
+        {
+          "id": "334",
+          "number": 334,
+          "title": "Handle policy export after TorchScript removal in PyTorch 2.16",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-26T22:07:08Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/334"
+        },
+        {
           "id": "333",
           "number": 333,
           "title": "Log the loaded learning rate after resuming Distillation and SAC",
@@ -1034,26 +1046,6 @@
           "updated_at": "2026-12-26T08:59:31Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/331"
-        },
-        {
-          "id": "329",
-          "number": 329,
-          "title": "Store git diffs that contain non-UTF-8 text",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-26T00:36:09Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/329"
-        },
-        {
-          "id": "326",
-          "number": 326,
-          "title": "Add an optional Gated DeltaNet recurrent policy for partially observable tasks",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-24T05:38:10Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/326"
         }
       ],
       "issues": []

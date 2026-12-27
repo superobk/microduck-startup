@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-26T21:56:01Z`
+Generated: `2026-12-27T05:52:32Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,19 +8,25 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `054adbddc963` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d)
+- Commit `0ab723340f9d` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/0ab723340f9debc8007d85cc858bed9acd121aab)
+
+### fanhao375/microduck-replica
+
+- PR #100 [docs: map partial Feetech orders in the English shopping guide](https://github.com/fanhao375/microduck-replica/pull/100) — open
 
 ### mujocolab/mjlab
 
-- PR #1427 [Preserve small rotations when resampling tracking motions](https://github.com/mujocolab/mjlab/pull/1427) — open
+- PR #1429 [Respect reference motion frame rates in tracking](https://github.com/mujocolab/mjlab/pull/1429) — open
+- PR #1428 [Configure Warp determinism and solver warnings before graph capture](https://github.com/mujocolab/mjlab/pull/1428) — open
 
 ### leggedrobotics/rsl_rl
 
-- PR #333 [Log the loaded learning rate after resuming Distillation and SAC](https://github.com/leggedrobotics/rsl_rl/pull/333) — open
+- PR #335 [Match the SAC entropy target to the action scale](https://github.com/leggedrobotics/rsl_rl/pull/335) — open
+- PR #334 [Handle policy export after TorchScript removal in PyTorch 2.16](https://github.com/leggedrobotics/rsl_rl/pull/334) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [054adbddc963](https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d); pushed `2026-12-26T13:15:21Z`
+- **superobk/microduck-startup** `main` → [0ab723340f9d](https://github.com/superobk/microduck-startup/commit/0ab723340f9debc8007d85cc858bed9acd121aab); pushed `2026-12-26T21:56:17Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-26T11:36:43Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
