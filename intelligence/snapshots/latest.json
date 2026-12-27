@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:27:10Z",
+  "generated_at": "2026-12-27T22:21:37Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "8618ae2691449436ebf4d7cfcbe6b7a513b49a0d",
-        "url": "https://github.com/superobk/microduck-startup/commit/8618ae2691449436ebf4d7cfcbe6b7a513b49a0d"
+        "sha": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
+        "url": "https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-27T05:52:49Z",
+      "pushed_at": "2026-12-27T13:27:27Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
+          "sha": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-27T13:27:25Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1"
+        },
         {
           "id": "8618ae2691449436ebf4d7cfcbe6b7a513b49a0d",
           "sha": "8618ae2691449436ebf4d7cfcbe6b7a513b49a0d",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-25T06:13:00Z",
           "url": "https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2"
-        },
-        {
-          "id": "18e6b5f033db37a84d6038becd9f06791584c25f",
-          "sha": "18e6b5f033db37a84d6038becd9f06791584c25f",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-24T22:59:52Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/18e6b5f033db37a84d6038becd9f06791584c25f"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-27T13:24:13Z",
-      "pushed_at": "2026-12-27T09:32:31Z",
+      "updated_at": "2026-12-27T22:15:24Z",
+      "pushed_at": "2026-12-27T21:39:07Z",
       "open_issues_count": 122,
       "commits": [
         {
@@ -162,10 +162,10 @@
       ],
       "releases": [
         {
-          "id": "499381442",
+          "id": "500034406",
           "tag": "daemon-dev-navette-proto",
-          "name": "daemon 0.23.2-dev.2207.c1cb3e5 (navette-proto)",
-          "published_at": "2026-12-27T09:32:31Z",
+          "name": "daemon 0.23.2-dev.2208.f995109 (navette-proto)",
+          "published_at": "2026-12-27T21:39:07Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto"
         },
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-27T09:23:37Z",
+      "updated_at": "2026-12-27T17:34:05Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "15e662650a80c54a8840dc092f6d9865474dc062",
         "url": "https://github.com/fanhao375/microduck-replica/commit/15e662650a80c54a8840dc092f6d9865474dc062"
       },
-      "updated_at": "2026-12-27T09:03:40Z",
+      "updated_at": "2026-12-27T16:20:21Z",
       "pushed_at": "2026-12-27T11:22:56Z",
       "open_issues_count": 44,
       "commits": [
@@ -744,9 +744,9 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-26T23:52:06Z",
+      "updated_at": "2026-12-27T18:23:08Z",
       "pushed_at": "2026-12-22T03:22:53Z",
-      "open_issues_count": 76,
+      "open_issues_count": 75,
       "commits": [
         {
           "id": "ee7df0329cac999e9dec69415ee2346151fc9be9",
@@ -841,6 +841,16 @@
       ],
       "pulls": [
         {
+          "id": "1298",
+          "number": 1298,
+          "title": "command and curriculum state dict",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-27T14:31:27Z",
+          "merged_at": null,
+          "url": "https://github.com/mujocolab/mjlab/pull/1298"
+        },
+        {
           "id": "1434",
           "number": 1434,
           "title": "Fix camera rotation for vertical views",
@@ -879,16 +889,6 @@
           "updated_at": "2026-12-27T11:03:22Z",
           "merged_at": null,
           "url": "https://github.com/mujocolab/mjlab/pull/1431"
-        },
-        {
-          "id": "1430",
-          "number": 1430,
-          "title": "Keep fixed command and event timers on schedule",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-27T09:19:33Z",
-          "merged_at": null,
-          "url": "https://github.com/mujocolab/mjlab/pull/1430"
         }
       ],
       "issues": []

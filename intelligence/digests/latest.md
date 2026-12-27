@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-27T13:27:10Z`
+Generated: `2026-12-27T22:21:37Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,31 +8,20 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `8618ae269144` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/8618ae2691449436ebf4d7cfcbe6b7a513b49a0d)
+- Commit `3f1c2c289915` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1)
 
 ### pollen-robotics/microduck
 
-- Release [daemon 0.23.2-dev.2207.c1cb3e5 (navette-proto)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto) (prerelease)
-
-### fanhao375/microduck-replica
-
-- Release [fanduck 1.0.46](https://github.com/fanhao375/microduck-replica/releases/tag/fanduck-v1.0.46)
-- Commit `15e662650a80` [docs: 记录 Navette 开发版建图与重定位，补记 @Liangjin5437 的 fanduck 安卓贡献和发布](https://github.com/fanhao375/microduck-replica/commit/15e662650a80c54a8840dc092f6d9865474dc062)
-- Commit `7f4a343d4ece` [Merge pull request #99 from Liangjin5437/feat/fanduck-app](https://github.com/fanhao375/microduck-replica/commit/7f4a343d4ece48033b03c87e9d17440a49cd5062)
-- Commit `97404a286df8` [feat(app): 添加 fanduck 安卓 App 源码](https://github.com/fanhao375/microduck-replica/commit/97404a286df88a4624869d0b65a114095cb5f1de)
+- Release [daemon 0.23.2-dev.2208.f995109 (navette-proto)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto) (prerelease)
 
 ### mujocolab/mjlab
 
-- PR #1434 [Fix camera rotation for vertical views](https://github.com/mujocolab/mjlab/pull/1434) — open
-- PR #1433 [Split observation terms along the configured concatenation dimension](https://github.com/mujocolab/mjlab/pull/1433) — open
-- PR #1432 [Count each contact sensor substep in only one phase](https://github.com/mujocolab/mjlab/pull/1432) — open
-- PR #1431 [Respect joint slices when randomizing encoder bias](https://github.com/mujocolab/mjlab/pull/1431) — open
-- PR #1430 [Keep fixed command and event timers on schedule](https://github.com/mujocolab/mjlab/pull/1430) — open
+- PR #1298 [command and curriculum state dict](https://github.com/mujocolab/mjlab/pull/1298) — closed
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [8618ae269144](https://github.com/superobk/microduck-startup/commit/8618ae2691449436ebf4d7cfcbe6b7a513b49a0d); pushed `2026-12-27T05:52:49Z`
-- **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-27T09:32:31Z`
+- **superobk/microduck-startup** `main` → [3f1c2c289915](https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1); pushed `2026-12-27T13:27:27Z`
+- **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-27T21:39:07Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
 - **fanhao375/microduck-replica** `master` → [15e662650a80](https://github.com/fanhao375/microduck-replica/commit/15e662650a80c54a8840dc092f6d9865474dc062); pushed `2026-12-27T11:22:56Z`
