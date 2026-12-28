@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:21:37Z",
+  "generated_at": "2026-12-28T06:46:25Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
-        "url": "https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1"
+        "sha": "867c000417726837a7dad40293b53d7b8194fd4c",
+        "url": "https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-27T13:27:27Z",
+      "pushed_at": "2026-12-27T22:21:54Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "867c000417726837a7dad40293b53d7b8194fd4c",
+          "sha": "867c000417726837a7dad40293b53d7b8194fd4c",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-27T22:21:53Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c"
+        },
         {
           "id": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
           "sha": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-25T13:57:10Z",
           "url": "https://github.com/superobk/microduck-startup/commit/d3a035072c64b543437fecc3b9ecf0fc3ffdb38e"
-        },
-        {
-          "id": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
-          "sha": "e77a01f99ce500425c2d284092c2f0a4a7d867a2",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-25T06:13:00Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/e77a01f99ce500425c2d284092c2f0a4a7d867a2"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-27T22:15:24Z",
+      "updated_at": "2026-12-28T06:29:40Z",
       "pushed_at": "2026-12-27T21:39:07Z",
       "open_issues_count": 122,
       "commits": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-27T17:34:05Z",
+      "updated_at": "2026-12-28T03:39:40Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -430,7 +430,7 @@
         "sha": "15e662650a80c54a8840dc092f6d9865474dc062",
         "url": "https://github.com/fanhao375/microduck-replica/commit/15e662650a80c54a8840dc092f6d9865474dc062"
       },
-      "updated_at": "2026-12-27T16:20:21Z",
+      "updated_at": "2026-12-28T06:21:37Z",
       "pushed_at": "2026-12-27T11:22:56Z",
       "open_issues_count": 44,
       "commits": [
@@ -612,9 +612,9 @@
         "sha": "bd02468897c9017160d752a74212c53bd28d348c",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
       },
-      "updated_at": "2026-12-27T00:31:04Z",
+      "updated_at": "2026-12-28T05:51:21Z",
       "pushed_at": "2026-12-22T14:31:38Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "commits": [
         {
           "id": "bd02468897c9017160d752a74212c53bd28d348c",
@@ -684,6 +684,16 @@
       "releases": [],
       "pulls": [
         {
+          "id": "63",
+          "number": 63,
+          "title": "Add SkiLab",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-28T06:38:09Z",
+          "merged_at": null,
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/63"
+        },
+        {
           "id": "62",
           "number": 62,
           "title": "Record hardware results for the HD1910 replica policies and fix a moved link",
@@ -722,16 +732,6 @@
           "updated_at": "2026-12-12T20:47:22Z",
           "merged_at": "2026-12-12T20:47:20Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/59"
-        },
-        {
-          "id": "58",
-          "number": 58,
-          "title": "Add Pollen's menu-bar companion, the Playground website and five community entries",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-08T21:03:00Z",
-          "merged_at": "2026-12-08T21:02:57Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/58"
         }
       ],
       "issues": []
@@ -744,7 +744,7 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-27T18:23:08Z",
+      "updated_at": "2026-12-28T00:37:45Z",
       "pushed_at": "2026-12-22T03:22:53Z",
       "open_issues_count": 75,
       "commits": [

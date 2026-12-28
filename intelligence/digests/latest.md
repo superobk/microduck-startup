@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-27T22:21:37Z`
+Generated: `2026-12-28T06:46:25Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,19 +8,15 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `3f1c2c289915` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1)
+- Commit `867c00041772` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c)
 
-### pollen-robotics/microduck
+### joeynyc/awesome-microduck
 
-- Release [daemon 0.23.2-dev.2208.f995109 (navette-proto)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto) (prerelease)
-
-### mujocolab/mjlab
-
-- PR #1298 [command and curriculum state dict](https://github.com/mujocolab/mjlab/pull/1298) — closed
+- PR #63 [Add SkiLab](https://github.com/joeynyc/awesome-microduck/pull/63) — open
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [3f1c2c289915](https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1); pushed `2026-12-27T13:27:27Z`
+- **superobk/microduck-startup** `main` → [867c00041772](https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c); pushed `2026-12-27T22:21:54Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-27T21:39:07Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
