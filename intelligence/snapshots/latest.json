@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:15:26Z",
+  "generated_at": "2026-12-29T20:01:29Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "6863e220bbf4ca655604806910a23f60d3eec47e",
-        "url": "https://github.com/superobk/microduck-startup/commit/6863e220bbf4ca655604806910a23f60d3eec47e"
+        "sha": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
+        "url": "https://github.com/superobk/microduck-startup/commit/694959a2674fa40c7b52a12e1b8a53097a1f3e7b"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-28T22:34:11Z",
+      "pushed_at": "2026-12-29T07:15:45Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
+          "sha": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-29T07:15:44Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/694959a2674fa40c7b52a12e1b8a53097a1f3e7b"
+        },
         {
           "id": "6863e220bbf4ca655604806910a23f60d3eec47e",
           "sha": "6863e220bbf4ca655604806910a23f60d3eec47e",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-26T13:15:20Z",
           "url": "https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d"
-        },
-        {
-          "id": "11b90f44a468d0d8e999af030362d52c016cf367",
-          "sha": "11b90f44a468d0d8e999af030362d52c016cf367",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-26T06:00:29Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/11b90f44a468d0d8e999af030362d52c016cf367"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-29T07:07:34Z",
+      "updated_at": "2026-12-29T19:42:15Z",
       "pushed_at": "2026-12-27T21:39:07Z",
       "open_issues_count": 122,
       "commits": [
@@ -188,6 +188,16 @@
       ],
       "pulls": [
         {
+          "id": "449",
+          "number": 449,
+          "title": "Phase-encoded policies can run as skills",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-29T09:42:32Z",
+          "merged_at": null,
+          "url": "https://github.com/pollen-robotics/microduck/pull/449"
+        },
+        {
           "id": "682",
           "number": 682,
           "title": "robotd: let head_imu.stream subscribers request lower latency",
@@ -226,16 +236,6 @@
           "updated_at": "2026-12-22T01:59:41Z",
           "merged_at": null,
           "url": "https://github.com/pollen-robotics/microduck/pull/750"
-        },
-        {
-          "id": "370",
-          "number": 370,
-          "title": "fix(robotd): complete twist stops with a zero command",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-21T18:07:56Z",
-          "merged_at": null,
-          "url": "https://github.com/pollen-robotics/microduck/pull/370"
         }
       ],
       "issues": [
@@ -257,7 +257,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-29T07:02:37Z",
+      "updated_at": "2026-12-29T14:55:05Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -427,13 +427,21 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "d3f69351eb7c9ba2ea595735294c9109d6a25a73",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/d3f69351eb7c9ba2ea595735294c9109d6a25a73"
+        "sha": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/d23f28000daee323e3ad2f4dc41d890d95a4c45d"
       },
-      "updated_at": "2026-12-29T04:38:49Z",
-      "pushed_at": "2026-12-28T16:00:34Z",
+      "updated_at": "2026-12-29T16:50:23Z",
+      "pushed_at": "2026-12-29T12:18:07Z",
       "open_issues_count": 43,
       "commits": [
+        {
+          "id": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
+          "sha": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
+          "message": "docs: 跟踪官方相位动作提案与公版四动作补装和恢复的交付状态",
+          "author": "fanhao375",
+          "date": "2026-12-29T12:17:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d23f28000daee323e3ad2f4dc41d890d95a4c45d"
+        },
         {
           "id": "d3f69351eb7c9ba2ea595735294c9109d6a25a73",
           "sha": "d3f69351eb7c9ba2ea595735294c9109d6a25a73",
@@ -489,14 +497,6 @@
           "author": "fanhao375",
           "date": "2026-12-27T11:14:21Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/7f4a343d4ece48033b03c87e9d17440a49cd5062"
-        },
-        {
-          "id": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
-          "sha": "17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42",
-          "message": "docs: 记录 Navette 原型到点规划变化与 1104 公版核对结果",
-          "author": "fanhao375",
-          "date": "2026-12-26T12:10:36Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/17bdf1c13d3a6e95c4e25da04a8036a8e13c3a42"
         }
       ],
       "releases": [
@@ -609,13 +609,29 @@
       "role": "community index",
       "branch": "main",
       "head": {
-        "sha": "bd02468897c9017160d752a74212c53bd28d348c",
-        "url": "https://github.com/joeynyc/awesome-microduck/commit/bd02468897c9017160d752a74212c53bd28d348c"
+        "sha": "14e85d2556cdf168f8898564eab9982db53f1ce8",
+        "url": "https://github.com/joeynyc/awesome-microduck/commit/14e85d2556cdf168f8898564eab9982db53f1ce8"
       },
       "updated_at": "2026-12-28T05:51:21Z",
-      "pushed_at": "2026-12-22T14:31:38Z",
-      "open_issues_count": 1,
+      "pushed_at": "2026-12-29T07:43:52Z",
+      "open_issues_count": 0,
       "commits": [
+        {
+          "id": "14e85d2556cdf168f8898564eab9982db53f1ce8",
+          "sha": "14e85d2556cdf168f8898564eab9982db53f1ce8",
+          "message": "Add thirteen community entries, from a Steam Deck dashboard to walking in snow (#64)",
+          "author": "joeynyc",
+          "date": "2026-12-29T07:43:50Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/14e85d2556cdf168f8898564eab9982db53f1ce8"
+        },
+        {
+          "id": "6149f74c3f1af1e1af1fffda0e2bb3df33b29061",
+          "sha": "6149f74c3f1af1e1af1fffda0e2bb3df33b29061",
+          "message": "Add SkiLab (#63)",
+          "author": "ganatrask",
+          "date": "2026-12-29T07:42:45Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/commit/6149f74c3f1af1e1af1fffda0e2bb3df33b29061"
+        },
         {
           "id": "bd02468897c9017160d752a74212c53bd28d348c",
           "sha": "bd02468897c9017160d752a74212c53bd28d348c",
@@ -663,34 +679,28 @@
           "author": "joeynyc",
           "date": "2026-12-04T12:58:55Z",
           "url": "https://github.com/joeynyc/awesome-microduck/commit/8dee45eb0ff432c5a8db9fce2345b04338f8d418"
-        },
-        {
-          "id": "ed2fd2b327297cf909b495c3513263269e157801",
-          "sha": "ed2fd2b327297cf909b495c3513263269e157801",
-          "message": "Add two native iOS remotes, a VR game, an agent RL workbench and a body-sway script (#56)",
-          "author": "joeynyc",
-          "date": "2026-11-27T20:34:39Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/ed2fd2b327297cf909b495c3513263269e157801"
-        },
-        {
-          "id": "0065d6f9780f5314d53be5039f37bee5e294885a",
-          "sha": "0065d6f9780f5314d53be5039f37bee5e294885a",
-          "message": "Add Microduck reward sweep (#55)",
-          "author": "bsh12341",
-          "date": "2026-11-27T20:34:07Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/commit/0065d6f9780f5314d53be5039f37bee5e294885a"
         }
       ],
       "releases": [],
       "pulls": [
         {
+          "id": "64",
+          "number": 64,
+          "title": "Add thirteen community entries, from a Steam Deck dashboard to walking in snow",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-29T07:45:24Z",
+          "merged_at": "2026-12-29T07:43:51Z",
+          "url": "https://github.com/joeynyc/awesome-microduck/pull/64"
+        },
+        {
           "id": "63",
           "number": 63,
           "title": "Add SkiLab",
-          "state": "open",
+          "state": "closed",
           "draft": false,
-          "updated_at": "2026-12-28T06:38:09Z",
-          "merged_at": null,
+          "updated_at": "2026-12-29T07:42:46Z",
+          "merged_at": "2026-12-29T07:42:46Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/63"
         },
         {
@@ -722,16 +732,6 @@
           "updated_at": "2026-12-12T20:51:32Z",
           "merged_at": "2026-12-12T20:51:30Z",
           "url": "https://github.com/joeynyc/awesome-microduck/pull/60"
-        },
-        {
-          "id": "59",
-          "number": 59,
-          "title": "Add Universal DuckMotion, a second DuckBench, an agent harness and three community entries",
-          "state": "closed",
-          "draft": false,
-          "updated_at": "2026-12-12T20:47:22Z",
-          "merged_at": "2026-12-12T20:47:20Z",
-          "url": "https://github.com/joeynyc/awesome-microduck/pull/59"
         }
       ],
       "issues": []
@@ -744,7 +744,7 @@
         "sha": "ee7df0329cac999e9dec69415ee2346151fc9be9",
         "url": "https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9"
       },
-      "updated_at": "2026-12-28T22:40:22Z",
+      "updated_at": "2026-12-29T18:46:27Z",
       "pushed_at": "2026-12-22T03:22:53Z",
       "open_issues_count": 76,
       "commits": [
@@ -901,7 +901,7 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-29T05:06:46Z",
+      "updated_at": "2026-12-29T08:08:30Z",
       "pushed_at": "2026-12-14T16:42:24Z",
       "open_issues_count": 50,
       "commits": [
