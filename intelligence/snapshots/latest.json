@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:01:29Z",
+  "generated_at": "2026-12-30T06:38:33Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
-        "url": "https://github.com/superobk/microduck-startup/commit/694959a2674fa40c7b52a12e1b8a53097a1f3e7b"
+        "sha": "fb9331c3adab580d2a404494cc9580fc38b1e43c",
+        "url": "https://github.com/superobk/microduck-startup/commit/fb9331c3adab580d2a404494cc9580fc38b1e43c"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-29T07:15:45Z",
+      "pushed_at": "2026-12-29T20:01:52Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "fb9331c3adab580d2a404494cc9580fc38b1e43c",
+          "sha": "fb9331c3adab580d2a404494cc9580fc38b1e43c",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-29T20:01:51Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/fb9331c3adab580d2a404494cc9580fc38b1e43c"
+        },
         {
           "id": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
           "sha": "694959a2674fa40c7b52a12e1b8a53097a1f3e7b",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-26T21:56:16Z",
           "url": "https://github.com/superobk/microduck-startup/commit/0ab723340f9debc8007d85cc858bed9acd121aab"
-        },
-        {
-          "id": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
-          "sha": "054adbddc963c2f8c48ea1bd534a494a028ced4d",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-26T13:15:20Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/054adbddc963c2f8c48ea1bd534a494a028ced4d"
         }
       ],
       "releases": [],
@@ -91,9 +91,9 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-29T19:42:15Z",
+      "updated_at": "2026-12-30T06:33:42Z",
       "pushed_at": "2026-12-27T21:39:07Z",
-      "open_issues_count": 122,
+      "open_issues_count": 123,
       "commits": [
         {
           "id": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
@@ -240,6 +240,14 @@
       ],
       "issues": [
         {
+          "id": "752",
+          "number": 752,
+          "title": "robotctl version: updaterd/robotd/configd report 0.25.0 vs installed 0.25.1 (same rev 3115056), persists after reboot",
+          "state": "open",
+          "updated_at": "2026-12-29T22:51:28Z",
+          "url": "https://github.com/pollen-robotics/microduck/issues/752"
+        },
+        {
           "id": "751",
           "number": 751,
           "title": "Safety: a joint that closes on a finger keeps squeezing. Simulation measurements and a possible release",
@@ -257,7 +265,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-29T14:55:05Z",
+      "updated_at": "2026-12-30T05:19:18Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -427,13 +435,53 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/d23f28000daee323e3ad2f4dc41d890d95a4c45d"
+        "sha": "94100159d0a0c29a29c1c54443f051dce8d6b2b2",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/94100159d0a0c29a29c1c54443f051dce8d6b2b2"
       },
-      "updated_at": "2026-12-29T16:50:23Z",
-      "pushed_at": "2026-12-29T12:18:07Z",
+      "updated_at": "2026-12-30T03:39:45Z",
+      "pushed_at": "2026-12-30T03:28:28Z",
       "open_issues_count": 43,
       "commits": [
+        {
+          "id": "94100159d0a0c29a29c1c54443f051dce8d6b2b2",
+          "sha": "94100159d0a0c29a29c1c54443f051dce8d6b2b2",
+          "message": "Merge public master to retain the MicroDuck-Fan project links",
+          "author": "fanhao375",
+          "date": "2026-12-30T03:14:50Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/94100159d0a0c29a29c1c54443f051dce8d6b2b2"
+        },
+        {
+          "id": "06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0",
+          "sha": "06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0",
+          "message": "docs: 让手机直接查看接线配图，补充 HAT D1 接口示意和 @qiwei-ma 署名",
+          "author": "fanhao375",
+          "date": "2026-12-30T03:14:50Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0"
+        },
+        {
+          "id": "56ea8981b5275b580594e41ace1eabc44ae5c5fd",
+          "sha": "56ea8981b5275b580594e41ace1eabc44ae5c5fd",
+          "message": "docs: 在鸭友的项目中收录 MicroDuck-Fan 内置风扇头盖",
+          "author": "fanhao375",
+          "date": "2026-12-30T03:11:48Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/56ea8981b5275b580594e41ace1eabc44ae5c5fd"
+        },
+        {
+          "id": "1ab4680e1335b30e06609b3ce375208312a39351",
+          "sha": "1ab4680e1335b30e06609b3ce375208312a39351",
+          "message": "Merge #95: @qiwei-ma 补充 3D 接线教程的实物标注和装配示意图",
+          "author": "fanhao375",
+          "date": "2026-12-30T03:07:44Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/1ab4680e1335b30e06609b3ce375208312a39351"
+        },
+        {
+          "id": "51a40e02e9a57fe17a59c97e66fbc242ddb073c8",
+          "sha": "51a40e02e9a57fe17a59c97e66fbc242ddb073c8",
+          "message": "docs: 跟踪开发镜像远程连接与端口检查提案，记录 A7Z 舵机诊断测试 PR",
+          "author": "fanhao375",
+          "date": "2026-12-30T02:51:19Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/51a40e02e9a57fe17a59c97e66fbc242ddb073c8"
+        },
         {
           "id": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
           "sha": "d23f28000daee323e3ad2f4dc41d890d95a4c45d",
@@ -457,46 +505,6 @@
           "author": "fanhao375",
           "date": "2026-12-28T12:14:59Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/2c1ee1eb67b16aeca612d162f07beb45cdf4e934"
-        },
-        {
-          "id": "361cf4ffffc112acce3ce677fbc131492086864a",
-          "sha": "361cf4ffffc112acce3ce677fbc131492086864a",
-          "message": "fix(1104): 预装公版配套驱动并核验四动作和 J6，修复启动时旧入库调用",
-          "author": "fanhao375",
-          "date": "2026-12-28T09:14:12Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/361cf4ffffc112acce3ce677fbc131492086864a"
-        },
-        {
-          "id": "4216be0414fb5795f11045debcc2e742f6086712",
-          "sha": "4216be0414fb5795f11045debcc2e742f6086712",
-          "message": "fix(studio): 自动补装四个随包动作，校验和备份后恢复受损模型",
-          "author": "fanhao375",
-          "date": "2026-12-28T09:01:32Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/4216be0414fb5795f11045debcc2e742f6086712"
-        },
-        {
-          "id": "52110d8c652fd52221f02fdcf1f324b1d042b1f7",
-          "sha": "52110d8c652fd52221f02fdcf1f324b1d042b1f7",
-          "message": "feat(studio): 支持瑞莎 ZERO 3W 可选 J6 灯控和摄像头补光",
-          "author": "fanhao375",
-          "date": "2026-12-28T08:46:18Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/52110d8c652fd52221f02fdcf1f324b1d042b1f7"
-        },
-        {
-          "id": "15e662650a80c54a8840dc092f6d9865474dc062",
-          "sha": "15e662650a80c54a8840dc092f6d9865474dc062",
-          "message": "docs: 记录 Navette 开发版建图与重定位，补记 @Liangjin5437 的 fanduck 安卓贡献和发布",
-          "author": "fanhao375",
-          "date": "2026-12-27T11:22:33Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/15e662650a80c54a8840dc092f6d9865474dc062"
-        },
-        {
-          "id": "7f4a343d4ece48033b03c87e9d17440a49cd5062",
-          "sha": "7f4a343d4ece48033b03c87e9d17440a49cd5062",
-          "message": "Merge pull request #99 from Liangjin5437/feat/fanduck-app",
-          "author": "fanhao375",
-          "date": "2026-12-27T11:14:21Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/7f4a343d4ece48033b03c87e9d17440a49cd5062"
         }
       ],
       "releases": [
@@ -527,6 +535,26 @@
       ],
       "pulls": [
         {
+          "id": "95",
+          "number": 95,
+          "title": "docs: 补充 3D 接线教程的实物标注与装配示意图",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-30T03:28:30Z",
+          "merged_at": "2026-12-30T03:28:30Z",
+          "url": "https://github.com/fanhao375/microduck-replica/pull/95"
+        },
+        {
+          "id": "101",
+          "number": 101,
+          "title": "补充飞特舵机只读诊断的串口分帧与异常回包测试",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-30T01:39:28Z",
+          "merged_at": null,
+          "url": "https://github.com/fanhao375/microduck-replica/pull/101"
+        },
+        {
           "id": "99",
           "number": 99,
           "title": "feat(app): 添加 fanduck 安卓 App 源码",
@@ -547,16 +575,6 @@
           "url": "https://github.com/fanhao375/microduck-replica/pull/100"
         },
         {
-          "id": "95",
-          "number": 95,
-          "title": "docs: 补充 3D 接线教程的实物标注与装配示意图",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-23T06:22:59Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/95"
-        },
-        {
           "id": "94",
           "number": 94,
           "title": "修复training-studio页面无法显示鸭子3d演示的问题",
@@ -565,16 +583,6 @@
           "updated_at": "2026-12-22T03:18:02Z",
           "merged_at": null,
           "url": "https://github.com/fanhao375/microduck-replica/pull/94"
-        },
-        {
-          "id": "93",
-          "number": 93,
-          "title": "docs: 补充旧版1104在线更新故障排查及真机验证",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-20T14:53:19Z",
-          "merged_at": null,
-          "url": "https://github.com/fanhao375/microduck-replica/pull/93"
         }
       ],
       "issues": [
@@ -585,22 +593,6 @@
           "state": "closed",
           "updated_at": "2026-12-28T07:32:40Z",
           "url": "https://github.com/fanhao375/microduck-replica/issues/88"
-        },
-        {
-          "id": "72",
-          "number": 72,
-          "title": "拼团咨询：越南学生想买 HD-1910M 舵机 + URT2，希望进群 / Group buy: student in Vietnam (HD-1910M + URT2), hoping to join the group",
-          "state": "open",
-          "updated_at": "2026-12-26T23:53:07Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/72"
-        },
-        {
-          "id": "97",
-          "number": 97,
-          "title": "Inquiry about purchasing MicroDuck hardware components from South Korea",
-          "state": "open",
-          "updated_at": "2026-12-26T23:51:13Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/97"
         }
       ]
     },
@@ -612,7 +604,7 @@
         "sha": "14e85d2556cdf168f8898564eab9982db53f1ce8",
         "url": "https://github.com/joeynyc/awesome-microduck/commit/14e85d2556cdf168f8898564eab9982db53f1ce8"
       },
-      "updated_at": "2026-12-28T05:51:21Z",
+      "updated_at": "2026-12-30T00:52:16Z",
       "pushed_at": "2026-12-29T07:43:52Z",
       "open_issues_count": 0,
       "commits": [
@@ -903,7 +895,7 @@
       },
       "updated_at": "2026-12-29T08:08:30Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 50,
+      "open_issues_count": 51,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -998,6 +990,16 @@
       ],
       "pulls": [
         {
+          "id": "337",
+          "number": 337,
+          "title": "Keep squashed Gaussian actions finite for a fixed standard deviation",
+          "state": "open",
+          "draft": false,
+          "updated_at": "2026-12-30T01:06:17Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/337"
+        },
+        {
           "id": "336",
           "number": 336,
           "title": "Add Genesis Forge to the list of learning environments",
@@ -1036,16 +1038,6 @@
           "updated_at": "2026-12-26T14:21:46Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/333"
-        },
-        {
-          "id": "332",
-          "number": 332,
-          "title": "Base the ETA on the current learn() call",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-26T11:07:06Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/332"
         }
       ],
       "issues": []
