@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:33:31Z",
+  "generated_at": "2026-12-31T19:54:59Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "1986a4b97c9e905fb94822feb63eff8639755293",
-        "url": "https://github.com/superobk/microduck-startup/commit/1986a4b97c9e905fb94822feb63eff8639755293"
+        "sha": "742da3339d127c80ee22968d105299313b5c6d3c",
+        "url": "https://github.com/superobk/microduck-startup/commit/742da3339d127c80ee22968d105299313b5c6d3c"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-30T19:37:57Z",
+      "pushed_at": "2026-12-31T06:33:56Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "742da3339d127c80ee22968d105299313b5c6d3c",
+          "sha": "742da3339d127c80ee22968d105299313b5c6d3c",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-31T06:33:54Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/742da3339d127c80ee22968d105299313b5c6d3c"
+        },
         {
           "id": "1986a4b97c9e905fb94822feb63eff8639755293",
           "sha": "1986a4b97c9e905fb94822feb63eff8639755293",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-27T22:21:53Z",
           "url": "https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c"
-        },
-        {
-          "id": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
-          "sha": "3f1c2c2899158f6692bed1627c6a668c76c86ba1",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-27T13:27:25Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/3f1c2c2899158f6692bed1627c6a668c76c86ba1"
         }
       ],
       "releases": [],
@@ -91,8 +91,8 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-31T06:01:33Z",
-      "pushed_at": "2026-12-30T20:10:32Z",
+      "updated_at": "2026-12-31T16:34:38Z",
+      "pushed_at": "2026-12-31T18:50:04Z",
       "open_issues_count": 125,
       "commits": [
         {
@@ -162,10 +162,10 @@
       ],
       "releases": [
         {
-          "id": "504461337",
+          "id": "505724662",
           "tag": "daemon-dev-navette-proto",
-          "name": "daemon 0.23.2-dev.2222.9cf016b (navette-proto)",
-          "published_at": "2026-12-30T20:10:33Z",
+          "name": "daemon 0.23.2-dev.2227.3013781 (navette-proto)",
+          "published_at": "2026-12-31T18:50:05Z",
           "prerelease": true,
           "url": "https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto"
         },
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-30T19:59:05Z",
+      "updated_at": "2026-12-31T15:59:37Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -418,13 +418,37 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "de1effb2bcf2e3b6e240a08d84fb3454664fd2f8",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/de1effb2bcf2e3b6e240a08d84fb3454664fd2f8"
+        "sha": "46bd7836a59ab21f44052656897d28fe4f96d475",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475"
       },
-      "updated_at": "2026-12-31T05:51:43Z",
-      "pushed_at": "2026-12-30T12:15:02Z",
-      "open_issues_count": 41,
+      "updated_at": "2026-12-31T19:20:02Z",
+      "pushed_at": "2026-12-31T12:14:52Z",
+      "open_issues_count": 42,
       "commits": [
+        {
+          "id": "46bd7836a59ab21f44052656897d28fe4f96d475",
+          "sha": "46bd7836a59ab21f44052656897d28fe4f96d475",
+          "message": "docs: 跟踪自主 V2 张掌召唤、手指枪和 ToF 提案及 Navette 导航调整",
+          "author": "fanhao375",
+          "date": "2026-12-31T12:14:43Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475"
+        },
+        {
+          "id": "d6e88874a27019d937c3acddaa3599f66cd11231",
+          "sha": "d6e88874a27019d937c3acddaa3599f66cd11231",
+          "message": "docs: 恢复星宸协作分支入口，待适配代码提交后再更新说明",
+          "author": "fanhao375",
+          "date": "2026-12-31T12:01:46Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/d6e88874a27019d937c3acddaa3599f66cd11231"
+        },
+        {
+          "id": "1837d018a481b93635773bc8756d92bb3ce60e6d",
+          "sha": "1837d018a481b93635773bc8756d92bb3ce60e6d",
+          "message": "docs: 补充星宸 Comake Pi D2 适配源码、首次使用指南和镜像进度",
+          "author": "fanhao375",
+          "date": "2026-12-31T11:54:27Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/1837d018a481b93635773bc8756d92bb3ce60e6d"
+        },
         {
           "id": "de1effb2bcf2e3b6e240a08d84fb3454664fd2f8",
           "sha": "de1effb2bcf2e3b6e240a08d84fb3454664fd2f8",
@@ -464,30 +488,6 @@
           "author": "fanhao375",
           "date": "2026-12-30T03:14:50Z",
           "url": "https://github.com/fanhao375/microduck-replica/commit/06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0"
-        },
-        {
-          "id": "56ea8981b5275b580594e41ace1eabc44ae5c5fd",
-          "sha": "56ea8981b5275b580594e41ace1eabc44ae5c5fd",
-          "message": "docs: 在鸭友的项目中收录 MicroDuck-Fan 内置风扇头盖",
-          "author": "fanhao375",
-          "date": "2026-12-30T03:11:48Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/56ea8981b5275b580594e41ace1eabc44ae5c5fd"
-        },
-        {
-          "id": "1ab4680e1335b30e06609b3ce375208312a39351",
-          "sha": "1ab4680e1335b30e06609b3ce375208312a39351",
-          "message": "Merge #95: @qiwei-ma 补充 3D 接线教程的实物标注和装配示意图",
-          "author": "fanhao375",
-          "date": "2026-12-30T03:07:44Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/1ab4680e1335b30e06609b3ce375208312a39351"
-        },
-        {
-          "id": "51a40e02e9a57fe17a59c97e66fbc242ddb073c8",
-          "sha": "51a40e02e9a57fe17a59c97e66fbc242ddb073c8",
-          "message": "docs: 跟踪开发镜像远程连接与端口检查提案，记录 A7Z 舵机诊断测试 PR",
-          "author": "fanhao375",
-          "date": "2026-12-30T02:51:19Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/51a40e02e9a57fe17a59c97e66fbc242ddb073c8"
         }
       ],
       "releases": [
@@ -570,12 +570,12 @@
       ],
       "issues": [
         {
-          "id": "88",
-          "number": 88,
-          "title": "我可以使用 Microduck-kissqy 提供的 robotd 吗?",
-          "state": "closed",
-          "updated_at": "2026-12-28T07:32:40Z",
-          "url": "https://github.com/fanhao375/microduck-replica/issues/88"
+          "id": "102",
+          "number": 102,
+          "title": "2026/12/31 微信群二维码过期了, 麻烦更新一下感谢",
+          "state": "open",
+          "updated_at": "2026-12-31T09:23:29Z",
+          "url": "https://github.com/fanhao375/microduck-replica/issues/102"
         }
       ]
     },
@@ -876,9 +876,9 @@
         "sha": "026172b0812488f79a937e567e883195624e36ff",
         "url": "https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff"
       },
-      "updated_at": "2026-12-29T08:08:30Z",
+      "updated_at": "2026-12-31T15:13:24Z",
       "pushed_at": "2026-12-14T16:42:24Z",
-      "open_issues_count": 52,
+      "open_issues_count": 51,
       "commits": [
         {
           "id": "026172b0812488f79a937e567e883195624e36ff",
@@ -973,6 +973,16 @@
       ],
       "pulls": [
         {
+          "id": "326",
+          "number": 326,
+          "title": "Add an optional Gated DeltaNet recurrent policy for partially observable tasks",
+          "state": "closed",
+          "draft": false,
+          "updated_at": "2026-12-31T15:05:09Z",
+          "merged_at": null,
+          "url": "https://github.com/leggedrobotics/rsl_rl/pull/326"
+        },
+        {
           "id": "338",
           "number": 338,
           "title": "Batch distillation loss readback at the end of each update",
@@ -1011,16 +1021,6 @@
           "updated_at": "2026-12-26T22:07:09Z",
           "merged_at": null,
           "url": "https://github.com/leggedrobotics/rsl_rl/pull/335"
-        },
-        {
-          "id": "334",
-          "number": 334,
-          "title": "Handle policy export after TorchScript removal in PyTorch 2.16",
-          "state": "open",
-          "draft": false,
-          "updated_at": "2026-12-26T22:07:08Z",
-          "merged_at": null,
-          "url": "https://github.com/leggedrobotics/rsl_rl/pull/334"
         }
       ],
       "issues": []
