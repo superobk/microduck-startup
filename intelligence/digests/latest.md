@@ -1,6 +1,6 @@
 # Microduck Intelligence Digest
 
-Generated: `2026-12-31T19:54:59Z`
+Generated: `2027-01-01T07:02:28Z`
 
 The pinned reproduction baseline is not changed by this digest. Review upstream changes in a worktree before updating pins.
 
@@ -8,29 +8,26 @@ The pinned reproduction baseline is not changed by this digest. Review upstream 
 
 ### superobk/microduck-startup
 
-- Commit `742da3339d12` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/742da3339d127c80ee22968d105299313b5c6d3c)
-
-### pollen-robotics/microduck
-
-- Release [daemon 0.23.2-dev.2227.3013781 (navette-proto)](https://github.com/pollen-robotics/microduck/releases/tag/daemon-dev-navette-proto) (prerelease)
+- Commit `973ccef0c2da` [chore(intel): refresh Microduck sources \[skip ci\]](https://github.com/superobk/microduck-startup/commit/973ccef0c2da237b8b2fb55fa8c309261b56a88a)
 
 ### fanhao375/microduck-replica
 
-- Commit `46bd7836a59a` [docs: 跟踪自主 V2 张掌召唤、手指枪和 ToF 提案及 Navette 导航调整](https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475)
-- Commit `d6e88874a270` [docs: 恢复星宸协作分支入口，待适配代码提交后再更新说明](https://github.com/fanhao375/microduck-replica/commit/d6e88874a27019d937c3acddaa3599f66cd11231)
-- Commit `1837d018a481` [docs: 补充星宸 Comake Pi D2 适配源码、首次使用指南和镜像进度](https://github.com/fanhao375/microduck-replica/commit/1837d018a481b93635773bc8756d92bb3ce60e6d)
-
-### leggedrobotics/rsl_rl
-
-- PR #326 [Add an optional Gated DeltaNet recurrent policy for partially observable tasks](https://github.com/leggedrobotics/rsl_rl/pull/326) — closed
+- Commit `ca588355cce5` [Merge public ZERO 3W v12 factory policies and model-aware Actions page](https://github.com/fanhao375/microduck-replica/commit/ca588355cce5a0c27771344160c841b9bd47f7cf)
+- Commit `c80657436c52` [feat(1104): 预装官方 v12 坐站和三项轮滑策略，动作页核对实际加载模型](https://github.com/fanhao375/microduck-replica/commit/c80657436c52c77e1c931cf653a79c66a6f47091)
+- Commit `5933dd340cf3` [docs: 更新三语 README 的鸭子复刻群 20 二维码，1 月 8 日前有效](https://github.com/fanhao375/microduck-replica/commit/5933dd340cf359a1170d6b49c99edf14c2700e7e)
+- Commit `e9c971b178d9` [docs: 标注启发式学习原文，将 Microduck-HL 收录到鸭友项目](https://github.com/fanhao375/microduck-replica/commit/e9c971b178d9e480ab76967934d9999f9e8f78cc)
+- Commit `f0e5c5fef889` [docs: 去掉具身智能专栏下方的四个快捷入口](https://github.com/fanhao375/microduck-replica/commit/f0e5c5fef88956ae1620a0e058821487e6ae2a72)
+- Commit `df4a750081af` [docs: 在中文首页展开具身智能学习地图与复现实验表](https://github.com/fanhao375/microduck-replica/commit/df4a750081af69329b9d4f3845f18317332ca364)
+- Commit `325489fc0903` [docs: 在软件栏上方链接具身智能地图和 Microduck 复现实验](https://github.com/fanhao375/microduck-replica/commit/325489fc0903175fee7250f9fa4d590606b92dcc)
+- Commit `44adc11198d4` [docs: 跟踪 Navette 2227 行走取景、分段重定位与近障减速](https://github.com/fanhao375/microduck-replica/commit/44adc11198d44f12acf40591804a5968deaf069f)
 
 ## Repository heads
 
-- **superobk/microduck-startup** `main` → [742da3339d12](https://github.com/superobk/microduck-startup/commit/742da3339d127c80ee22968d105299313b5c6d3c); pushed `2026-12-31T06:33:56Z`
+- **superobk/microduck-startup** `main` → [973ccef0c2da](https://github.com/superobk/microduck-startup/commit/973ccef0c2da237b8b2fb55fa8c309261b56a88a); pushed `2026-12-31T19:55:16Z`
 - **pollen-robotics/microduck** `main` → [40f02ee9a4d2](https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137); pushed `2026-12-31T18:50:04Z`
 - **pollen-robotics/microduck_rl** `develop` → [5cb94acc14fd](https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf); pushed `2026-12-16T09:07:27Z`
 - **IronSpiderMan/MicroDuckModels** `main` → [f336dc0a984e](https://github.com/IronSpiderMan/MicroDuckModels/commit/f336dc0a984e8c7bf46e350cb541de54fe1bf9f8); pushed `2026-08-30T08:07:55Z`
-- **fanhao375/microduck-replica** `master` → [46bd7836a59a](https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475); pushed `2026-12-31T12:14:52Z`
+- **fanhao375/microduck-replica** `master` → [ca588355cce5](https://github.com/fanhao375/microduck-replica/commit/ca588355cce5a0c27771344160c841b9bd47f7cf); pushed `2027-01-01T06:15:29Z`
 - **joeynyc/awesome-microduck** `main` → [14e85d2556cd](https://github.com/joeynyc/awesome-microduck/commit/14e85d2556cdf168f8898564eab9982db53f1ce8); pushed `2026-12-29T07:43:52Z`
 - **mujocolab/mjlab** `main` → [ee7df0329cac](https://github.com/mujocolab/mjlab/commit/ee7df0329cac999e9dec69415ee2346151fc9be9); pushed `2026-12-22T03:22:53Z`
 - **leggedrobotics/rsl_rl** `main` → [026172b08124](https://github.com/leggedrobotics/rsl_rl/commit/026172b0812488f79a937e567e883195624e36ff); pushed `2026-12-14T16:42:24Z`

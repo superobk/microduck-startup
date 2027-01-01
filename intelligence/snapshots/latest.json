@@ -1,19 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:54:59Z",
+  "generated_at": "2027-01-01T07:02:28Z",
   "github": [
     {
       "repo": "superobk/microduck-startup",
       "role": "workspace orchestrator",
       "branch": "main",
       "head": {
-        "sha": "742da3339d127c80ee22968d105299313b5c6d3c",
-        "url": "https://github.com/superobk/microduck-startup/commit/742da3339d127c80ee22968d105299313b5c6d3c"
+        "sha": "973ccef0c2da237b8b2fb55fa8c309261b56a88a",
+        "url": "https://github.com/superobk/microduck-startup/commit/973ccef0c2da237b8b2fb55fa8c309261b56a88a"
       },
       "updated_at": "2026-11-12T08:18:01Z",
-      "pushed_at": "2026-12-31T06:33:56Z",
+      "pushed_at": "2026-12-31T19:55:16Z",
       "open_issues_count": 0,
       "commits": [
+        {
+          "id": "973ccef0c2da237b8b2fb55fa8c309261b56a88a",
+          "sha": "973ccef0c2da237b8b2fb55fa8c309261b56a88a",
+          "message": "chore(intel): refresh Microduck sources [skip ci]",
+          "author": "github-actions[bot]",
+          "date": "2026-12-31T19:55:15Z",
+          "url": "https://github.com/superobk/microduck-startup/commit/973ccef0c2da237b8b2fb55fa8c309261b56a88a"
+        },
         {
           "id": "742da3339d127c80ee22968d105299313b5c6d3c",
           "sha": "742da3339d127c80ee22968d105299313b5c6d3c",
@@ -69,14 +77,6 @@
           "author": "github-actions[bot]",
           "date": "2026-12-28T06:46:38Z",
           "url": "https://github.com/superobk/microduck-startup/commit/b3cce0262c4167ebaf65e871383e0425648c5653"
-        },
-        {
-          "id": "867c000417726837a7dad40293b53d7b8194fd4c",
-          "sha": "867c000417726837a7dad40293b53d7b8194fd4c",
-          "message": "chore(intel): refresh Microduck sources [skip ci]",
-          "author": "github-actions[bot]",
-          "date": "2026-12-27T22:21:53Z",
-          "url": "https://github.com/superobk/microduck-startup/commit/867c000417726837a7dad40293b53d7b8194fd4c"
         }
       ],
       "releases": [],
@@ -91,7 +91,7 @@
         "sha": "40f02ee9a4d21d5dd97a4194ff83a688341cf137",
         "url": "https://github.com/pollen-robotics/microduck/commit/40f02ee9a4d21d5dd97a4194ff83a688341cf137"
       },
-      "updated_at": "2026-12-31T16:34:38Z",
+      "updated_at": "2026-12-31T23:02:12Z",
       "pushed_at": "2026-12-31T18:50:04Z",
       "open_issues_count": 125,
       "commits": [
@@ -248,7 +248,7 @@
         "sha": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf",
         "url": "https://github.com/pollen-robotics/microduck_rl/commit/5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
       },
-      "updated_at": "2026-12-31T15:59:37Z",
+      "updated_at": "2027-01-01T06:35:18Z",
       "pushed_at": "2026-12-16T09:07:27Z",
       "open_issues_count": 70,
       "commits": [
@@ -418,76 +418,76 @@
       "role": "mechanical reconstruction",
       "branch": "master",
       "head": {
-        "sha": "46bd7836a59ab21f44052656897d28fe4f96d475",
-        "url": "https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475"
+        "sha": "ca588355cce5a0c27771344160c841b9bd47f7cf",
+        "url": "https://github.com/fanhao375/microduck-replica/commit/ca588355cce5a0c27771344160c841b9bd47f7cf"
       },
-      "updated_at": "2026-12-31T19:20:02Z",
-      "pushed_at": "2026-12-31T12:14:52Z",
+      "updated_at": "2027-01-01T05:18:32Z",
+      "pushed_at": "2027-01-01T06:15:29Z",
       "open_issues_count": 42,
       "commits": [
         {
-          "id": "46bd7836a59ab21f44052656897d28fe4f96d475",
-          "sha": "46bd7836a59ab21f44052656897d28fe4f96d475",
-          "message": "docs: 跟踪自主 V2 张掌召唤、手指枪和 ToF 提案及 Navette 导航调整",
+          "id": "ca588355cce5a0c27771344160c841b9bd47f7cf",
+          "sha": "ca588355cce5a0c27771344160c841b9bd47f7cf",
+          "message": "Merge public ZERO 3W v12 factory policies and model-aware Actions page",
           "author": "fanhao375",
-          "date": "2026-12-31T12:14:43Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/46bd7836a59ab21f44052656897d28fe4f96d475"
+          "date": "2027-01-01T06:15:23Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/ca588355cce5a0c27771344160c841b9bd47f7cf"
         },
         {
-          "id": "d6e88874a27019d937c3acddaa3599f66cd11231",
-          "sha": "d6e88874a27019d937c3acddaa3599f66cd11231",
-          "message": "docs: 恢复星宸协作分支入口，待适配代码提交后再更新说明",
+          "id": "c80657436c52c77e1c931cf653a79c66a6f47091",
+          "sha": "c80657436c52c77e1c931cf653a79c66a6f47091",
+          "message": "feat(1104): 预装官方 v12 坐站和三项轮滑策略，动作页核对实际加载模型",
           "author": "fanhao375",
-          "date": "2026-12-31T12:01:46Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/d6e88874a27019d937c3acddaa3599f66cd11231"
+          "date": "2027-01-01T06:04:52Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/c80657436c52c77e1c931cf653a79c66a6f47091"
         },
         {
-          "id": "1837d018a481b93635773bc8756d92bb3ce60e6d",
-          "sha": "1837d018a481b93635773bc8756d92bb3ce60e6d",
-          "message": "docs: 补充星宸 Comake Pi D2 适配源码、首次使用指南和镜像进度",
+          "id": "5933dd340cf359a1170d6b49c99edf14c2700e7e",
+          "sha": "5933dd340cf359a1170d6b49c99edf14c2700e7e",
+          "message": "docs: 更新三语 README 的鸭子复刻群 20 二维码，1 月 8 日前有效",
           "author": "fanhao375",
-          "date": "2026-12-31T11:54:27Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/1837d018a481b93635773bc8756d92bb3ce60e6d"
+          "date": "2027-01-01T05:56:24Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/5933dd340cf359a1170d6b49c99edf14c2700e7e"
         },
         {
-          "id": "de1effb2bcf2e3b6e240a08d84fb3454664fd2f8",
-          "sha": "de1effb2bcf2e3b6e240a08d84fb3454664fd2f8",
-          "message": "docs: 记录公版 12.28 与 1104 交付，跟踪自主比圈、张掌召唤和建图首帧修复",
+          "id": "e9c971b178d9e480ab76967934d9999f9e8f78cc",
+          "sha": "e9c971b178d9e480ab76967934d9999f9e8f78cc",
+          "message": "docs: 标注启发式学习原文，将 Microduck-HL 收录到鸭友项目",
           "author": "fanhao375",
-          "date": "2026-12-30T12:14:52Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/de1effb2bcf2e3b6e240a08d84fb3454664fd2f8"
+          "date": "2027-01-01T05:50:39Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/e9c971b178d9e480ab76967934d9999f9e8f78cc"
         },
         {
-          "id": "1728621e2878d1dea4a296ab0f1f9cfe8be5e8ad",
-          "sha": "1728621e2878d1dea4a296ab0f1f9cfe8be5e8ad",
-          "message": "Merge #93: 区分瑞莎 ZERO 3W 原卡首次准备与旧卡故障排查，收录 @852215137-boop 的恢复记录",
+          "id": "f0e5c5fef88956ae1620a0e058821487e6ae2a72",
+          "sha": "f0e5c5fef88956ae1620a0e058821487e6ae2a72",
+          "message": "docs: 去掉具身智能专栏下方的四个快捷入口",
           "author": "fanhao375",
-          "date": "2026-12-30T06:59:01Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/1728621e2878d1dea4a296ab0f1f9cfe8be5e8ad"
+          "date": "2027-01-01T05:47:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/f0e5c5fef88956ae1620a0e058821487e6ae2a72"
         },
         {
-          "id": "d599915d71a0f065e4476c513538a7ec9a3b58b1",
-          "sha": "d599915d71a0f065e4476c513538a7ec9a3b58b1",
-          "message": "Merge #94: 修复训练台 3D 鸭子预览，仅开放所需的三个语言模块（@duebbin）",
+          "id": "df4a750081af69329b9d4f3845f18317332ca364",
+          "sha": "df4a750081af69329b9d4f3845f18317332ca364",
+          "message": "docs: 在中文首页展开具身智能学习地图与复现实验表",
           "author": "fanhao375",
-          "date": "2026-12-30T06:58:25Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/d599915d71a0f065e4476c513538a7ec9a3b58b1"
+          "date": "2027-01-01T05:46:58Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/df4a750081af69329b9d4f3845f18317332ca364"
         },
         {
-          "id": "94100159d0a0c29a29c1c54443f051dce8d6b2b2",
-          "sha": "94100159d0a0c29a29c1c54443f051dce8d6b2b2",
-          "message": "Merge public master to retain the MicroDuck-Fan project links",
+          "id": "325489fc0903175fee7250f9fa4d590606b92dcc",
+          "sha": "325489fc0903175fee7250f9fa4d590606b92dcc",
+          "message": "docs: 在软件栏上方链接具身智能地图和 Microduck 复现实验",
           "author": "fanhao375",
-          "date": "2026-12-30T03:14:50Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/94100159d0a0c29a29c1c54443f051dce8d6b2b2"
+          "date": "2027-01-01T05:43:50Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/325489fc0903175fee7250f9fa4d590606b92dcc"
         },
         {
-          "id": "06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0",
-          "sha": "06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0",
-          "message": "docs: 让手机直接查看接线配图，补充 HAT D1 接口示意和 @qiwei-ma 署名",
+          "id": "44adc11198d44f12acf40591804a5968deaf069f",
+          "sha": "44adc11198d44f12acf40591804a5968deaf069f",
+          "message": "docs: 跟踪 Navette 2227 行走取景、分段重定位与近障减速",
           "author": "fanhao375",
-          "date": "2026-12-30T03:14:50Z",
-          "url": "https://github.com/fanhao375/microduck-replica/commit/06a8ac4ea8e720e897c72b8ebc0635e0dbc603e0"
+          "date": "2027-01-01T04:00:51Z",
+          "url": "https://github.com/fanhao375/microduck-replica/commit/44adc11198d44f12acf40591804a5968deaf069f"
         }
       ],
       "releases": [
